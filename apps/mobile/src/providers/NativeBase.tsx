@@ -14,7 +14,7 @@ export const colorModeManager: StorageManager = {
 };
 
 type NativeBaseProviderProps = {
-  children: JSX.Element | JSX.Element[];
+  children: React.JSX.Element | React.JSX.Element[];
 };
 
 export function NativeBaseProviderWrapper({

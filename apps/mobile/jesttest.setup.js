@@ -1,4 +1,3 @@
-import "@testing-library/jest-native/extend-expect";
 import mockAsyncStorage from "@react-native-async-storage/async-storage/jest/async-storage-mock";
 import { NativeBaseProvider } from "native-base";
 import mockRNCNetInfo from "@react-native-community/netinfo/jest/netinfo-mock.js";
@@ -19,11 +18,39 @@ jest.mock("react-native-avoid-softinput", () => {
   return mock;
 });
 
-// useNativeDriver for animations doesn't exist in test environment
-// https://github.com/ptomasroos/react-native-scrollable-tab-view/issues/642
-jest.mock("react-native/Libraries/Animated/NativeAnimatedHelper");
-
 jest.mock("expo-font");
+
+// expo-task-manager / expo-background-fetch have no native module under jest
+jest.mock("expo-task-manager", () => ({
+  defineTask: jest.fn(),
+  isTaskRegisteredAsync: jest.fn(() => Promise.resolve(false)),
+  unregisterTaskAsync: jest.fn(() => Promise.resolve()),
+}));
+
+jest.mock("expo-background-fetch", () => {
+  const actual = jest.requireActual("expo-background-fetch");
+  return {
+    ...actual,
+    getStatusAsync: jest.fn(() =>
+      Promise.resolve(actual.BackgroundFetchStatus.Available),
+    ),
+    registerTaskAsync: jest.fn(() => Promise.resolve()),
+    unregisterTaskAsync: jest.fn(() => Promise.resolve()),
+  };
+});
+
+jest.mock("expo-image-manipulator", () => ({
+  ...jest.requireActual("expo-image-manipulator"),
+  manipulateAsync: jest.fn(),
+}));
+
+// expo-location exports are not configurable in newer SDKs, so jest.spyOn
+// needs them to be plain jest.fn()s
+jest.mock("expo-location", () => ({
+  ...jest.requireActual("expo-location"),
+  requestForegroundPermissionsAsync: jest.fn(),
+  watchPositionAsync: jest.fn(),
+}));
 
 // TimelineRow calls useNavigation
 const mockedNavigate = jest.fn();

@@ -12,7 +12,7 @@ const gap = 1.5;
 
 export function PhotosLayout({
   photos,
-}: PhotosLayoutProps): JSX.Element | null {
+}: PhotosLayoutProps): React.JSX.Element | null {
   const theme = useTheme();
 
   if (!photos || !photos.length) {

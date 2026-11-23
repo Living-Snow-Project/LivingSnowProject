@@ -5,7 +5,7 @@ import {
   documentDirectory,
   getInfoAsync,
   readDirectoryAsync,
-} from "expo-file-system";
+} from "expo-file-system/legacy";
 import { Modal } from "../feedback";
 import { Labels, TestIds } from "../../constants";
 

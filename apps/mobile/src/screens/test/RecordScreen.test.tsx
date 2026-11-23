@@ -26,17 +26,19 @@ import { PhotoManager } from "../../lib/PhotoManager";
 import * as Storage from "../../lib/Storage";*/
 
 // record action button renders independently of the screen
-//let recordActionButton: JSX.Element;
+//let recordActionButton: React.JSX.Element;
 
 // mock navigation prop
 const navigation = {} as RecordScreenNavigationProp;
 navigation.goBack = jest.fn();
 navigation.navigate = jest.fn();
-navigation.setOptions = (/*{
+navigation.setOptions = (
+  /*{
   headerRight,
 }: {
-  headerRight: () => JSX.Element;
-}*/) => {
+  headerRight: () => React.JSX.Element;
+}*/
+) => {
   //recordActionButton = (
   //  <NativeBaseProviderForTesting>{headerRight()}</NativeBaseProviderForTesting>
   //);
@@ -100,7 +102,7 @@ const customRender = async (
   }
 
   // waitFor coordinates to render; the test finishes before watch location subscription set up
-  await waitFor(() => result.findByDisplayValue(coordinates));
+  await result.findByDisplayValue(coordinates);
 
   return result;
 };
@@ -142,6 +144,8 @@ describe("RecordScreen test suite", () => {
     const { getByTestId, toJSON } = await customRender();
 
     fireEvent.press(getByTestId("calendar-pressable"));
+    // with React 19 + fake timers the calendar appears on the next tick
+    await waitFor(() => getByTestId("calendar"));
     fireEvent(getByTestId("calendar"), "onDayPress", {
       dateString: "2022-01-01",
     });

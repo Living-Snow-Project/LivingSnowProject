@@ -367,8 +367,7 @@ exports[`SettingsScreen test suite renders 1`] = `
             style={
               [
                 {
-                  "height": 31,
-                  "width": 51,
+                  "alignSelf": "flex-start",
                 },
                 [
                   {},
@@ -478,8 +477,7 @@ exports[`SettingsScreen test suite renders 1`] = `
             style={
               [
                 {
-                  "height": 31,
-                  "width": 51,
+                  "alignSelf": "flex-start",
                 },
                 [
                   {},
@@ -914,11 +912,11 @@ exports[`SettingsScreen test suite renders 1`] = `
                   },
                 ]
               }
-              tintColor="#737373"
               vbHeight={24}
               vbWidth={24}
             >
               <RNSVGGroup
+                color="#737373"
                 fill={
                   {
                     "payload": 4278190080,

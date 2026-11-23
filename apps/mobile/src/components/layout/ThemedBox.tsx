@@ -2,7 +2,7 @@ import React from "react";
 import { Box } from "native-base";
 
 type ThemedBoxProps = {
-  children: JSX.Element | JSX.Element[];
+  children: React.JSX.Element | React.JSX.Element[];
   [props: string]: any;
 };
 

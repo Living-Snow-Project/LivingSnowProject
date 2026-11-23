@@ -427,11 +427,11 @@ exports[`GpsCoordinatesInput tests renders 1`] = `
                   },
                 ]
               }
-              tintColor="#737373"
               vbHeight={24}
               vbWidth={24}
             >
               <RNSVGGroup
+                color="#737373"
                 fill={
                   {
                     "payload": 4278190080,

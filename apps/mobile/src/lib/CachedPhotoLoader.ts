@@ -4,7 +4,7 @@ import {
   downloadAsync,
   getInfoAsync,
   readAsStringAsync,
-} from "expo-file-system";
+} from "expo-file-system/legacy";
 import { manipulateAsync } from "expo-image-manipulator";
 import NetInfo from "@react-native-community/netinfo";
 import { PhotosApi } from "@livingsnow/network";
@@ -51,7 +51,8 @@ export async function getCachedPhoto({
   };
 
   // no action if static photo from require(...) or photo already on disk (pending photos scenario)
-  if (typeof uri == "number" || uri.includes("file:///")) {
+  // (newer jest-expo returns an object for require(...) assets, so check for "not a string")
+  if (typeof uri != "string" || uri.includes("file:///")) {
     return { uri, state: "Loaded" };
   }
 

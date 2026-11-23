@@ -47,16 +47,16 @@ exports[`RecordScreen test suite renders 1`] = `
         >
           <View
             dataSet={{}}
-            feedbackId="field-44-feedback"
+            feedbackId="field-43-feedback"
             hasFeedbackText={false}
             hasHelpText={false}
-            helpTextId="field-44-helptext"
+            helpTextId="field-43-helptext"
             isDisabled={false}
             isInvalid={false}
             isReadOnly={false}
             isRequired={true}
-            labelId="field-44-label"
-            nativeID="field-44-label"
+            labelId="field-43-label"
+            nativeID="field-43-label"
             setHasFeedbackText={[Function]}
             setHasHelpText={[Function]}
             style={
@@ -239,32 +239,32 @@ exports[`RecordScreen test suite renders 1`] = `
                         colorScheme="primary"
                         dataSet={{}}
                         defaultIsChecked={false}
-                        feedbackId="field-44-feedback"
+                        feedbackId="field-43-feedback"
                         formControlContext={
                           {
-                            "feedbackId": "field-44-feedback",
+                            "feedbackId": "field-43-feedback",
                             "hasFeedbackText": false,
                             "hasHelpText": false,
-                            "helpTextId": "field-44-helptext",
+                            "helpTextId": "field-43-helptext",
                             "isDisabled": false,
                             "isInvalid": false,
                             "isReadOnly": false,
                             "isRequired": true,
-                            "labelId": "field-44-label",
-                            "nativeID": "field-44",
+                            "labelId": "field-43-label",
+                            "nativeID": "field-43",
                             "setHasFeedbackText": [Function],
                             "setHasHelpText": [Function],
                           }
                         }
                         hasFeedbackText={false}
                         hasHelpText={false}
-                        helpTextId="field-44-helptext"
+                        helpTextId="field-43-helptext"
                         isDisabled={false}
                         isInvalid={false}
                         isReadOnly={false}
                         isRequired={true}
-                        labelId="field-44-label"
-                        nativeID="field-44"
+                        labelId="field-43-label"
+                        nativeID="field-43"
                         setHasFeedbackText={[Function]}
                         setHasHelpText={[Function]}
                         state={
@@ -323,11 +323,11 @@ exports[`RecordScreen test suite renders 1`] = `
                               },
                             ]
                           }
-                          tintColor="#0891b2"
                           vbHeight={24}
                           vbWidth={24}
                         >
                           <RNSVGGroup
+                            color="#0891b2"
                             fill={
                               {
                                 "payload": 4278190080,
@@ -510,32 +510,32 @@ exports[`RecordScreen test suite renders 1`] = `
                         colorScheme="primary"
                         dataSet={{}}
                         defaultIsChecked={false}
-                        feedbackId="field-44-feedback"
+                        feedbackId="field-43-feedback"
                         formControlContext={
                           {
-                            "feedbackId": "field-44-feedback",
+                            "feedbackId": "field-43-feedback",
                             "hasFeedbackText": false,
                             "hasHelpText": false,
-                            "helpTextId": "field-44-helptext",
+                            "helpTextId": "field-43-helptext",
                             "isDisabled": false,
                             "isInvalid": false,
                             "isReadOnly": false,
                             "isRequired": true,
-                            "labelId": "field-44-label",
-                            "nativeID": "field-44",
+                            "labelId": "field-43-label",
+                            "nativeID": "field-43",
                             "setHasFeedbackText": [Function],
                             "setHasHelpText": [Function],
                           }
                         }
                         hasFeedbackText={false}
                         hasHelpText={false}
-                        helpTextId="field-44-helptext"
+                        helpTextId="field-43-helptext"
                         isDisabled={false}
                         isInvalid={false}
                         isReadOnly={false}
                         isRequired={true}
-                        labelId="field-44-label"
-                        nativeID="field-44"
+                        labelId="field-43-label"
+                        nativeID="field-43"
                         setHasFeedbackText={[Function]}
                         setHasHelpText={[Function]}
                         state={
@@ -594,11 +594,11 @@ exports[`RecordScreen test suite renders 1`] = `
                               },
                             ]
                           }
-                          tintColor="#737373"
                           vbHeight={24}
                           vbWidth={24}
                         >
                           <RNSVGGroup
+                            color="#737373"
                             fill={
                               {
                                 "payload": 4278190080,
@@ -693,16 +693,16 @@ exports[`RecordScreen test suite renders 1`] = `
         >
           <View
             dataSet={{}}
-            feedbackId="field-45-feedback"
+            feedbackId="field-44-feedback"
             hasFeedbackText={false}
             hasHelpText={false}
-            helpTextId="field-45-helptext"
+            helpTextId="field-44-helptext"
             isDisabled={false}
             isInvalid={false}
             isReadOnly={false}
             isRequired={true}
-            labelId="field-45-label"
-            nativeID="field-45-label"
+            labelId="field-44-label"
+            nativeID="field-44-label"
             setHasFeedbackText={[Function]}
             setHasHelpText={[Function]}
             style={
@@ -809,7 +809,7 @@ exports[`RecordScreen test suite renders 1`] = `
                   disabled={false}
                   editable={true}
                   isRequired={true}
-                  nativeID="field-45-input"
+                  nativeID="field-44-input"
                   onBlur={[Function]}
                   onFocus={[Function]}
                   onKeyPress={[Function]}
@@ -901,16 +901,16 @@ exports[`RecordScreen test suite renders 1`] = `
             >
               <View
                 dataSet={{}}
-                feedbackId="field-46-feedback"
+                feedbackId="field-45-feedback"
                 hasFeedbackText={true}
                 hasHelpText={false}
-                helpTextId="field-46-helptext"
+                helpTextId="field-45-helptext"
                 isDisabled={false}
                 isInvalid={false}
                 isReadOnly={false}
                 isRequired={true}
-                labelId="field-46-label"
-                nativeID="field-46-label"
+                labelId="field-45-label"
+                nativeID="field-45-label"
                 setHasFeedbackText={[Function]}
                 setHasHelpText={[Function]}
                 style={
@@ -974,7 +974,7 @@ exports[`RecordScreen test suite renders 1`] = `
                 }
               >
                 <TextInput
-                  accessibilityDescribedBy="field-46-feedback"
+                  accessibilityDescribedBy="field-45-feedback"
                   accessibilityRequired={true}
                   accessible={true}
                   blurOnSubmit={false}
@@ -983,7 +983,7 @@ exports[`RecordScreen test suite renders 1`] = `
                   editable={true}
                   isRequired={true}
                   maxLength={30}
-                  nativeID="field-46-input"
+                  nativeID="field-45-input"
                   onBlur={[Function]}
                   onChangeText={[Function]}
                   onFocus={[Function]}
@@ -1040,16 +1040,16 @@ exports[`RecordScreen test suite renders 1`] = `
         >
           <View
             dataSet={{}}
-            feedbackId="field-47-feedback"
+            feedbackId="field-46-feedback"
             hasFeedbackText={true}
             hasHelpText={false}
-            helpTextId="field-47-helptext"
+            helpTextId="field-46-helptext"
             isDisabled={false}
             isInvalid={false}
             isReadOnly={true}
             isRequired={false}
-            labelId="field-47-label"
-            nativeID="field-47-label"
+            labelId="field-46-label"
+            nativeID="field-46-label"
             setHasFeedbackText={[Function]}
             setHasHelpText={[Function]}
             style={
@@ -1096,7 +1096,7 @@ exports[`RecordScreen test suite renders 1`] = `
             }
           >
             <TextInput
-              accessibilityDescribedBy="field-47-feedback"
+              accessibilityDescribedBy="field-46-feedback"
               accessibilityReadOnly={true}
               accessible={true}
               blurOnSubmit={false}
@@ -1105,7 +1105,7 @@ exports[`RecordScreen test suite renders 1`] = `
               editable={false}
               isRequired={false}
               maxLength={20}
-              nativeID="field-47-input"
+              nativeID="field-46-input"
               onBlur={[Function]}
               onChangeText={[Function]}
               onFocus={[Function]}
@@ -1159,16 +1159,16 @@ exports[`RecordScreen test suite renders 1`] = `
         >
           <View
             dataSet={{}}
-            feedbackId="field-48-feedback"
+            feedbackId="field-47-feedback"
             hasFeedbackText={true}
             hasHelpText={false}
-            helpTextId="field-48-helptext"
+            helpTextId="field-47-helptext"
             isDisabled={false}
             isInvalid={false}
             isReadOnly={true}
             isRequired={true}
-            labelId="field-48-label"
-            nativeID="field-48-label"
+            labelId="field-47-label"
+            nativeID="field-47-label"
             setHasFeedbackText={[Function]}
             setHasHelpText={[Function]}
             style={
@@ -1266,7 +1266,7 @@ exports[`RecordScreen test suite renders 1`] = `
               }
             >
               <TextInput
-                accessibilityDescribedBy="field-48-feedback"
+                accessibilityDescribedBy="field-47-feedback"
                 accessibilityReadOnly={true}
                 accessibilityRequired={true}
                 accessible={true}
@@ -1277,7 +1277,7 @@ exports[`RecordScreen test suite renders 1`] = `
                 focusable={false}
                 importantForAccessibility="no"
                 isRequired={true}
-                nativeID="field-48-input"
+                nativeID="field-47-input"
                 onBlur={[Function]}
                 onFocus={[Function]}
                 onKeyPress={[Function]}
@@ -1349,11 +1349,11 @@ exports[`RecordScreen test suite renders 1`] = `
                     },
                   ]
                 }
-                tintColor="#737373"
                 vbHeight={24}
                 vbWidth={24}
               >
                 <RNSVGGroup
+                  color="#737373"
                   fill={
                     {
                       "payload": 4278190080,
@@ -1418,16 +1418,16 @@ exports[`RecordScreen test suite renders 1`] = `
         >
           <View
             dataSet={{}}
-            feedbackId="field-49-feedback"
+            feedbackId="field-48-feedback"
             hasFeedbackText={true}
             hasHelpText={false}
-            helpTextId="field-49-helptext"
+            helpTextId="field-48-helptext"
             isDisabled={false}
             isInvalid={false}
             isReadOnly={true}
             isRequired={true}
-            labelId="field-49-label"
-            nativeID="field-49-label"
+            labelId="field-48-label"
+            nativeID="field-48-label"
             setHasFeedbackText={[Function]}
             setHasHelpText={[Function]}
             style={
@@ -2523,16 +2523,16 @@ exports[`RecordScreen test suite renders 1`] = `
         >
           <View
             dataSet={{}}
-            feedbackId="field-50-feedback"
+            feedbackId="field-49-feedback"
             hasFeedbackText={false}
             hasHelpText={false}
-            helpTextId="field-50-helptext"
+            helpTextId="field-49-helptext"
             isDisabled={false}
             isInvalid={false}
             isReadOnly={false}
             isRequired={false}
-            labelId="field-50-label"
-            nativeID="field-50-label"
+            labelId="field-49-label"
+            nativeID="field-49-label"
             setHasFeedbackText={[Function]}
             setHasHelpText={[Function]}
             style={
@@ -2696,32 +2696,32 @@ exports[`RecordScreen test suite renders 1`] = `
                         colorScheme="primary"
                         dataSet={{}}
                         defaultIsChecked={false}
-                        feedbackId="field-50-feedback"
+                        feedbackId="field-49-feedback"
                         formControlContext={
                           {
-                            "feedbackId": "field-50-feedback",
+                            "feedbackId": "field-49-feedback",
                             "hasFeedbackText": false,
                             "hasHelpText": false,
-                            "helpTextId": "field-50-helptext",
+                            "helpTextId": "field-49-helptext",
                             "isDisabled": false,
                             "isInvalid": false,
                             "isReadOnly": false,
                             "isRequired": false,
-                            "labelId": "field-50-label",
-                            "nativeID": "field-50",
+                            "labelId": "field-49-label",
+                            "nativeID": "field-49",
                             "setHasFeedbackText": [Function],
                             "setHasHelpText": [Function],
                           }
                         }
                         hasFeedbackText={false}
                         hasHelpText={false}
-                        helpTextId="field-50-helptext"
+                        helpTextId="field-49-helptext"
                         isDisabled={false}
                         isInvalid={false}
                         isReadOnly={false}
                         isRequired={false}
-                        labelId="field-50-label"
-                        nativeID="field-50"
+                        labelId="field-49-label"
+                        nativeID="field-49"
                         setHasFeedbackText={[Function]}
                         setHasHelpText={[Function]}
                         state={
@@ -2780,11 +2780,11 @@ exports[`RecordScreen test suite renders 1`] = `
                               },
                             ]
                           }
-                          tintColor="#737373"
                           vbHeight={24}
                           vbWidth={24}
                         >
                           <RNSVGGroup
+                            color="#737373"
                             fill={
                               {
                                 "payload": 4278190080,
@@ -2963,32 +2963,32 @@ exports[`RecordScreen test suite renders 1`] = `
                         colorScheme="primary"
                         dataSet={{}}
                         defaultIsChecked={false}
-                        feedbackId="field-50-feedback"
+                        feedbackId="field-49-feedback"
                         formControlContext={
                           {
-                            "feedbackId": "field-50-feedback",
+                            "feedbackId": "field-49-feedback",
                             "hasFeedbackText": false,
                             "hasHelpText": false,
-                            "helpTextId": "field-50-helptext",
+                            "helpTextId": "field-49-helptext",
                             "isDisabled": false,
                             "isInvalid": false,
                             "isReadOnly": false,
                             "isRequired": false,
-                            "labelId": "field-50-label",
-                            "nativeID": "field-50",
+                            "labelId": "field-49-label",
+                            "nativeID": "field-49",
                             "setHasFeedbackText": [Function],
                             "setHasHelpText": [Function],
                           }
                         }
                         hasFeedbackText={false}
                         hasHelpText={false}
-                        helpTextId="field-50-helptext"
+                        helpTextId="field-49-helptext"
                         isDisabled={false}
                         isInvalid={false}
                         isReadOnly={false}
                         isRequired={false}
-                        labelId="field-50-label"
-                        nativeID="field-50"
+                        labelId="field-49-label"
+                        nativeID="field-49"
                         setHasFeedbackText={[Function]}
                         setHasHelpText={[Function]}
                         state={
@@ -3047,11 +3047,11 @@ exports[`RecordScreen test suite renders 1`] = `
                               },
                             ]
                           }
-                          tintColor="#737373"
                           vbHeight={24}
                           vbWidth={24}
                         >
                           <RNSVGGroup
+                            color="#737373"
                             fill={
                               {
                                 "payload": 4278190080,
@@ -3146,16 +3146,16 @@ exports[`RecordScreen test suite renders 1`] = `
         >
           <View
             dataSet={{}}
-            feedbackId="field-51-feedback"
+            feedbackId="field-50-feedback"
             hasFeedbackText={false}
             hasHelpText={false}
-            helpTextId="field-51-helptext"
+            helpTextId="field-50-helptext"
             isDisabled={false}
             isInvalid={false}
             isReadOnly={false}
             isRequired={false}
-            labelId="field-51-label"
-            nativeID="field-51-label"
+            labelId="field-50-label"
+            nativeID="field-50-label"
             setHasFeedbackText={[Function]}
             setHasHelpText={[Function]}
             style={
@@ -3324,32 +3324,32 @@ exports[`RecordScreen test suite renders 1`] = `
                           colorScheme="primary"
                           dataSet={{}}
                           defaultIsChecked={false}
-                          feedbackId="field-51-feedback"
+                          feedbackId="field-50-feedback"
                           formControlContext={
                             {
-                              "feedbackId": "field-51-feedback",
+                              "feedbackId": "field-50-feedback",
                               "hasFeedbackText": false,
                               "hasHelpText": false,
-                              "helpTextId": "field-51-helptext",
+                              "helpTextId": "field-50-helptext",
                               "isDisabled": false,
                               "isInvalid": false,
                               "isReadOnly": false,
                               "isRequired": false,
-                              "labelId": "field-51-label",
-                              "nativeID": "field-51",
+                              "labelId": "field-50-label",
+                              "nativeID": "field-50",
                               "setHasFeedbackText": [Function],
                               "setHasHelpText": [Function],
                             }
                           }
                           hasFeedbackText={false}
                           hasHelpText={false}
-                          helpTextId="field-51-helptext"
+                          helpTextId="field-50-helptext"
                           isDisabled={false}
                           isInvalid={false}
                           isReadOnly={false}
                           isRequired={false}
-                          labelId="field-51-label"
-                          nativeID="field-51"
+                          labelId="field-50-label"
+                          nativeID="field-50"
                           setHasFeedbackText={[Function]}
                           setHasHelpText={[Function]}
                           state={
@@ -3408,11 +3408,11 @@ exports[`RecordScreen test suite renders 1`] = `
                                 },
                               ]
                             }
-                            tintColor="#737373"
                             vbHeight={24}
                             vbWidth={24}
                           >
                             <RNSVGGroup
+                              color="#737373"
                               fill={
                                 {
                                   "payload": 4278190080,
@@ -3596,32 +3596,32 @@ exports[`RecordScreen test suite renders 1`] = `
                           colorScheme="primary"
                           dataSet={{}}
                           defaultIsChecked={false}
-                          feedbackId="field-51-feedback"
+                          feedbackId="field-50-feedback"
                           formControlContext={
                             {
-                              "feedbackId": "field-51-feedback",
+                              "feedbackId": "field-50-feedback",
                               "hasFeedbackText": false,
                               "hasHelpText": false,
-                              "helpTextId": "field-51-helptext",
+                              "helpTextId": "field-50-helptext",
                               "isDisabled": false,
                               "isInvalid": false,
                               "isReadOnly": false,
                               "isRequired": false,
-                              "labelId": "field-51-label",
-                              "nativeID": "field-51",
+                              "labelId": "field-50-label",
+                              "nativeID": "field-50",
                               "setHasFeedbackText": [Function],
                               "setHasHelpText": [Function],
                             }
                           }
                           hasFeedbackText={false}
                           hasHelpText={false}
-                          helpTextId="field-51-helptext"
+                          helpTextId="field-50-helptext"
                           isDisabled={false}
                           isInvalid={false}
                           isReadOnly={false}
                           isRequired={false}
-                          labelId="field-51-label"
-                          nativeID="field-51"
+                          labelId="field-50-label"
+                          nativeID="field-50"
                           setHasFeedbackText={[Function]}
                           setHasHelpText={[Function]}
                           state={
@@ -3680,11 +3680,11 @@ exports[`RecordScreen test suite renders 1`] = `
                                 },
                               ]
                             }
-                            tintColor="#737373"
                             vbHeight={24}
                             vbWidth={24}
                           >
                             <RNSVGGroup
+                              color="#737373"
                               fill={
                                 {
                                   "payload": 4278190080,
@@ -3877,32 +3877,32 @@ exports[`RecordScreen test suite renders 1`] = `
                           colorScheme="primary"
                           dataSet={{}}
                           defaultIsChecked={false}
-                          feedbackId="field-51-feedback"
+                          feedbackId="field-50-feedback"
                           formControlContext={
                             {
-                              "feedbackId": "field-51-feedback",
+                              "feedbackId": "field-50-feedback",
                               "hasFeedbackText": false,
                               "hasHelpText": false,
-                              "helpTextId": "field-51-helptext",
+                              "helpTextId": "field-50-helptext",
                               "isDisabled": false,
                               "isInvalid": false,
                               "isReadOnly": false,
                               "isRequired": false,
-                              "labelId": "field-51-label",
-                              "nativeID": "field-51",
+                              "labelId": "field-50-label",
+                              "nativeID": "field-50",
                               "setHasFeedbackText": [Function],
                               "setHasHelpText": [Function],
                             }
                           }
                           hasFeedbackText={false}
                           hasHelpText={false}
-                          helpTextId="field-51-helptext"
+                          helpTextId="field-50-helptext"
                           isDisabled={false}
                           isInvalid={false}
                           isReadOnly={false}
                           isRequired={false}
-                          labelId="field-51-label"
-                          nativeID="field-51"
+                          labelId="field-50-label"
+                          nativeID="field-50"
                           setHasFeedbackText={[Function]}
                           setHasHelpText={[Function]}
                           state={
@@ -3961,11 +3961,11 @@ exports[`RecordScreen test suite renders 1`] = `
                                 },
                               ]
                             }
-                            tintColor="#737373"
                             vbHeight={24}
                             vbWidth={24}
                           >
                             <RNSVGGroup
+                              color="#737373"
                               fill={
                                 {
                                   "payload": 4278190080,
@@ -4149,32 +4149,32 @@ exports[`RecordScreen test suite renders 1`] = `
                           colorScheme="primary"
                           dataSet={{}}
                           defaultIsChecked={false}
-                          feedbackId="field-51-feedback"
+                          feedbackId="field-50-feedback"
                           formControlContext={
                             {
-                              "feedbackId": "field-51-feedback",
+                              "feedbackId": "field-50-feedback",
                               "hasFeedbackText": false,
                               "hasHelpText": false,
-                              "helpTextId": "field-51-helptext",
+                              "helpTextId": "field-50-helptext",
                               "isDisabled": false,
                               "isInvalid": false,
                               "isReadOnly": false,
                               "isRequired": false,
-                              "labelId": "field-51-label",
-                              "nativeID": "field-51",
+                              "labelId": "field-50-label",
+                              "nativeID": "field-50",
                               "setHasFeedbackText": [Function],
                               "setHasHelpText": [Function],
                             }
                           }
                           hasFeedbackText={false}
                           hasHelpText={false}
-                          helpTextId="field-51-helptext"
+                          helpTextId="field-50-helptext"
                           isDisabled={false}
                           isInvalid={false}
                           isReadOnly={false}
                           isRequired={false}
-                          labelId="field-51-label"
-                          nativeID="field-51"
+                          labelId="field-50-label"
+                          nativeID="field-50"
                           setHasFeedbackText={[Function]}
                           setHasHelpText={[Function]}
                           state={
@@ -4233,11 +4233,11 @@ exports[`RecordScreen test suite renders 1`] = `
                                 },
                               ]
                             }
-                            tintColor="#737373"
                             vbHeight={24}
                             vbWidth={24}
                           >
                             <RNSVGGroup
+                              color="#737373"
                               fill={
                                 {
                                   "payload": 4278190080,
@@ -4422,32 +4422,32 @@ exports[`RecordScreen test suite renders 1`] = `
                         colorScheme="primary"
                         dataSet={{}}
                         defaultIsChecked={false}
-                        feedbackId="field-51-feedback"
+                        feedbackId="field-50-feedback"
                         formControlContext={
                           {
-                            "feedbackId": "field-51-feedback",
+                            "feedbackId": "field-50-feedback",
                             "hasFeedbackText": false,
                             "hasHelpText": false,
-                            "helpTextId": "field-51-helptext",
+                            "helpTextId": "field-50-helptext",
                             "isDisabled": false,
                             "isInvalid": false,
                             "isReadOnly": false,
                             "isRequired": false,
-                            "labelId": "field-51-label",
-                            "nativeID": "field-51",
+                            "labelId": "field-50-label",
+                            "nativeID": "field-50",
                             "setHasFeedbackText": [Function],
                             "setHasHelpText": [Function],
                           }
                         }
                         hasFeedbackText={false}
                         hasHelpText={false}
-                        helpTextId="field-51-helptext"
+                        helpTextId="field-50-helptext"
                         isDisabled={false}
                         isInvalid={false}
                         isReadOnly={false}
                         isRequired={false}
-                        labelId="field-51-label"
-                        nativeID="field-51"
+                        labelId="field-50-label"
+                        nativeID="field-50"
                         setHasFeedbackText={[Function]}
                         setHasHelpText={[Function]}
                         state={
@@ -4506,11 +4506,11 @@ exports[`RecordScreen test suite renders 1`] = `
                               },
                             ]
                           }
-                          tintColor="#737373"
                           vbHeight={24}
                           vbWidth={24}
                         >
                           <RNSVGGroup
+                            color="#737373"
                             fill={
                               {
                                 "payload": 4278190080,
@@ -4606,16 +4606,16 @@ exports[`RecordScreen test suite renders 1`] = `
         >
           <View
             dataSet={{}}
-            feedbackId="field-52-feedback"
+            feedbackId="field-51-feedback"
             hasFeedbackText={false}
             hasHelpText={false}
-            helpTextId="field-52-helptext"
+            helpTextId="field-51-helptext"
             isDisabled={false}
             isInvalid={false}
             isReadOnly={true}
             isRequired={false}
-            labelId="field-52-label"
-            nativeID="field-52-label"
+            labelId="field-51-label"
+            nativeID="field-51-label"
             setHasFeedbackText={[Function]}
             setHasHelpText={[Function]}
             style={
@@ -4704,7 +4704,7 @@ exports[`RecordScreen test suite renders 1`] = `
                 focusable={false}
                 importantForAccessibility="no"
                 isRequired={false}
-                nativeID="field-52-input"
+                nativeID="field-51-input"
                 onBlur={[Function]}
                 onFocus={[Function]}
                 onKeyPress={[Function]}
@@ -4776,11 +4776,11 @@ exports[`RecordScreen test suite renders 1`] = `
                     },
                   ]
                 }
-                tintColor="#737373"
                 vbHeight={24}
                 vbWidth={24}
               >
                 <RNSVGGroup
+                  color="#737373"
                   fill={
                     {
                       "payload": 4278190080,
@@ -4842,16 +4842,16 @@ exports[`RecordScreen test suite renders 1`] = `
         >
           <View
             dataSet={{}}
-            feedbackId="field-53-feedback"
+            feedbackId="field-52-feedback"
             hasFeedbackText={true}
             hasHelpText={false}
-            helpTextId="field-53-helptext"
+            helpTextId="field-52-helptext"
             isDisabled={false}
             isInvalid={false}
             isReadOnly={false}
             isRequired={false}
-            labelId="field-53-label"
-            nativeID="field-53-label"
+            labelId="field-52-label"
+            nativeID="field-52-label"
             setHasFeedbackText={[Function]}
             setHasHelpText={[Function]}
             style={
@@ -5929,16 +5929,16 @@ exports[`RecordScreen test suite renders 1`] = `
         >
           <View
             dataSet={{}}
-            feedbackId="field-54-feedback"
+            feedbackId="field-53-feedback"
             hasFeedbackText={false}
             hasHelpText={false}
-            helpTextId="field-54-helptext"
+            helpTextId="field-53-helptext"
             isDisabled={false}
             isInvalid={false}
             isReadOnly={false}
             isRequired={false}
-            labelId="field-54-label"
-            nativeID="field-54-label"
+            labelId="field-53-label"
+            nativeID="field-53-label"
             setHasFeedbackText={[Function]}
             setHasHelpText={[Function]}
             style={
@@ -5993,7 +5993,7 @@ exports[`RecordScreen test suite renders 1`] = `
               isRequired={false}
               maxLength={255}
               multiline={true}
-              nativeID="field-54-input"
+              nativeID="field-53-input"
               onBlur={[Function]}
               onChangeText={[Function]}
               onFocus={[Function]}
@@ -6046,16 +6046,16 @@ exports[`RecordScreen test suite renders 1`] = `
         >
           <View
             dataSet={{}}
-            feedbackId="field-55-feedback"
+            feedbackId="field-54-feedback"
             hasFeedbackText={false}
             hasHelpText={false}
-            helpTextId="field-55-helptext"
+            helpTextId="field-54-helptext"
             isDisabled={false}
             isInvalid={false}
             isReadOnly={false}
             isRequired={false}
-            labelId="field-55-label"
-            nativeID="field-55-label"
+            labelId="field-54-label"
+            nativeID="field-54-label"
             setHasFeedbackText={[Function]}
             setHasHelpText={[Function]}
             style={
@@ -6110,7 +6110,7 @@ exports[`RecordScreen test suite renders 1`] = `
               isRequired={false}
               maxLength={255}
               multiline={true}
-              nativeID="field-55-input"
+              nativeID="field-54-input"
               onBlur={[Function]}
               onChangeText={[Function]}
               onFocus={[Function]}
@@ -6161,16 +6161,16 @@ exports[`RecordScreen test suite renders 1`] = `
         >
           <View
             dataSet={{}}
-            feedbackId="field-56-feedback"
+            feedbackId="field-55-feedback"
             hasFeedbackText={false}
             hasHelpText={false}
-            helpTextId="field-56-helptext"
+            helpTextId="field-55-helptext"
             isDisabled={false}
             isInvalid={false}
             isReadOnly={false}
             isRequired={false}
-            labelId="field-56-label"
-            nativeID="field-56-label"
+            labelId="field-55-label"
+            nativeID="field-55-label"
             setHasFeedbackText={[Function]}
             setHasHelpText={[Function]}
             style={
@@ -6274,11 +6274,11 @@ exports[`RecordScreen test suite renders 1`] = `
                   ]
                 }
                 testID="add-photos-icon"
-                tintColor="#0891b2"
                 vbHeight={24}
                 vbWidth={24}
               >
                 <RNSVGGroup
+                  color="#0891b2"
                   fill={
                     {
                       "payload": 4278190080,
@@ -6579,11 +6579,11 @@ exports[`RecordScreen test suite renders 1`] = `
                   },
                 ]
               }
-              tintColor="#737373"
               vbHeight={24}
               vbWidth={24}
             >
               <RNSVGGroup
+                color="#737373"
                 fill={
                   {
                     "payload": 4278190080,

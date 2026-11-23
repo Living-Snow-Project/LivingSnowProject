@@ -1,0 +1,135 @@
+diff --git a/node_modules/native-base/lib/commonjs/hooks/useKeyboardDismissable.js b/node_modules/native-base/lib/commonjs/hooks/useKeyboardDismissable.js
+index e9364fb..1aff921 100644
+--- a/node_modules/native-base/lib/commonjs/hooks/useKeyboardDismissable.js
++++ b/node_modules/native-base/lib/commonjs/hooks/useKeyboardDismissable.js
+@@ -69,13 +69,12 @@ function useBackHandler({
+       return true;
+     };
+ 
+-    if (enabled) {
+-      _reactNative.BackHandler.addEventListener('hardwareBackPress', backHandler);
+-    } else {
+-      _reactNative.BackHandler.removeEventListener('hardwareBackPress', backHandler);
++    // BackHandler.removeEventListener was removed in React Native 0.77; use the subscription instead
++    if (!enabled) {
++      return undefined;
+     }
+-
+-    return () => _reactNative.BackHandler.removeEventListener('hardwareBackPress', backHandler);
++    const subscription = _reactNative.BackHandler.addEventListener('hardwareBackPress', backHandler);
++    return () => subscription.remove();
+   }, [enabled, callback]);
+ }
+ //# sourceMappingURL=useKeyboardDismissable.js.map
+\ No newline at end of file
+diff --git a/node_modules/native-base/lib/commonjs/utils/useResponsiveQuery/common.js b/node_modules/native-base/lib/commonjs/utils/useResponsiveQuery/common.js
+index ead9f23..f170259 100644
+--- a/node_modules/native-base/lib/commonjs/utils/useResponsiveQuery/common.js
++++ b/node_modules/native-base/lib/commonjs/utils/useResponsiveQuery/common.js
+@@ -70,7 +70,7 @@ const useDimensionsWithEnable = ({
+         }
+       }
+ 
+-      _reactNative.Dimensions.addEventListener('change', handleChange); // We might have missed an update between calling `get` in render and
++      const dimensionsSubscription = _reactNative.Dimensions.addEventListener('change', handleChange); // We might have missed an update between calling `get` in render and
+       // `addEventListener` in this handler, so we set it here. If there was
+       // no change, React will filter out this update as a no-op.
+ 
+@@ -79,7 +79,7 @@ const useDimensionsWithEnable = ({
+         window: _reactNative.Dimensions.get('window')
+       });
+       return () => {
+-        _reactNative.Dimensions.removeEventListener('change', handleChange);
++        dimensionsSubscription.remove();
+       };
+     }
+ 
+diff --git a/node_modules/native-base/lib/module/hooks/useKeyboardDismissable.js b/node_modules/native-base/lib/module/hooks/useKeyboardDismissable.js
+index 266ed74..ff8f3c7 100644
+--- a/node_modules/native-base/lib/module/hooks/useKeyboardDismissable.js
++++ b/node_modules/native-base/lib/module/hooks/useKeyboardDismissable.js
+@@ -50,13 +50,12 @@ export function useBackHandler({
+       return true;
+     };
+ 
+-    if (enabled) {
+-      BackHandler.addEventListener('hardwareBackPress', backHandler);
+-    } else {
+-      BackHandler.removeEventListener('hardwareBackPress', backHandler);
++    // BackHandler.removeEventListener was removed in React Native 0.77; use the subscription instead
++    if (!enabled) {
++      return undefined;
+     }
+-
+-    return () => BackHandler.removeEventListener('hardwareBackPress', backHandler);
++    const subscription = BackHandler.addEventListener('hardwareBackPress', backHandler);
++    return () => subscription.remove();
+   }, [enabled, callback]);
+ }
+ //# sourceMappingURL=useKeyboardDismissable.js.map
+\ No newline at end of file
+diff --git a/node_modules/native-base/lib/module/utils/useResponsiveQuery/common.js b/node_modules/native-base/lib/module/utils/useResponsiveQuery/common.js
+index 6625b43..7a69801 100644
+--- a/node_modules/native-base/lib/module/utils/useResponsiveQuery/common.js
++++ b/node_modules/native-base/lib/module/utils/useResponsiveQuery/common.js
+@@ -55,7 +55,7 @@ export const useDimensionsWithEnable = ({
+         }
+       }
+ 
+-      Dimensions.addEventListener('change', handleChange); // We might have missed an update between calling `get` in render and
++      const dimensionsSubscription = Dimensions.addEventListener('change', handleChange); // We might have missed an update between calling `get` in render and
+       // `addEventListener` in this handler, so we set it here. If there was
+       // no change, React will filter out this update as a no-op.
+ 
+@@ -63,7 +63,7 @@ export const useDimensionsWithEnable = ({
+         window: Dimensions.get('window')
+       });
+       return () => {
+-        Dimensions.removeEventListener('change', handleChange);
++        dimensionsSubscription.remove();
+       };
+     }
+ 
+diff --git a/node_modules/native-base/src/hooks/useKeyboardDismissable.ts b/node_modules/native-base/src/hooks/useKeyboardDismissable.ts
+index f3cfa44..2fda9bf 100644
+--- a/node_modules/native-base/src/hooks/useKeyboardDismissable.ts
++++ b/node_modules/native-base/src/hooks/useKeyboardDismissable.ts
+@@ -48,12 +48,11 @@ export function useBackHandler({ enabled, callback }: IParams) {
+       callback();
+       return true;
+     };
+-    if (enabled) {
+-      BackHandler.addEventListener('hardwareBackPress', backHandler);
+-    } else {
+-      BackHandler.removeEventListener('hardwareBackPress', backHandler);
++    // BackHandler.removeEventListener was removed in React Native 0.77; use the subscription instead
++    if (!enabled) {
++      return undefined;
+     }
+-    return () =>
+-      BackHandler.removeEventListener('hardwareBackPress', backHandler);
++    const subscription = BackHandler.addEventListener('hardwareBackPress', backHandler);
++    return () => subscription.remove();
+   }, [enabled, callback]);
+ }
+diff --git a/node_modules/native-base/src/utils/useResponsiveQuery/common.ts b/node_modules/native-base/src/utils/useResponsiveQuery/common.ts
+index a8123c0..0726d63 100644
+--- a/node_modules/native-base/src/utils/useResponsiveQuery/common.ts
++++ b/node_modules/native-base/src/utils/useResponsiveQuery/common.ts
+@@ -72,14 +72,14 @@ export const useDimensionsWithEnable = ({ enable }: { enable?: boolean }) => {
+           setDimensions(window);
+         }
+       }
+-      Dimensions.addEventListener('change', handleChange);
++      const dimensionsSubscription = Dimensions.addEventListener('change', handleChange);
+       // We might have missed an update between calling `get` in render and
+       // `addEventListener` in this handler, so we set it here. If there was
+       // no change, React will filter out this update as a no-op.
+       handleChange({ window: Dimensions.get('window') });
+ 
+       return () => {
+-        Dimensions.removeEventListener('change', handleChange);
++        dimensionsSubscription.remove();
+       };
+     }
+     return () => {};

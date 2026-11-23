@@ -1,6 +1,6 @@
 import React from "react";
 import { render, waitFor } from "@testing-library/react-native";
-import * as FileSystem from "expo-file-system";
+import * as FileSystem from "expo-file-system/legacy";
 import * as ImageManipulator from "expo-image-manipulator";
 import NetInfo, { NetInfoState } from "@react-native-community/netinfo";
 import {
@@ -19,7 +19,7 @@ import { MinimalAlgaeRecord } from "../../../types";
 // https://github.com/expo/expo/issues/23591
 jest.mock("expo-font");
 
-jest.mock("expo-file-system", () => ({
+jest.mock("expo-file-system/legacy", () => ({
   downloadAsync: jest.fn(() =>
     Promise.resolve({ status: 200, md5: "md5", uri: "uri" }),
   ),

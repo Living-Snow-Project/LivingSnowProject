@@ -25,10 +25,7 @@ module.exports = {
   ],
   moduleFileExtensions: ["ts", "tsx", "js"],
   preset: "jest-expo",
-  setupFilesAfterEnv: [
-    "./jesttest.setup.js",
-    "@testing-library/jest-native/extend-expect",
-  ],
+  setupFilesAfterEnv: ["./jesttest.setup.js"],
   transform: {
     "\\.[jt]sx?$": "babel-jest",
   },
