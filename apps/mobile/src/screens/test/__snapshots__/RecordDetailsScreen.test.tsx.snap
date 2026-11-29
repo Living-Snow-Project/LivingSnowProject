@@ -1,1363 +1,869 @@
 // Jest Snapshot v1, https://goo.gl/fbAQLP
 
 exports[`RecordDetailsScreen test suite example record with compiled photo 1`] = `
-<RNCSafeAreaProvider
-  onInsetsChange={[Function]}
-  style={
-    [
-      {
-        "flex": 1,
-      },
-      undefined,
-    ]
-  }
+<RCTScrollView
+  scrollEnabled={true}
 >
-  <RCTScrollView
-    contentContainerStyle={
-      [
-        {},
+  <View>
+    <View
+      style={
         {
-          "dataSet": {},
-        },
-        {},
-      ]
-    }
-    dataSet={{}}
-    style={{}}
-  >
-    <View>
+          "backgroundColor": {
+            "dynamic": {
+              "dark": "#1A202C",
+              "light": undefined,
+            },
+          },
+          "paddingBottom": 1,
+        }
+      }
+    >
       <View
-        dataSet={{}}
         style={
           {
-            "paddingBottom": 4,
+            "backgroundColor": {
+              "dynamic": {
+                "dark": "#5eb1ef",
+                "light": "#d5efff",
+              },
+            },
           }
         }
       >
-        <View
-          dataSet={{}}
+        <Text
           style={
-            {
-              "backgroundColor": "#7dd3fc",
-            }
-          }
-        >
-          <Text
-            dataSet={{}}
-            style={
+            [
               {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
                 "textAlign": "center",
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Data Sheet
-          </Text>
-        </View>
-        <View
-          dataSet={{}}
-          style={
-            {
-              "paddingLeft": 8,
-              "paddingRight": 8,
-            }
+              },
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
           }
         >
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Date: 2022-04-01
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Type: Sample
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Name: Helpful Individual
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Organization: Community Scientist
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Coordinates: 48.06727, -121.12165
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Tube Id: TUBE-1234
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Size: Fist
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Colors: Red, Pink
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Location Description: White Chuck Glacier, Glacier Peak Wilderness, WA
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Notes: Dark red algae in runnels
-          </Text>
-        </View>
+          Data Sheet
+        </Text>
       </View>
-      <Image
-        accessibilityLabel="static image"
-        alt="static image"
-        dataSet={{}}
-        onError={[Function]}
-        source={1}
+      <View
         style={
           {
-            "height": 750,
-            "maxWidth": "100%",
-            "width": 750,
+            "paddingLeft": 7,
+            "paddingRight": 7,
           }
         }
-      />
+      >
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Date: 2022-04-01
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Type: Sample
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Name: Helpful Individual
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Organization: Community Scientist
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Coordinates: 48.06727, -121.12165
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Tube Id: TUBE-1234
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Size: Fist
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Colors: Red, Pink
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Location Description: White Chuck Glacier, Glacier Peak Wilderness, WA
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Notes: Dark red algae in runnels
+        </Text>
+      </View>
     </View>
-  </RCTScrollView>
-</RNCSafeAreaProvider>
+    <Image
+      data-disable-theme={true}
+      source={
+        {
+          "testUri": "../../../apps/mobile/assets/images/splash.png",
+        }
+      }
+      style={
+        {
+          "height": 750,
+          "width": 750,
+        }
+      }
+    />
+  </View>
+</RCTScrollView>
 `;
 
 exports[`RecordDetailsScreen test suite sample with remote photos 1`] = `
-<RNCSafeAreaProvider
-  onInsetsChange={[Function]}
-  style={
-    [
-      {
-        "flex": 1,
-      },
-      undefined,
-    ]
-  }
+<RCTScrollView
+  scrollEnabled={true}
 >
-  <RCTScrollView
-    contentContainerStyle={
-      [
-        {},
+  <View>
+    <View
+      style={
         {
-          "dataSet": {},
-        },
-        {},
-      ]
-    }
-    dataSet={{}}
-    style={{}}
-  >
-    <View>
+          "backgroundColor": {
+            "dynamic": {
+              "dark": "#1A202C",
+              "light": undefined,
+            },
+          },
+          "paddingBottom": 1,
+        }
+      }
+    >
       <View
-        dataSet={{}}
         style={
           {
-            "paddingBottom": 4,
+            "backgroundColor": {
+              "dynamic": {
+                "dark": "#5eb1ef",
+                "light": "#d5efff",
+              },
+            },
           }
         }
       >
-        <View
-          dataSet={{}}
+        <Text
           style={
-            {
-              "backgroundColor": "#7dd3fc",
-            }
-          }
-        >
-          <Text
-            dataSet={{}}
-            style={
+            [
               {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
                 "textAlign": "center",
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Data Sheet
-          </Text>
-        </View>
-        <View
-          dataSet={{}}
-          style={
-            {
-              "paddingLeft": 8,
-              "paddingRight": 8,
-            }
+              },
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
           }
         >
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Date: 2021-09-16
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Type: Sample
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Name: test name
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Organization: test org
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Coordinates: -123.456, 96.96
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Tube Id: LAB-1337
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Size: Fist
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Colors: Red, Green
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Location Description: test location
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Notes: test notes
-          </Text>
-        </View>
+          Data Sheet
+        </Text>
       </View>
-      <Image
-        accessibilityLabel="Loaded"
-        alt="Loaded"
-        dataSet={{}}
-        onError={[Function]}
-        source={
-          {
-            "uri": "data:image/jpg;base64,0",
-          }
-        }
+      <View
         style={
           {
-            "height": 506,
-            "maxWidth": "100%",
-            "width": 750,
+            "paddingLeft": 7,
+            "paddingRight": 7,
           }
         }
-      />
-      <Image
-        accessibilityLabel="Loaded"
-        alt="Loaded"
-        dataSet={{}}
-        onError={[Function]}
-        source={
-          {
-            "uri": "data:image/jpg;base64,undefined",
+      >
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
           }
-        }
-        style={
-          {
-            "height": 1013,
-            "maxWidth": "100%",
-            "width": 750,
+        >
+          Date: 2021-09-16
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
           }
-        }
-      />
+        >
+          Type: Sample
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Name: test name
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Organization: test org
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Coordinates: -123.456, 96.96
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Tube Id: LAB-1337
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Size: Fist
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Colors: Red, Green
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Location Description: test location
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Notes: test notes
+        </Text>
+      </View>
     </View>
-  </RCTScrollView>
-</RNCSafeAreaProvider>
+    <Image
+      data-disable-theme={true}
+      source={
+        {
+          "height": 506,
+          "uri": "data:image/jpg;base64,ZG93bmxvYWRlZA==",
+          "width": 750,
+        }
+      }
+      style={
+        {
+          "height": 506,
+          "width": 750,
+        }
+      }
+    />
+    <Image
+      data-disable-theme={true}
+      source={
+        {
+          "height": 1013,
+          "uri": "data:image/jpg;base64,ZG93bmxvYWRlZA==",
+          "width": 750,
+        }
+      }
+      style={
+        {
+          "height": 1013,
+          "width": 750,
+        }
+      }
+    />
+  </View>
+</RCTScrollView>
 `;
 
 exports[`RecordDetailsScreen test suite sample with remote photos, offline mode 1`] = `
-<RNCSafeAreaProvider
-  onInsetsChange={[Function]}
-  style={
-    [
-      {
-        "flex": 1,
-      },
-      undefined,
-    ]
-  }
+<RCTScrollView
+  scrollEnabled={true}
 >
-  <RCTScrollView
-    contentContainerStyle={
-      [
-        {},
+  <View>
+    <View
+      style={
         {
-          "dataSet": {},
-        },
-        {},
-      ]
-    }
-    dataSet={{}}
-    style={{}}
-  >
-    <View>
+          "backgroundColor": {
+            "dynamic": {
+              "dark": "#1A202C",
+              "light": undefined,
+            },
+          },
+          "paddingBottom": 1,
+        }
+      }
+    >
       <View
-        dataSet={{}}
         style={
           {
-            "paddingBottom": 4,
+            "backgroundColor": {
+              "dynamic": {
+                "dark": "#5eb1ef",
+                "light": "#d5efff",
+              },
+            },
           }
         }
       >
-        <View
-          dataSet={{}}
+        <Text
           style={
-            {
-              "backgroundColor": "#7dd3fc",
-            }
-          }
-        >
-          <Text
-            dataSet={{}}
-            style={
+            [
               {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
                 "textAlign": "center",
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Data Sheet
-          </Text>
-        </View>
-        <View
-          dataSet={{}}
-          style={
-            {
-              "paddingLeft": 8,
-              "paddingRight": 8,
-            }
+              },
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
           }
         >
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Date: 2021-09-16
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Type: Sample
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Name: test name
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Organization: test org
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Coordinates: -123.456, 96.96
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Tube Id: LAB-1337
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Size: Fist
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Colors: Red, Green
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Location Description: test location
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Notes: test notes
-          </Text>
-        </View>
+          Data Sheet
+        </Text>
       </View>
       <View
-        dataSet={{}}
         style={
           {
-            "alignItems": "center",
-            "height": 506,
-            "justifyContent": "center",
-            "width": 750,
+            "paddingLeft": 7,
+            "paddingRight": 7,
           }
         }
       >
         <Text
-          dataSet={{}}
-          style={
-            {
-              "backgroundColor": undefined,
-              "color": "#171717",
-              "fontFamily": undefined,
-              "fontSize": 14,
-              "fontStyle": "normal",
-              "fontWeight": "400",
-              "letterSpacing": 0,
-              "lineHeight": 21,
-              "textDecorationLine": undefined,
-            }
-          }
-        >
-          Offline
-        </Text>
-        <Text
-          allowFontScaling={false}
-          dataSet={{}}
-          selectable={false}
           style={
             [
               {
-                "color": undefined,
-                "fontSize": 12,
+                "color": "hsla(0, 0%, 2%, 1)",
               },
-              {
-                "color": {
-                  "100": "#dcfce7",
-                  "200": "#bbf7d0",
-                  "300": "#86efac",
-                  "400": "#4ade80",
-                  "50": "#f0fdf4",
-                  "500": "#22c55e",
-                  "600": "#16a34a",
-                  "700": "#15803d",
-                  "800": "#166534",
-                  "900": "#14532d",
-                },
-                "fontSize": 28,
-                "height": 28,
-                "lineHeight": 28,
-                "width": 28,
-              },
-              {
-                "fontFamily": "ionicons",
-                "fontStyle": "normal",
-                "fontWeight": "normal",
-              },
-              {},
             ]
           }
-          testID="picture-icon"
         >
-          
-        </Text>
-      </View>
-      <View
-        dataSet={{}}
-        style={
-          {
-            "alignItems": "center",
-            "height": 1013,
-            "justifyContent": "center",
-            "width": 750,
-          }
-        }
-      >
-        <Text
-          dataSet={{}}
-          style={
-            {
-              "backgroundColor": undefined,
-              "color": "#171717",
-              "fontFamily": undefined,
-              "fontSize": 14,
-              "fontStyle": "normal",
-              "fontWeight": "400",
-              "letterSpacing": 0,
-              "lineHeight": 21,
-              "textDecorationLine": undefined,
-            }
-          }
-        >
-          Offline
+          Date: 2021-09-16
         </Text>
         <Text
-          allowFontScaling={false}
-          dataSet={{}}
-          selectable={false}
           style={
             [
               {
-                "color": undefined,
-                "fontSize": 12,
+                "color": "hsla(0, 0%, 2%, 1)",
               },
-              {
-                "color": {
-                  "100": "#dcfce7",
-                  "200": "#bbf7d0",
-                  "300": "#86efac",
-                  "400": "#4ade80",
-                  "50": "#f0fdf4",
-                  "500": "#22c55e",
-                  "600": "#16a34a",
-                  "700": "#15803d",
-                  "800": "#166534",
-                  "900": "#14532d",
-                },
-                "fontSize": 28,
-                "height": 28,
-                "lineHeight": 28,
-                "width": 28,
-              },
-              {
-                "fontFamily": "ionicons",
-                "fontStyle": "normal",
-                "fontWeight": "normal",
-              },
-              {},
             ]
           }
-          testID="picture-icon"
         >
-          
+          Type: Sample
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Name: test name
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Organization: test org
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Coordinates: -123.456, 96.96
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Tube Id: LAB-1337
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Size: Fist
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Colors: Red, Green
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Location Description: test location
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Notes: test notes
         </Text>
       </View>
     </View>
-  </RCTScrollView>
-</RNCSafeAreaProvider>
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "height": 506,
+          "justifyContent": "center",
+          "width": 750,
+        }
+      }
+    >
+      <Text
+        style={
+          [
+            {
+              "fontFamily": "Inter",
+            },
+            {
+              "color": "hsla(0, 0%, 2%, 1)",
+            },
+          ]
+        }
+      >
+        Offline
+      </Text>
+      <Text />
+    </View>
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "height": 1013,
+          "justifyContent": "center",
+          "width": 750,
+        }
+      }
+    >
+      <Text
+        style={
+          [
+            {
+              "fontFamily": "Inter",
+            },
+            {
+              "color": "hsla(0, 0%, 2%, 1)",
+            },
+          ]
+        }
+      >
+        Offline
+      </Text>
+      <Text />
+    </View>
+  </View>
+</RCTScrollView>
 `;
 
 exports[`RecordDetailsScreen test suite sample with remote photos, photo download fails 1`] = `
-<RNCSafeAreaProvider
-  onInsetsChange={[Function]}
-  style={
-    [
-      {
-        "flex": 1,
-      },
-      undefined,
-    ]
-  }
+<RCTScrollView
+  scrollEnabled={true}
 >
-  <RCTScrollView
-    contentContainerStyle={
-      [
-        {},
+  <View>
+    <View
+      style={
         {
-          "dataSet": {},
-        },
-        {},
-      ]
-    }
-    dataSet={{}}
-    style={{}}
-  >
-    <View>
+          "backgroundColor": {
+            "dynamic": {
+              "dark": "#1A202C",
+              "light": undefined,
+            },
+          },
+          "paddingBottom": 1,
+        }
+      }
+    >
       <View
-        dataSet={{}}
         style={
           {
-            "paddingBottom": 4,
+            "backgroundColor": {
+              "dynamic": {
+                "dark": "#5eb1ef",
+                "light": "#d5efff",
+              },
+            },
           }
         }
       >
-        <View
-          dataSet={{}}
+        <Text
           style={
-            {
-              "backgroundColor": "#7dd3fc",
-            }
-          }
-        >
-          <Text
-            dataSet={{}}
-            style={
+            [
               {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
                 "textAlign": "center",
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Data Sheet
-          </Text>
-        </View>
-        <View
-          dataSet={{}}
-          style={
-            {
-              "paddingLeft": 8,
-              "paddingRight": 8,
-            }
+              },
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
           }
         >
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Date: 2021-09-16
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Type: Sample
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Name: test name
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Organization: test org
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Coordinates: -123.456, 96.96
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Tube Id: LAB-1337
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Size: Fist
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Colors: Red, Green
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Location Description: test location
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            Notes: test notes
-          </Text>
-        </View>
+          Data Sheet
+        </Text>
       </View>
       <View
-        dataSet={{}}
         style={
           {
-            "alignItems": "center",
-            "height": 506,
-            "justifyContent": "center",
-            "width": 750,
+            "paddingLeft": 7,
+            "paddingRight": 7,
           }
         }
       >
         <Text
-          dataSet={{}}
-          style={
-            {
-              "backgroundColor": undefined,
-              "color": "#171717",
-              "fontFamily": undefined,
-              "fontSize": 14,
-              "fontStyle": "normal",
-              "fontWeight": "400",
-              "letterSpacing": 0,
-              "lineHeight": 21,
-              "textDecorationLine": undefined,
-            }
-          }
-        >
-          Error
-        </Text>
-        <Text
-          allowFontScaling={false}
-          dataSet={{}}
-          selectable={false}
           style={
             [
               {
-                "color": undefined,
-                "fontSize": 12,
+                "color": "hsla(0, 0%, 2%, 1)",
               },
-              {
-                "color": {
-                  "100": "#dcfce7",
-                  "200": "#bbf7d0",
-                  "300": "#86efac",
-                  "400": "#4ade80",
-                  "50": "#f0fdf4",
-                  "500": "#22c55e",
-                  "600": "#16a34a",
-                  "700": "#15803d",
-                  "800": "#166534",
-                  "900": "#14532d",
-                },
-                "fontSize": 28,
-                "height": 28,
-                "lineHeight": 28,
-                "width": 28,
-              },
-              {
-                "fontFamily": "ionicons",
-                "fontStyle": "normal",
-                "fontWeight": "normal",
-              },
-              {},
             ]
           }
-          testID="picture-icon"
         >
-          
-        </Text>
-      </View>
-      <View
-        dataSet={{}}
-        style={
-          {
-            "alignItems": "center",
-            "height": 1013,
-            "justifyContent": "center",
-            "width": 750,
-          }
-        }
-      >
-        <Text
-          dataSet={{}}
-          style={
-            {
-              "backgroundColor": undefined,
-              "color": "#171717",
-              "fontFamily": undefined,
-              "fontSize": 14,
-              "fontStyle": "normal",
-              "fontWeight": "400",
-              "letterSpacing": 0,
-              "lineHeight": 21,
-              "textDecorationLine": undefined,
-            }
-          }
-        >
-          Error
+          Date: 2021-09-16
         </Text>
         <Text
-          allowFontScaling={false}
-          dataSet={{}}
-          selectable={false}
           style={
             [
               {
-                "color": undefined,
-                "fontSize": 12,
+                "color": "hsla(0, 0%, 2%, 1)",
               },
-              {
-                "color": {
-                  "100": "#dcfce7",
-                  "200": "#bbf7d0",
-                  "300": "#86efac",
-                  "400": "#4ade80",
-                  "50": "#f0fdf4",
-                  "500": "#22c55e",
-                  "600": "#16a34a",
-                  "700": "#15803d",
-                  "800": "#166534",
-                  "900": "#14532d",
-                },
-                "fontSize": 28,
-                "height": 28,
-                "lineHeight": 28,
-                "width": 28,
-              },
-              {
-                "fontFamily": "ionicons",
-                "fontStyle": "normal",
-                "fontWeight": "normal",
-              },
-              {},
             ]
           }
-          testID="picture-icon"
         >
-          
+          Type: Sample
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Name: test name
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Organization: test org
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Coordinates: -123.456, 96.96
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Tube Id: LAB-1337
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Size: Fist
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Colors: Red, Green
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Location Description: test location
+        </Text>
+        <Text
+          style={
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Notes: test notes
         </Text>
       </View>
     </View>
-  </RCTScrollView>
-</RNCSafeAreaProvider>
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "height": 506,
+          "justifyContent": "center",
+          "width": 750,
+        }
+      }
+    >
+      <Text
+        style={
+          [
+            {
+              "fontFamily": "Inter",
+            },
+            {
+              "color": "hsla(0, 0%, 2%, 1)",
+            },
+          ]
+        }
+      >
+        Error
+      </Text>
+      <Text
+        allowFontScaling={false}
+        selectable={false}
+        style={
+          [
+            {
+              "color": "green",
+              "fontSize": 24,
+            },
+            undefined,
+            {
+              "fontFamily": "ionicons",
+              "fontStyle": "normal",
+              "fontWeight": "normal",
+            },
+            {},
+          ]
+        }
+        testID="picture-icon"
+      >
+        
+      </Text>
+    </View>
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "height": 1013,
+          "justifyContent": "center",
+          "width": 750,
+        }
+      }
+    >
+      <Text
+        style={
+          [
+            {
+              "fontFamily": "Inter",
+            },
+            {
+              "color": "hsla(0, 0%, 2%, 1)",
+            },
+          ]
+        }
+      >
+        Error
+      </Text>
+      <Text
+        allowFontScaling={false}
+        selectable={false}
+        style={
+          [
+            {
+              "color": "green",
+              "fontSize": 24,
+            },
+            undefined,
+            {
+              "fontFamily": "ionicons",
+              "fontStyle": "normal",
+              "fontWeight": "normal",
+            },
+            {},
+          ]
+        }
+        testID="picture-icon"
+      >
+        
+      </Text>
+    </View>
+  </View>
+</RCTScrollView>
 `;

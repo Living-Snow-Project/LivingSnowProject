@@ -1,91 +1,31 @@
 // Jest Snapshot v1, https://goo.gl/fbAQLP
 
 exports[`PhotoSelector test suite even number of photos 1`] = `
-<RNCSafeAreaProvider
-  onInsetsChange={[Function]}
+<View
   style={
     [
       {
-        "flex": 1,
+        "flexDirection": "column",
+        "gap": 2,
       },
-      undefined,
+      {
+        "opacity": 1,
+      },
     ]
   }
 >
   <View
-    dataSet={{}}
     style={
       {
-        "width": "100%",
+        "alignItems": "center",
+        "flexDirection": "row",
+        "gap": 2,
       }
     }
   >
-    <View
-      dataSet={{}}
-      feedbackId="field-1-feedback"
-      hasFeedbackText={false}
-      hasHelpText={false}
-      helpTextId="field-1-helptext"
-      isDisabled={false}
-      isInvalid={false}
-      isReadOnly={false}
-      isRequired={false}
-      labelId="field-1-label"
-      nativeID="field-1-label"
-      setHasFeedbackText={[Function]}
-      setHasHelpText={[Function]}
-      style={
-        {
-          "flexDirection": "row",
-          "justifyContent": "flex-start",
-          "marginBottom": 4,
-          "marginTop": 4,
-        }
-      }
-    >
-      <Text
-        dataSet={{}}
-        style={
-          {
-            "backgroundColor": undefined,
-            "color": "#737373",
-            "fontFamily": undefined,
-            "fontSize": 14,
-            "fontStyle": "normal",
-            "fontWeight": "500",
-            "letterSpacing": 0,
-            "lineHeight": 21,
-            "textDecorationLine": undefined,
-          }
-        }
-      >
-        Select Photos (limit 4)
-      </Text>
-    </View>
-    <View
-      accessibilityState={
-        {
-          "busy": undefined,
-          "checked": undefined,
-          "disabled": undefined,
-          "expanded": undefined,
-          "selected": undefined,
-        }
-      }
-      accessibilityValue={
-        {
-          "max": undefined,
-          "min": undefined,
-          "now": undefined,
-          "text": undefined,
-        }
-      }
-      accessible={true}
-      collapsable={false}
-      dataSet={{}}
-      focusable={true}
+    <Text
+      id="_r_2_"
       onBlur={[Function]}
-      onClick={[Function]}
       onFocus={[Function]}
       onResponderGrant={[Function]}
       onResponderMove={[Function]}
@@ -93,293 +33,149 @@ exports[`PhotoSelector test suite even number of photos 1`] = `
       onResponderTerminate={[Function]}
       onResponderTerminationRequest={[Function]}
       onStartShouldSetResponder={[Function]}
-      style={{}}
-      testID="photo-selector"
-    >
-      <View
-        dataSet={{}}
-        style={
-          {
-            "marginLeft": -8,
-            "marginRight": -8,
-          }
+      style={
+        {
+          "alignItems": "center",
+          "backgroundColor": "transparent",
+          "color": "hsla(0, 0%, 2%, 1)",
+          "cursor": "default",
+          "display": "flex",
+          "fontFamily": "Inter_500",
+          "lineHeight": 44,
         }
-      >
-        <View
-          dataSet={{}}
-          style={
-            {
-              "flexDirection": "row",
-            }
-          }
-        >
-          <View
-            dataSet={{}}
-            style={
-              {
-                "alignItems": "center",
-                "height": 372,
-                "justifyContent": "center",
-                "width": 248,
-              }
-            }
-          >
-            <ActivityIndicator
-              accessibilityLabel="loading"
-              accessible={true}
-              color="#0891b2"
-              size="large"
-              style={
-                [
-                  [
-                    {},
-                    {
-                      "dataSet": {},
-                    },
-                    {},
-                  ],
-                  undefined,
-                ]
-              }
-            />
-            <Text
-              dataSet={{}}
-              style={
-                {
-                  "backgroundColor": undefined,
-                  "color": "#171717",
-                  "fontFamily": undefined,
-                  "fontSize": 14,
-                  "fontStyle": "normal",
-                  "fontWeight": "400",
-                  "letterSpacing": 0,
-                  "lineHeight": 21,
-                  "textDecorationLine": undefined,
-                }
-              }
-            >
-              Loading
-            </Text>
-          </View>
-          <View
-            dataSet={{}}
-            style={{}}
-          />
-          <View
-            dataSet={{}}
-            style={
-              {
-                "paddingRight": 6,
-              }
-            }
-          />
-          <View
-            dataSet={{}}
-            style={{}}
-          />
-          <View
-            dataSet={{}}
-            style={
-              {
-                "alignItems": "center",
-                "height": 372,
-                "justifyContent": "center",
-                "width": 496,
-              }
-            }
-          >
-            <ActivityIndicator
-              accessibilityLabel="loading"
-              accessible={true}
-              color="#0891b2"
-              size="large"
-              style={
-                [
-                  [
-                    {},
-                    {
-                      "dataSet": {},
-                    },
-                    {},
-                  ],
-                  undefined,
-                ]
-              }
-            />
-            <Text
-              dataSet={{}}
-              style={
-                {
-                  "backgroundColor": undefined,
-                  "color": "#171717",
-                  "fontFamily": undefined,
-                  "fontSize": 14,
-                  "fontStyle": "normal",
-                  "fontWeight": "400",
-                  "letterSpacing": 0,
-                  "lineHeight": 21,
-                  "textDecorationLine": undefined,
-                }
-              }
-            >
-              Loading
-            </Text>
-          </View>
-        </View>
-      </View>
-    </View>
+      }
+      suppressHighlighting={true}
+    >
+      Select Photos (limit 4)
+    </Text>
   </View>
-</RNCSafeAreaProvider>
-`;
-
-exports[`PhotoSelector test suite odd number of photos 1`] = `
-<RNCSafeAreaProvider
-  onInsetsChange={[Function]}
-  style={
-    [
-      {
-        "flex": 1,
-      },
-      undefined,
-    ]
-  }
->
   <View
-    dataSet={{}}
-    style={
+    accessibilityState={
       {
-        "width": "100%",
+        "busy": undefined,
+        "checked": undefined,
+        "disabled": undefined,
+        "expanded": undefined,
+        "selected": undefined,
       }
     }
+    accessibilityValue={
+      {
+        "max": undefined,
+        "min": undefined,
+        "now": undefined,
+        "text": undefined,
+      }
+    }
+    accessible={true}
+    collapsable={false}
+    focusable={true}
+    onBlur={[Function]}
+    onClick={[Function]}
+    onFocus={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    testID="photo-selector"
   >
     <View
-      dataSet={{}}
-      feedbackId="field-2-feedback"
-      hasFeedbackText={false}
-      hasHelpText={false}
-      helpTextId="field-2-helptext"
-      isDisabled={false}
-      isInvalid={false}
-      isReadOnly={false}
-      isRequired={false}
-      labelId="field-2-label"
-      nativeID="field-2-label"
-      setHasFeedbackText={[Function]}
-      setHasHelpText={[Function]}
       style={
         {
-          "flexDirection": "row",
-          "justifyContent": "flex-start",
-          "marginBottom": 4,
-          "marginTop": 4,
+          "backgroundColor": {
+            "dynamic": {
+              "dark": "#1A202C",
+              "light": undefined,
+            },
+          },
+          "marginLeft": -2,
+          "marginRight": -2,
         }
       }
-    >
-      <Text
-        dataSet={{}}
-        style={
-          {
-            "backgroundColor": undefined,
-            "color": "#737373",
-            "fontFamily": undefined,
-            "fontSize": 14,
-            "fontStyle": "normal",
-            "fontWeight": "500",
-            "letterSpacing": 0,
-            "lineHeight": 21,
-            "textDecorationLine": undefined,
-          }
-        }
-      >
-        Select Photos (limit 4)
-      </Text>
-    </View>
-    <View
-      accessibilityState={
-        {
-          "busy": undefined,
-          "checked": undefined,
-          "disabled": undefined,
-          "expanded": undefined,
-          "selected": undefined,
-        }
-      }
-      accessibilityValue={
-        {
-          "max": undefined,
-          "min": undefined,
-          "now": undefined,
-          "text": undefined,
-        }
-      }
-      accessible={true}
-      collapsable={false}
-      dataSet={{}}
-      focusable={true}
-      onBlur={[Function]}
-      onClick={[Function]}
-      onFocus={[Function]}
-      onResponderGrant={[Function]}
-      onResponderMove={[Function]}
-      onResponderRelease={[Function]}
-      onResponderTerminate={[Function]}
-      onResponderTerminationRequest={[Function]}
-      onStartShouldSetResponder={[Function]}
-      style={{}}
-      testID="photo-selector"
     >
       <View
-        dataSet={{}}
         style={
           {
-            "marginLeft": -8,
-            "marginRight": -8,
+            "flexDirection": "row",
           }
         }
       >
         <View
-          dataSet={{}}
           style={
             {
               "alignItems": "center",
-              "height": 500,
+              "height": 372,
               "justifyContent": "center",
-              "width": 750,
+              "width": 248,
             }
           }
         >
-          <ActivityIndicator
-            accessibilityLabel="loading"
-            accessible={true}
-            color="#0891b2"
-            size="large"
-            style={
-              [
-                [
-                  {},
-                  {
-                    "dataSet": {},
-                  },
-                  {},
-                ],
-                undefined,
-              ]
-            }
-          />
-          <Text
-            dataSet={{}}
+          <View
             style={
               {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
+                "flexDirection": "column",
               }
+            }
+          >
+            <ActivityIndicator
+              size="large"
+            />
+          </View>
+          <Text
+            style={
+              [
+                {
+                  "fontFamily": "Inter",
+                },
+                {
+                  "color": "hsla(0, 0%, 2%, 1)",
+                },
+              ]
+            }
+          >
+            Loading
+          </Text>
+        </View>
+        <View
+          style={
+            {
+              "width": 6,
+            }
+          }
+        />
+        <View
+          style={
+            {
+              "alignItems": "center",
+              "height": 372,
+              "justifyContent": "center",
+              "width": 496,
+            }
+          }
+        >
+          <View
+            style={
+              {
+                "flexDirection": "column",
+              }
+            }
+          >
+            <ActivityIndicator
+              size="large"
+            />
+          </View>
+          <Text
+            style={
+              [
+                {
+                  "fontFamily": "Inter",
+                },
+                {
+                  "color": "hsla(0, 0%, 2%, 1)",
+                },
+              ]
             }
           >
             Loading
@@ -388,5 +184,141 @@ exports[`PhotoSelector test suite odd number of photos 1`] = `
       </View>
     </View>
   </View>
-</RNCSafeAreaProvider>
+</View>
+`;
+
+exports[`PhotoSelector test suite odd number of photos 1`] = `
+<View
+  style={
+    [
+      {
+        "flexDirection": "column",
+        "gap": 2,
+      },
+      {
+        "opacity": 1,
+      },
+    ]
+  }
+>
+  <View
+    style={
+      {
+        "alignItems": "center",
+        "flexDirection": "row",
+        "gap": 2,
+      }
+    }
+  >
+    <Text
+      id="_r_i_"
+      onBlur={[Function]}
+      onFocus={[Function]}
+      onResponderGrant={[Function]}
+      onResponderMove={[Function]}
+      onResponderRelease={[Function]}
+      onResponderTerminate={[Function]}
+      onResponderTerminationRequest={[Function]}
+      onStartShouldSetResponder={[Function]}
+      style={
+        {
+          "alignItems": "center",
+          "backgroundColor": "transparent",
+          "color": "hsla(0, 0%, 2%, 1)",
+          "cursor": "default",
+          "display": "flex",
+          "fontFamily": "Inter_500",
+          "lineHeight": 44,
+        }
+      }
+      suppressHighlighting={true}
+    >
+      Select Photos (limit 4)
+    </Text>
+  </View>
+  <View
+    accessibilityState={
+      {
+        "busy": undefined,
+        "checked": undefined,
+        "disabled": undefined,
+        "expanded": undefined,
+        "selected": undefined,
+      }
+    }
+    accessibilityValue={
+      {
+        "max": undefined,
+        "min": undefined,
+        "now": undefined,
+        "text": undefined,
+      }
+    }
+    accessible={true}
+    collapsable={false}
+    focusable={true}
+    onBlur={[Function]}
+    onClick={[Function]}
+    onFocus={[Function]}
+    onResponderGrant={[Function]}
+    onResponderMove={[Function]}
+    onResponderRelease={[Function]}
+    onResponderTerminate={[Function]}
+    onResponderTerminationRequest={[Function]}
+    onStartShouldSetResponder={[Function]}
+    testID="photo-selector"
+  >
+    <View
+      style={
+        {
+          "backgroundColor": {
+            "dynamic": {
+              "dark": "#1A202C",
+              "light": undefined,
+            },
+          },
+          "marginLeft": -2,
+          "marginRight": -2,
+        }
+      }
+    >
+      <View
+        style={
+          {
+            "alignItems": "center",
+            "height": 500,
+            "justifyContent": "center",
+            "width": 750,
+          }
+        }
+      >
+        <View
+          style={
+            {
+              "flexDirection": "column",
+            }
+          }
+        >
+          <ActivityIndicator
+            size="large"
+          />
+        </View>
+        <Text
+          style={
+            [
+              {
+                "fontFamily": "Inter",
+              },
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Loading
+        </Text>
+      </View>
+    </View>
+  </View>
+</View>
 `;

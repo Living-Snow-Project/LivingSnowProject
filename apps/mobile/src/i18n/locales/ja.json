@@ -36,12 +36,10 @@
     "recordType": "記録のタイプ",
     "slogan": "色づいた雪を見ましたか？目撃情報をシェアしてください！",
     "tubeId": "サンプル容器番号",
-
     "firstRunScreen": {
       "startReporting": "観察を報告する",
       "usage": "名前を入力するか、匿名のままにしてください。プロフィールはいつでも設定タブで更新できます."
     },
-
     "recordScreen": {
       "bloomDepth": "色づいた雪の深さ (最も近い推定値)",
       "colors": "色 (該当するものをすべて選んでください)",
@@ -57,7 +55,6 @@
       "snowpackThickness": "積雪深はどれくらいですか?",
       "underSnowpack": "雪の下の地表面は何ですか?"
     },
-
     "recordDetailsScreen": {
       "bloomDepth": "色づいた雪の深さ",
       "colors": "色",
@@ -97,6 +94,15 @@
       "gpsManualEntry": {
         "header": "座標を手動で入力しますか?",
         "body": "GPS 信号を取得できない場合やあとで手動で入力することもできます。このメッセージは設定で無効にできます."
+      },
+      "pendingRecord": {
+        "header": "削除の確認",
+        "body": "この保留中の記録を削除してもよろしいですか？"
+      },
+      "pendingRecordActions": {
+        "title": "保留中の記録",
+        "edit": "編集",
+        "delete": "削除"
       }
     }
   },

@@ -19,6 +19,10 @@ const postRecordNetworkError = (): string => {
       mockBackend.recordsUri,
       () => new HttpResponse(null, { status: 500 }),
     ),
+    http.post(
+      mockBackend.recordsUriV3,
+      () => new HttpResponse(null, { status: 500 }),
+    ),
   );
 
   return internalServerError;
@@ -28,6 +32,10 @@ const postRecordInternalServerError = (): string => {
   mswServer.use(
     http.post(
       mockBackend.recordsUri,
+      () => new HttpResponse(null, { status: 500 }),
+    ),
+    http.post(
+      mockBackend.recordsUriV3,
       () => new HttpResponse(null, { status: 500 }),
     ),
   );
@@ -41,6 +49,10 @@ const getRecordsNetworkError = (): string => {
       mockBackend.recordsUri,
       () => new HttpResponse(null, { status: 500 }),
     ),
+    http.get(
+      mockBackend.recordsUriV3,
+      () => new HttpResponse(null, { status: 500 }),
+    ),
   );
 
   return internalServerError;
@@ -50,6 +62,10 @@ const getRecordsInternalServerError = (): string => {
   mswServer.use(
     http.get(
       mockBackend.recordsUri,
+      () => new HttpResponse(null, { status: 500 }),
+    ),
+    http.get(
+      mockBackend.recordsUriV3,
       () => new HttpResponse(null, { status: 500 }),
     ),
   );
@@ -63,6 +79,10 @@ const postPhotoNetworkError = (): string => {
       mockBackend.photosUri,
       () => new HttpResponse(null, { status: 500 }),
     ),
+    http.post(
+      mockBackend.photosUriV3,
+      () => new HttpResponse(null, { status: 500 }),
+    ),
   );
 
   return internalServerError;
@@ -74,6 +94,10 @@ const postPhotoInternalServerError = (): string => {
       mockBackend.photosUri,
       () => new HttpResponse(null, { status: 500 }),
     ),
+    http.post(
+      mockBackend.photosUriV3,
+      () => new HttpResponse(null, { status: 500 }),
+    ),
   );
 
   return internalServerError;
@@ -81,15 +105,17 @@ const postPhotoInternalServerError = (): string => {
 
 const postPhotoSuccessThenFailure = (): string => {
   mswServer.use(
-    http.post(mockBackend.photosUri, () => {
-      postPhotoCount += 1;
+    ...[mockBackend.photosUri, mockBackend.photosUriV3].map((uri) =>
+      http.post(uri, () => {
+        postPhotoCount += 1;
 
-      if (postPhotoCount > 1) {
-        return new HttpResponse(null, { status: 500 });
-      }
+        if (postPhotoCount > 1) {
+          return new HttpResponse(null, { status: 500 });
+        }
 
-      return new HttpResponse(null, { status: 200 });
-    }),
+        return new HttpResponse(null, { status: 200 });
+      }),
+    ),
   );
 
   return internalServerError;

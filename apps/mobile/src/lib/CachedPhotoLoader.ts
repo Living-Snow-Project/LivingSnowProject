@@ -57,7 +57,8 @@ export async function getCachedPhoto({
   };
 
   // no action if static photo from require(...) or photo already on disk (pending photos scenario or still in RecordScreen first time)
-  if (typeof uri == "number" || uri.includes("file:///")) {
+  // (jest-expo returns an object for require(...) assets, so check for "not a string")
+  if (typeof uri != "string" || uri.includes("file:///")) {
     return { uri, state: "Loaded" };
   }
 

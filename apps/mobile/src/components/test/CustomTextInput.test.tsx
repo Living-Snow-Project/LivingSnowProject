@@ -2,7 +2,7 @@ import React from "react";
 import { Platform } from "react-native";
 import { ReactTestInstance } from "react-test-renderer";
 import { render, fireEvent } from "@testing-library/react-native";
-import { NativeBaseProviderForTesting } from "../../../jesttest.setup";
+import { ProvidersForTesting } from "../../../jesttest.setup";
 import { CustomTextInput } from "../forms/CustomTextInput";
 
 describe("CustomTextInput tests", () => {
@@ -16,9 +16,9 @@ describe("CustomTextInput tests", () => {
 
   function WrappedCustomTextInput() {
     return (
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <CustomTextInput {...props} />
-      </NativeBaseProviderForTesting>
+      </ProvidersForTesting>
     );
   }
 
@@ -76,7 +76,7 @@ describe("CustomTextInput tests", () => {
   test("submit text", () => {
     const onSubmitEditing = jest.fn();
     const { getByPlaceholderText } = render(
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <CustomTextInput
           label="test submitting"
           placeholder={props.placeholder}
@@ -84,7 +84,7 @@ describe("CustomTextInput tests", () => {
           onChangeText={() => {}}
           onSubmitEditing={onSubmitEditing}
         />
-      </NativeBaseProviderForTesting>,
+      </ProvidersForTesting>,
     );
 
     fireEvent(getByPlaceholderText(props.placeholder), "onSubmitEditing");

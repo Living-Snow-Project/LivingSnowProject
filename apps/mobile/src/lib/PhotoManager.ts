@@ -1,4 +1,5 @@
 import { v7 as uuidv7 } from "uuid";
+import { File } from "expo-file-system";
 import { RecordsApiV3 } from "@livingsnow/network";
 import { PendingPhotoV3, SelectedPhoto } from "../../types";
 import * as Storage from "./Storage";
@@ -18,6 +19,11 @@ export class UploadError extends Error {
 
     this.errorInfo = { ...info };
   }
+}
+
+// read a photo file from disk as raw bytes for upload
+async function readPhotoBytes(uri: string): Promise<Uint8Array> {
+  return new File(uri).bytes();
 }
 
 // TODO: setSelected
@@ -85,9 +91,12 @@ async function uploadSelectedV3(
     try {
       await promise;
       // TODO: delete the photo? (from /cache)
-      // TODO: read base64 string from MMKV
-      // TODO: need a new RecordsApiV3.postPhoto() that takes the base64 string
-      return await RecordsApiV3.postPhoto(cloudRecordId, photo.uri, requestId);
+      // TODO: read from MMKV
+      return await RecordsApiV3.postPhoto(
+        cloudRecordId,
+        await readPhotoBytes(photo.uri),
+        requestId,
+      );
     } catch (error) {
       failedPhotoUploads.push({ ...photo, requestId });
       // continue with reducer, otherwise failed photos are lost
@@ -152,7 +161,7 @@ async function retryPendingV3(): Promise<void> {
         // TODO: read from MMKV
         return await RecordsApiV3.postPhoto(
           currentPending.id,
-          pending.uri,
+          await readPhotoBytes(pending.uri),
           pending.requestId,
         );
       } catch (e) {

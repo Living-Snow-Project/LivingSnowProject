@@ -1,7 +1,7 @@
 import React from "react";
 import { Platform } from "react-native";
 import { fireEvent, render } from "@testing-library/react-native";
-import { NativeBaseProviderForTesting } from "../../../jesttest.setup";
+import { ProvidersForTesting } from "../../../jesttest.setup";
 import { HeaderButton } from "../screens";
 
 describe("HeaderButton test suite", () => {
@@ -10,14 +10,14 @@ describe("HeaderButton test suite", () => {
   test("renders left on ios", () => {
     const onPress = jest.fn();
     const { getByTestId, toJSON } = render(
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <HeaderButton
           testID={testID}
           iconName="snow"
           onPress={onPress}
           placement="left"
         />
-      </NativeBaseProviderForTesting>,
+      </ProvidersForTesting>,
     );
 
     fireEvent.press(getByTestId(testID));
@@ -29,14 +29,14 @@ describe("HeaderButton test suite", () => {
     Platform.OS = "android";
     const onPress = jest.fn();
     const { getByTestId, toJSON } = render(
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <HeaderButton
           testID={testID}
           iconName="snow"
           onPress={onPress}
           placement="right"
         />
-      </NativeBaseProviderForTesting>,
+      </ProvidersForTesting>,
     );
 
     Platform.OS = "ios";

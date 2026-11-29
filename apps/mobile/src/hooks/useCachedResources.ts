@@ -17,13 +17,14 @@ export function useCachedResources() {
       try {
         // load app config
         const appSettings = await loadAppConfig();
-        const resolved = appSettings === null ? DefaultAppSettings : appSettings;
+        const resolved =
+          appSettings === null ? DefaultAppSettings : appSettings;
         setAppSettings(resolved);
 
         // resolve locale: saved preference → device locale (if supported) → "en"
         const deviceLocale = getLocales()[0].languageCode ?? "en";
         const locale =
-          (resolved.language && SUPPORTED_LOCALES.includes(resolved.language))
+          resolved.language && SUPPORTED_LOCALES.includes(resolved.language)
             ? resolved.language
             : SUPPORTED_LOCALES.includes(deviceLocale)
               ? deviceLocale

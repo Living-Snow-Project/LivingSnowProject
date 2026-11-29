@@ -1,6 +1,6 @@
 import React from "react";
 import { render, fireEvent } from "@testing-library/react-native";
-import { NativeBaseProviderForTesting } from "../../../jesttest.setup";
+import { ProvidersForTesting } from "../../../jesttest.setup";
 import { SettingsScreen } from "../SettingsScreen";
 import { Placeholders } from "../../constants/Strings";
 import { getAppSettings } from "../../../AppSettings";
@@ -8,9 +8,9 @@ import { TestIds } from "../../constants/TestIds";
 
 function WrappedSettingsScreen() {
   return (
-    <NativeBaseProviderForTesting>
+    <ProvidersForTesting>
       <SettingsScreen />
-    </NativeBaseProviderForTesting>
+    </ProvidersForTesting>
   );
 }
 describe("SettingsScreen test suite", () => {
@@ -52,7 +52,11 @@ describe("SettingsScreen test suite", () => {
     const { getByTestId } = render(<WrappedSettingsScreen />);
     const { showGpsWarning } = getAppSettings();
 
-    fireEvent(getByTestId(TestIds.SettingsScreen.ShowGpsWarning), "onToggle");
+    fireEvent(
+      getByTestId(TestIds.SettingsScreen.ShowGpsWarning),
+      "onCheckedChange",
+      true,
+    );
 
     expect(getAppSettings().showGpsWarning).toEqual(!showGpsWarning);
   });

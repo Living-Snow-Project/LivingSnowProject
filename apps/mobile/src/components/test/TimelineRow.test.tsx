@@ -5,13 +5,13 @@ import {
   makeExamplePhoto,
   AlgaeRecord,
 } from "@livingsnow/record";
-import { NativeBaseProviderForTesting } from "../../../jesttest.setup";
+import { ProvidersForTesting } from "../../../jesttest.setup";
 import { TimelineRow } from "../screens";
 import { Labels } from "../../constants";
-import { MinimalAlgaeRecord } from "../../../types";
+import { MinimalAlgaeRecordV3 } from "../../../types";
 
 describe("TimelineRow test suite", () => {
-  const expectedRecord: MinimalAlgaeRecord = {
+  const expectedRecord: MinimalAlgaeRecordV3 = {
     record: {} as AlgaeRecord,
     photos: undefined,
   };
@@ -23,12 +23,12 @@ describe("TimelineRow test suite", () => {
 
   test("renders", () => {
     const { getByText, toJSON } = render(
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <TimelineRow
           record={expectedRecord.record}
           photos={expectedRecord.photos}
         />
-      </NativeBaseProviderForTesting>,
+      </ProvidersForTesting>,
     );
 
     // name = "test name"
@@ -41,12 +41,12 @@ describe("TimelineRow test suite", () => {
     expectedRecord.record.name = undefined;
 
     const { getByText } = render(
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <TimelineRow
           record={expectedRecord.record}
           photos={expectedRecord.photos}
         />
-      </NativeBaseProviderForTesting>,
+      </ProvidersForTesting>,
     );
 
     waitFor(() => getByText(Labels.DefaultName));

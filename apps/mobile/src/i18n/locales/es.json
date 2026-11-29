@@ -36,12 +36,10 @@
     "recordType": "Tipo",
     "slogan": "¿Ves nieve rosa? ¡Comparte tu observación!",
     "tubeId": "ID del Tubo",
-
     "firstRunScreen": {
       "startReporting": "Reportar una observación",
       "usage": "Ingresa tu nombre o permanece anónimo. Puedes actualizar tu perfil en cualquier momento desde la pestaña de Ajustes."
     },
-
     "recordScreen": {
       "bloomDepth": "¿Qué profundidad tiene el bloom (estimación más cercana)?",
       "colors": "Colores (selecciona todos los que correspondan)",
@@ -57,7 +55,6 @@
       "snowpackThickness": "¿Qué espesor tiene la capa de nieve?",
       "underSnowpack": "¿Qué hay debajo de la capa de nieve?"
     },
-
     "recordDetailsScreen": {
       "bloomDepth": "Profundidad del Bloom",
       "colors": "Colores",
@@ -97,6 +94,15 @@
       "gpsManualEntry": {
         "header": "¿Ingresar coordenadas manualmente?",
         "body": "Algunos usuarios ingresan las coordenadas manualmente si no pueden obtener señal GPS o cuando regresan a casa. Puedes desactivar este mensaje en Ajustes."
+      },
+      "pendingRecord": {
+        "header": "Confirmar eliminación",
+        "body": "¿Seguro que quieres eliminar este registro pendiente?"
+      },
+      "pendingRecordActions": {
+        "title": "Registro pendiente",
+        "edit": "Editar",
+        "delete": "Eliminar"
       }
     }
   },

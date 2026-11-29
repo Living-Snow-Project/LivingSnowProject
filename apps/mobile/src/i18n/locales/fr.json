@@ -36,12 +36,10 @@
     "recordType": "Type",
     "slogan": "Vous voyez de la neige rouge? Partagez votre observation!",
     "tubeId": "ID du tube",
-
     "firstRunScreen": {
       "startReporting": "Commencer à observer",
       "usage": "Saisissez votre nom ou restez anonyme. Vous pouvez mettre à jour votre profil à tout moment dans l'onglet Paramètres."
     },
-
     "recordScreen": {
       "bloomDepth": "Quelle est la profondeur du bloom (estimation la plus proche)?",
       "colors": "Couleurs (sélectionnez toutes celles qui s'appliquent)",
@@ -57,7 +55,6 @@
       "snowpackThickness": "Quelle est l’épaisseur du manteau neigeux?",
       "underSnowpack": "Qu’y a-t-il sous le manteau neigeux?"
     },
-
     "recordDetailsScreen": {
       "bloomDepth": "Profondeur du bloom",
       "colors": "Couleurs",
@@ -97,6 +94,15 @@
       "gpsManualEntry": {
         "header": "Saisir manuellement les coordonnées ?",
         "body": "Certains utilisateurs saisissent manuellement les coordonnées s’ils ne peuvent pas obtenir de signal GPS ou après être rentrés chez eux.\n\nCe message peut être désactivé dans les Paramètres."
+      },
+      "pendingRecord": {
+        "header": "Confirmer la suppression",
+        "body": "Voulez-vous vraiment supprimer cette observation en attente ?"
+      },
+      "pendingRecordActions": {
+        "title": "Observation en attente",
+        "edit": "Modifier",
+        "delete": "Supprimer"
       }
     }
   },

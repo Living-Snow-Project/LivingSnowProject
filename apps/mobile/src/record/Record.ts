@@ -1,7 +1,7 @@
 import { AlgaeRecordType } from "@livingsnow/record";
 import { Asset } from "expo-media-library";
 import { RecordDescription } from "../constants/Strings";
-import { LocalAlgaeRecord } from "../../types";
+import { MinimalAlgaeRecordV3 } from "../../types";
 
 type RecordTypeSelectorItem = {
   value: AlgaeRecordType;
@@ -16,7 +16,7 @@ const getAllRecordTypeSelectorItems = (): RecordTypeSelectorItem[] => [
 /* eslint-disable @typescript-eslint/no-var-requires */
 const examplePhoto = require("../../assets/images/splash.png");
 
-const productionExampleRecord = (): LocalAlgaeRecord => ({
+const productionExampleRecord = (): MinimalAlgaeRecordV3 => ({
   record: {
     id: "1234",
     type: "Sample",

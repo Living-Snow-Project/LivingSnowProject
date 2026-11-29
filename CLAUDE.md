@@ -19,7 +19,7 @@ This is a monorepo using Classic Yarn (v1.22.22) workspaces
 
 - **Framework**: React Native with Expo managed workflow
 - **Navigation**: React Navigation v6 with stack navigators
-- **UI Library**: NativeBase for consistent components
+- **UI Library**: Tamagui (v2) for consistent components
 - **State Management**: React hooks with context providers
 - **Data Storage**: AsyncStorage for local persistence
 - **Background Tasks**: Expo TaskManager for background sync

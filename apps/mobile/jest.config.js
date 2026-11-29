@@ -25,10 +25,11 @@ module.exports = {
   ],
   moduleFileExtensions: ["ts", "tsx", "js"],
   preset: "jest-expo",
-  setupFilesAfterEnv: [
-    "./jesttest.setup.js",
-    "@testing-library/jest-native/extend-expect",
+  // Tamagui ships ES modules, so it must be transformed like the Expo / React Native packages
+  transformIgnorePatterns: [
+    "node_modules/(?!((jest-)?react-native|@react-native(-community)?)|expo(nent)?|@expo(nent)?/.*|@expo-google-fonts/.*|react-navigation|@react-navigation/.*|@sentry/react-native|native-base|react-native-svg|tamagui|@tamagui/.*|@livingsnow/.*|uuid)",
   ],
+  setupFilesAfterEnv: ["./jesttest.setup.js"],
   transform: {
     "\\.[jt]sx?$": "babel-jest",
   },

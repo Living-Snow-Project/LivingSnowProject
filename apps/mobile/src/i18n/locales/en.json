@@ -36,12 +36,10 @@
     "recordType": "Type",
     "slogan": "See pink snow? Share your observation!",
     "tubeId": "Tube Id",
-
     "firstRunScreen": {
       "startReporting": "Report an observation",
       "usage": "Enter your name or remain anonymous. You can update your profile at any time in the Settings tab."
     },
-
     "recordScreen": {
       "bloomDepth": "How deep is the bloom(closest estimate)?",
       "colors": "Colors (select all that apply)",
@@ -57,7 +55,6 @@
       "snowpackThickness": "How thick is the snowpack?",
       "underSnowpack": "What is under the snowpack?"
     },
-
     "recordDetailsScreen": {
       "bloomDepth": "Bloom Depth",
       "colors": "Colors",
@@ -97,6 +94,15 @@
       "gpsManualEntry": {
         "header": "Enter coordinates manually?",
         "body": "Some users enter coordinates manually if they cannot acquire GPS signal or when they return home. This message can be disabled in Settings."
+      },
+      "pendingRecord": {
+        "header": "Confirm Delete",
+        "body": "Are you sure you want to delete this pending record?"
+      },
+      "pendingRecordActions": {
+        "title": "Pending record",
+        "edit": "Edit",
+        "delete": "Delete"
       }
     }
   },

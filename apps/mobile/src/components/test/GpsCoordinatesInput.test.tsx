@@ -3,7 +3,7 @@ import { render, fireEvent, waitFor } from "@testing-library/react-native";
 import * as Location from "expo-location";
 import { GpsCoordinatesInput } from "../forms/GpsCoordinatesInput";
 import { Placeholders } from "../../constants";
-import { NativeBaseProviderForTesting } from "../../../jesttest.setup";
+import { ProvidersForTesting } from "../../../jesttest.setup";
 
 describe("GpsCoordinatesInput tests", () => {
   const onSubmitEditingMock = jest.fn();
@@ -46,7 +46,7 @@ describe("GpsCoordinatesInput tests", () => {
 
   const renderGpsCoordinatesInput = () =>
     render(
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <GpsCoordinatesInput
           coordinates={{ latitude: undefined, longitude: undefined }}
           usingGps
@@ -54,7 +54,7 @@ describe("GpsCoordinatesInput tests", () => {
           onSubmitEditing={onSubmitEditingMock}
           setCoordinates={setCoordinatesMock}
         />
-      </NativeBaseProviderForTesting>,
+      </ProvidersForTesting>,
     );
 
   afterEach(() => {
@@ -95,7 +95,7 @@ describe("GpsCoordinatesInput tests", () => {
     requestForegroundPermissionsAsyncFailureMock();
 
     const { getByPlaceholderText } = render(
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <GpsCoordinatesInput
           coordinates={{ latitude: undefined, longitude: undefined }}
           usingGps
@@ -103,7 +103,7 @@ describe("GpsCoordinatesInput tests", () => {
           onSubmitEditing={onSubmitEditingMock}
           setCoordinates={setCoordinatesMock}
         />
-      </NativeBaseProviderForTesting>,
+      </ProvidersForTesting>,
     );
 
     await waitFor(() => getByPlaceholderText(Placeholders.GPS.NoPermissions));
@@ -123,7 +123,7 @@ describe("GpsCoordinatesInput tests", () => {
     requestForegroundPermissionsAsyncFailureMock();
 
     const { getByPlaceholderText } = render(
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <GpsCoordinatesInput
           coordinates={{ latitude: undefined, longitude: undefined }}
           usingGps
@@ -131,7 +131,7 @@ describe("GpsCoordinatesInput tests", () => {
           onSubmitEditing={onSubmitEditingMock}
           setCoordinates={setCoordinatesMock}
         />
-      </NativeBaseProviderForTesting>,
+      </ProvidersForTesting>,
     );
 
     await waitFor(() => getByPlaceholderText(Placeholders.GPS.NoPermissions));
@@ -151,7 +151,7 @@ describe("GpsCoordinatesInput tests", () => {
     };
 
     const { getByDisplayValue } = render(
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <GpsCoordinatesInput
           coordinates={coordinates}
           usingGps={false}
@@ -159,7 +159,7 @@ describe("GpsCoordinatesInput tests", () => {
           onSubmitEditing={onSubmitEditingMock}
           setCoordinates={setCoordinatesMock}
         />
-      </NativeBaseProviderForTesting>,
+      </ProvidersForTesting>,
     );
 
     await waitFor(() =>

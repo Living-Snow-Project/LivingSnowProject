@@ -36,12 +36,10 @@
     "recordType": "Typ",
     "slogan": "Sie sehen rosa Schnee? Teilen Sie Ihre Beobachtung!",
     "tubeId": "Röhrchen-ID",
-
     "firstRunScreen": {
       "startReporting": "Eine Beobachtung melden",
       "usage": "Geben Sie Ihren Namen ein oder bleiben Sie anonym. Sie können Ihr Profil jederzeit in den Einstellungen aktualisieren."
     },
-
     "recordScreen": {
       "bloomDepth": "Wie tief ist der Bloom (nächste Schätzung)?",
       "colors": "Farben (wählen Sie alle zutreffenden aus)",
@@ -57,7 +55,6 @@
       "snowpackThickness": "Wie dick ist die Schneedecke?",
       "underSnowpack": "Was befindet sich unter dem Schneedeck?"
     },
-
     "recordDetailsScreen": {
       "bloomDepth": "Wie tief ist der Bloom (nächste Schätzung)?",
       "colors": "Farben",
@@ -97,6 +94,15 @@
       "gpsManualEntry": {
         "header": "Koordinaten manuell eingeben?",
         "body": "Einige Benutzer geben Koordinaten manuell ein, wenn sie kein GPS-Signal erhalten oder erst zu Hause sind. Diese Meldung kann in den Einstellungen deaktiviert werden."
+      },
+      "pendingRecord": {
+        "header": "Löschen bestätigen",
+        "body": "Möchtest du diesen ausstehenden Eintrag wirklich löschen?"
+      },
+      "pendingRecordActions": {
+        "title": "Ausstehender Eintrag",
+        "edit": "Bearbeiten",
+        "delete": "Löschen"
       }
     }
   },

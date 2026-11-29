@@ -1,6 +1,6 @@
 import React from "react";
 import { render, waitFor } from "@testing-library/react-native";
-import { NativeBaseProviderForTesting } from "../../../jesttest.setup";
+import { ProvidersForTesting } from "../../../jesttest.setup";
 import { SelectedPhoto } from "../../../types";
 import { RootStackNavigationProp } from "../../navigation/Routes";
 import { ExpoPhotoSelector } from "../forms/ExpoPhotoSelector";
@@ -17,14 +17,14 @@ describe("PhotoSelector test suite", () => {
     ];
 
     const { getByText, toJSON } = render(
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <ExpoPhotoSelector
           recordId="123"
           photos={photos}
           setSelectedPhotos={() => {}}
           setStatus={() => {}}
         />
-      </NativeBaseProviderForTesting>,
+      </ProvidersForTesting>,
     );
 
     waitFor(() => getByText("Select Photos (limit 4)"));
@@ -38,14 +38,14 @@ describe("PhotoSelector test suite", () => {
     ];
 
     const { getByText, toJSON } = render(
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <ExpoPhotoSelector
           recordId="123"
           photos={photos}
           setSelectedPhotos={() => {}}
           setStatus={() => {}}
         />
-      </NativeBaseProviderForTesting>,
+      </ProvidersForTesting>,
     );
 
     waitFor(() => getByText("Select Photos (limit 4)"));

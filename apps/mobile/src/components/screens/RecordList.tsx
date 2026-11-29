@@ -1,7 +1,8 @@
 import React, { useMemo, useState } from "react";
 import { useNavigation } from "@react-navigation/native";
 import { Ionicons } from "@expo/vector-icons";
-import { Pressable } from "react-native";
+import { useTheme } from "tamagui";
+import { Alert, Pressable } from "react-native";
 import { TimelineScreenNavigationProp } from "../../navigation/Routes";
 import { Modal } from "../feedback";
 import { Divider } from "../layout";
@@ -12,7 +13,15 @@ import { productionExampleRecord } from "../../record/Record";
 import { IAlgaeRecords, LocalAlgaeRecordV3 } from "../../../types/AlgaeRecords";
 
 function ThreeDotsIcon() {
-  return <Ionicons name="ellipsis-horizontal-outline" size={22} />;
+  const theme = useTheme();
+  // use the theme text color so the icon is visible in dark mode
+  return (
+    <Ionicons
+      name="ellipsis-horizontal-outline"
+      size={22}
+      color={theme.color.val}
+    />
+  );
 }
 
 function ExampleRecordList() {
@@ -92,36 +101,41 @@ function PendingTimelineRow({
       requestId: localRecord.requestId,
     });
 
-  const menuTrigger = (props: any) => (
-    <Pressable {...props} testID={TestIds.RecordList.MenuTrigger}>
-      <ThreeDotsIcon />
-    </Pressable>
-  );
+  // native action sheet (Edit / Delete / Cancel); a Tamagui Menu was planned
+  // but is still pre-release, and Alert works the same on iOS and Android
+  const onPressMenu = () =>
+    Alert.alert(Labels.Modal.PendingRecordActions.title, undefined, [
+      {
+        text: Labels.Modal.PendingRecordActions.edit,
+        onPress: onEdit,
+      },
+      {
+        text: Labels.Modal.PendingRecordActions.delete,
+        style: "destructive",
+        onPress: onPressDelete,
+      },
+      { text: Labels.Modal.Cancel, style: "cancel" },
+    ]);
 
   const actionsMenu = (
     <>
       <Modal
-        body="Are you sure you want to delete this pending record?"
-        header="Confirm Delete"
+        body={Labels.Modal.PendingRecord.body}
+        header={Labels.Modal.PendingRecord.header}
         isOpen={isOpen}
         testId={TestIds.Modal.DeletePendingRecord}
         setIsOpen={setIsOpen}
         onConfirm={onConfirmDelete}
       />
-      {/* TODO: tamagui v2 has a Menu component but v1 does not <Menu trigger={menuTrigger}>
-        <Menu.Item
-          onPress={onEdit}
-          testID={TestIds.RecordList.EditRecordAction}
-        >
-          Edit
-        </Menu.Item>
-        <Menu.Item
-          onPress={onPressDelete}
-          testID={TestIds.RecordList.DeleteRecordAction}
-        >
-          Delete
-        </Menu.Item>
-      </Menu> */}
+      <Pressable
+        onPress={onPressMenu}
+        testID={TestIds.RecordList.MenuTrigger}
+        hitSlop={12}
+        accessibilityRole="button"
+        accessibilityLabel={Labels.Modal.PendingRecordActions.title}
+      >
+        <ThreeDotsIcon />
+      </Pressable>
     </>
   );
 

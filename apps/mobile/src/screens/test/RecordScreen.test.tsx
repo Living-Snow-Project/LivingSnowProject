@@ -8,7 +8,7 @@ import {
   jsonToRecord,
   //  makeExampleRecord,
 } from "@livingsnow/record";
-import { NativeBaseProviderForTesting } from "../../../jesttest.setup";
+import { ProvidersForTesting } from "../../../jesttest.setup";
 import {
   RecordScreenNavigationProp,
   RecordScreenRouteProp,
@@ -38,7 +38,7 @@ navigation.setOptions = (/*{
   headerRight: () => JSX.Element;
 }*/) => {
   //recordActionButton = (
-  //  <NativeBaseProviderForTesting>{headerRight()}</NativeBaseProviderForTesting>
+  //  <ProvidersForTesting>{headerRight()}</ProvidersForTesting>
   //);
 };
 
@@ -82,11 +82,11 @@ const customRender = async (
   route: RecordScreenRouteProp = defaultRouteProp,
 ) => {
   const result = render(
-    <NativeBaseProviderForTesting>
+    <ProvidersForTesting>
       <NavigationContainer>
         <RecordScreen navigation={navigation} route={route} />
       </NavigationContainer>
-    </NativeBaseProviderForTesting>,
+    </ProvidersForTesting>,
   );
 
   let coordinates = "123.456, -98.765";
@@ -100,7 +100,7 @@ const customRender = async (
   }
 
   // waitFor coordinates to render; the test finishes before watch location subscription set up
-  await waitFor(() => result.findByDisplayValue(coordinates));
+  await result.findByDisplayValue(coordinates);
 
   return result;
 };

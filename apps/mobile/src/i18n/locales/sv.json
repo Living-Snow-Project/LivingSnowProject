@@ -36,12 +36,10 @@
     "recordType": "Typ",
     "slogan": "Ser du rosa snö? Dela din observation!",
     "tubeId": "Rör-ID",
-
     "firstRunScreen": {
       "startReporting": "Rapportera en observation",
       "usage": "Ange ditt namn eller förbli anonym. Du kan uppdatera din profil när som helst i Inställningar."
     },
-
     "recordScreen": {
       "bloomDepth": "Hur djup är blomningen (närmaste uppskattning)?",
       "colors": "Färger (välj alla som gäller)",
@@ -57,7 +55,6 @@
       "snowpackThickness": "Hur tjock är snöpacken?",
       "underSnowpack": "Vad finns under snöpacken?"
     },
-
     "recordDetailsScreen": {
       "bloomDepth": "Blomningens djup",
       "colors": "Färger",
@@ -97,6 +94,15 @@
       "gpsManualEntry": {
         "header": "Ange koordinater manuellt?",
         "body": "Vissa användare anger koordinater manuellt om de inte kan få GPS-signal eller när de är hemma. Detta meddelande kan inaktiveras i Inställningar."
+      },
+      "pendingRecord": {
+        "header": "Bekräfta radering",
+        "body": "Är du säker på att du vill radera den här väntande registreringen?"
+      },
+      "pendingRecordActions": {
+        "title": "Väntande registrering",
+        "edit": "Redigera",
+        "delete": "Radera"
       }
     }
   },

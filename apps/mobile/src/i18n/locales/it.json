@@ -36,12 +36,10 @@
     "recordType": "Tipo",
     "slogan": "Vedi neve rosa? Condividi la tua osservazione!",
     "tubeId": "ID Tubo",
-
     "firstRunScreen": {
       "startReporting": "Segnala un’osservazione",
       "usage": "Inserisci il tuo nome oppure rimani anonimo. Puoi aggiornare il tuo profilo in qualsiasi momento nelle Impostazioni."
     },
-
     "recordScreen": {
       "bloomDepth": "Quanto è profondo il bloom (stima più vicina)?",
       "colors": "Colori (seleziona tutti quelli applicabili)",
@@ -57,7 +55,6 @@
       "snowpackThickness": "Quanto è spesso il manto nevoso?",
       "underSnowpack": "Cosa c’è sotto il manto nevoso?"
     },
-
     "recordDetailsScreen": {
       "bloomDepth": "Profondità del bloom",
       "colors": "Colori",
@@ -97,6 +94,15 @@
       "gpsManualEntry": {
         "header": "Inserire manualmente le coordinate?",
         "body": "Alcuni utenti inseriscono manualmente le coordinate se non ricevono il segnale GPS o quando tornano a casa. Questo messaggio può essere disabilitato nelle Impostazioni."
+      },
+      "pendingRecord": {
+        "header": "Conferma eliminazione",
+        "body": "Vuoi davvero eliminare questa registrazione in sospeso?"
+      },
+      "pendingRecordActions": {
+        "title": "Registrazione in sospeso",
+        "edit": "Modifica",
+        "delete": "Elimina"
       }
     }
   },

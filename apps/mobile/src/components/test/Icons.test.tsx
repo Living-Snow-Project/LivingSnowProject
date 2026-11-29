@@ -1,7 +1,7 @@
 import React from "react";
 import { Platform } from "react-native";
 import { render } from "@testing-library/react-native";
-import { NativeBaseProviderForTesting } from "../../../jesttest.setup";
+import { ProvidersForTesting } from "../../../jesttest.setup";
 import { PictureIcon, SnowIcon } from "../media";
 
 describe("Icons test suite", () => {
@@ -16,18 +16,18 @@ describe("Icons test suite", () => {
 
     test("picture icon", () => {
       const { toJSON } = render(
-        <NativeBaseProviderForTesting>
+        <ProvidersForTesting>
           <PictureIcon />
-        </NativeBaseProviderForTesting>,
+        </ProvidersForTesting>,
       );
       expect(toJSON()).toMatchSnapshot();
     });
 
     test("snow icon", () => {
       const { toJSON } = render(
-        <NativeBaseProviderForTesting>
+        <ProvidersForTesting>
           <SnowIcon />
-        </NativeBaseProviderForTesting>,
+        </ProvidersForTesting>,
       );
       expect(toJSON()).toMatchSnapshot();
     });
@@ -36,18 +36,18 @@ describe("Icons test suite", () => {
   describe("ios", () => {
     test("picture icon", () => {
       const { toJSON } = render(
-        <NativeBaseProviderForTesting>
+        <ProvidersForTesting>
           <PictureIcon />
-        </NativeBaseProviderForTesting>,
+        </ProvidersForTesting>,
       );
       expect(toJSON()).toMatchSnapshot();
     });
 
     test("snow icon", () => {
       const { toJSON } = render(
-        <NativeBaseProviderForTesting>
+        <ProvidersForTesting>
           <SnowIcon />
-        </NativeBaseProviderForTesting>,
+        </ProvidersForTesting>,
       );
       expect(toJSON()).toMatchSnapshot();
     });

@@ -1,247 +1,199 @@
 // Jest Snapshot v1, https://goo.gl/fbAQLP
 
 exports[`CustomTextInput tests renders on android 1`] = `
-<RNCSafeAreaProvider
-  onInsetsChange={[Function]}
+<View
   style={
     [
       {
-        "flex": 1,
+        "flexDirection": "column",
+        "gap": 2,
       },
-      undefined,
+      {
+        "opacity": 1,
+      },
     ]
   }
 >
   <View
-    dataSet={{}}
-    isInvalid={false}
-    isReadOnly={false}
-    isRequired={false}
     style={
       {
-        "width": "100%",
+        "alignItems": "center",
+        "flexDirection": "row",
+        "gap": 2,
       }
     }
   >
-    <View
-      dataSet={{}}
-      feedbackId="field-8-feedback"
-      hasFeedbackText={true}
-      hasHelpText={false}
-      helpTextId="field-8-helptext"
-      isDisabled={false}
-      isInvalid={false}
-      isReadOnly={false}
-      isRequired={false}
-      labelId="field-8-label"
-      nativeID="field-8-label"
-      setHasFeedbackText={[Function]}
-      setHasHelpText={[Function]}
-      style={
-        {
-          "flexDirection": "row",
-          "justifyContent": "flex-start",
-          "marginBottom": 4,
-          "marginTop": 4,
-        }
-      }
-    >
-      <Text
-        dataSet={{}}
-        style={
-          {
-            "backgroundColor": undefined,
-            "color": "#737373",
-            "fontFamily": undefined,
-            "fontSize": 14,
-            "fontStyle": "normal",
-            "fontWeight": "500",
-            "letterSpacing": 0,
-            "lineHeight": 21,
-            "textDecorationLine": undefined,
-          }
-        }
-      >
-        test custom text input
-      </Text>
-    </View>
-    <View
-      dataSet={{}}
-      isFocused={false}
+    <Text
+      id="_r_g_"
+      onBlur={[Function]}
+      onFocus={[Function]}
+      onResponderGrant={[Function]}
+      onResponderMove={[Function]}
+      onResponderRelease={[Function]}
+      onResponderTerminate={[Function]}
+      onResponderTerminationRequest={[Function]}
+      onStartShouldSetResponder={[Function]}
       style={
         {
           "alignItems": "center",
-          "borderColor": "#d4d4d4",
-          "borderRadius": 4,
-          "borderWidth": 1,
-          "flexDirection": "row",
-          "overflow": "hidden",
+          "backgroundColor": "transparent",
+          "color": "hsla(0, 0%, 2%, 1)",
+          "cursor": "default",
+          "display": "flex",
+          "fontFamily": "Inter_500",
+          "lineHeight": 44,
         }
       }
+      suppressHighlighting={true}
     >
-      <TextInput
-        accessibilityDescribedBy="field-8-feedback"
-        accessible={true}
-        blurOnSubmit={false}
-        dataSet={{}}
-        disabled={false}
-        editable={true}
-        isRequired={false}
-        maxLength={255}
-        nativeID="field-8-input"
-        onBlur={[Function]}
-        onChangeText={[MockFunction]}
-        onFocus={[Function]}
-        onKeyPress={[Function]}
-        onSubmitEditing={[Function]}
-        placeholder="custom text input placeholder"
-        placeholderTextColor="#a3a3a3"
-        readOnly={false}
-        required={false}
-        returnKeyType="done"
-        secureTextEntry={false}
-        style={
-          {
-            "backgroundColor": "transparent",
-            "color": "#171717",
-            "flex": 1,
-            "fontFamily": undefined,
-            "fontSize": 16,
-            "fontStyle": "normal",
-            "fontWeight": "400",
-            "height": "100%",
-            "paddingBottom": 8,
-            "paddingLeft": 12,
-            "paddingRight": 12,
-            "paddingTop": 8,
-            "width": "100%",
-          }
-        }
-      />
-    </View>
+      test custom text input
+    </Text>
   </View>
-</RNCSafeAreaProvider>
+  <TextInput
+    editable={true}
+    focusVisibleStyle={
+      {
+        "outlineColor": "hsla(0, 0%, 70%, 0.6)",
+        "outlineStyle": "solid",
+        "outlineWidth": 2,
+      }
+    }
+    focusable={true}
+    keyboardType="default"
+    maxLength={255}
+    onBlur={[Function]}
+    onChangeText={[Function]}
+    onFocus={[Function]}
+    onSubmitEditing={[Function]}
+    placeholder="custom text input placeholder"
+    returnKeyType="done"
+    secureTextEntry={false}
+    style={
+      {
+        "backgroundColor": "hsla(0, 0%, 93%, 1)",
+        "borderBottomColor": "hsla(0, 0%, 80%, 1)",
+        "borderBottomLeftRadius": 9,
+        "borderBottomRightRadius": 9,
+        "borderBottomWidth": 1,
+        "borderLeftColor": "hsla(0, 0%, 80%, 1)",
+        "borderLeftWidth": 1,
+        "borderRightColor": "hsla(0, 0%, 80%, 1)",
+        "borderRightWidth": 1,
+        "borderStyle": "solid",
+        "borderTopColor": "hsla(0, 0%, 80%, 1)",
+        "borderTopLeftRadius": 9,
+        "borderTopRightRadius": 9,
+        "borderTopWidth": 1,
+        "color": "hsla(0, 0%, 14%, 1)",
+        "fontFamily": "InterBold",
+        "fontSize": 18,
+        "height": 44,
+        "minWidth": 0,
+        "outlineWidth": 0,
+        "paddingLeft": 16,
+        "paddingRight": 16,
+      }
+    }
+    submitBehavior="submit"
+  />
+</View>
 `;
 
 exports[`CustomTextInput tests renders on ios 1`] = `
-<RNCSafeAreaProvider
-  onInsetsChange={[Function]}
+<View
   style={
     [
       {
-        "flex": 1,
+        "flexDirection": "column",
+        "gap": 2,
       },
-      undefined,
+      {
+        "opacity": 1,
+      },
     ]
   }
 >
   <View
-    dataSet={{}}
-    isInvalid={false}
-    isReadOnly={false}
-    isRequired={false}
     style={
       {
-        "width": "100%",
+        "alignItems": "center",
+        "flexDirection": "row",
+        "gap": 2,
       }
     }
   >
-    <View
-      dataSet={{}}
-      feedbackId="field-2-feedback"
-      hasFeedbackText={true}
-      hasHelpText={false}
-      helpTextId="field-2-helptext"
-      isDisabled={false}
-      isInvalid={false}
-      isReadOnly={false}
-      isRequired={false}
-      labelId="field-2-label"
-      nativeID="field-2-label"
-      setHasFeedbackText={[Function]}
-      setHasHelpText={[Function]}
-      style={
-        {
-          "flexDirection": "row",
-          "justifyContent": "flex-start",
-          "marginBottom": 4,
-          "marginTop": 4,
-        }
-      }
-    >
-      <Text
-        dataSet={{}}
-        style={
-          {
-            "backgroundColor": undefined,
-            "color": "#737373",
-            "fontFamily": undefined,
-            "fontSize": 14,
-            "fontStyle": "normal",
-            "fontWeight": "500",
-            "letterSpacing": 0,
-            "lineHeight": 21,
-            "textDecorationLine": undefined,
-          }
-        }
-      >
-        test custom text input
-      </Text>
-    </View>
-    <View
-      dataSet={{}}
-      isFocused={false}
+    <Text
+      id="_r_2_"
+      onBlur={[Function]}
+      onFocus={[Function]}
+      onResponderGrant={[Function]}
+      onResponderMove={[Function]}
+      onResponderRelease={[Function]}
+      onResponderTerminate={[Function]}
+      onResponderTerminationRequest={[Function]}
+      onStartShouldSetResponder={[Function]}
       style={
         {
           "alignItems": "center",
-          "borderColor": "#d4d4d4",
-          "borderRadius": 4,
-          "borderWidth": 1,
-          "flexDirection": "row",
-          "overflow": "hidden",
+          "backgroundColor": "transparent",
+          "color": "hsla(0, 0%, 2%, 1)",
+          "cursor": "default",
+          "display": "flex",
+          "fontFamily": "Inter_500",
+          "lineHeight": 44,
         }
       }
+      suppressHighlighting={true}
     >
-      <TextInput
-        accessibilityDescribedBy="field-2-feedback"
-        accessible={true}
-        blurOnSubmit={false}
-        dataSet={{}}
-        disabled={false}
-        editable={true}
-        isRequired={false}
-        maxLength={255}
-        nativeID="field-2-input"
-        onBlur={[Function]}
-        onChangeText={[MockFunction]}
-        onFocus={[Function]}
-        onKeyPress={[Function]}
-        onSubmitEditing={[Function]}
-        placeholder="custom text input placeholder"
-        placeholderTextColor="#a3a3a3"
-        readOnly={false}
-        required={false}
-        returnKeyType="done"
-        secureTextEntry={false}
-        style={
-          {
-            "backgroundColor": "transparent",
-            "color": "#171717",
-            "flex": 1,
-            "fontFamily": undefined,
-            "fontSize": 16,
-            "fontStyle": "normal",
-            "fontWeight": "400",
-            "height": "100%",
-            "paddingBottom": 8,
-            "paddingLeft": 12,
-            "paddingRight": 12,
-            "paddingTop": 8,
-            "width": "100%",
-          }
-        }
-      />
-    </View>
+      test custom text input
+    </Text>
   </View>
-</RNCSafeAreaProvider>
+  <TextInput
+    editable={true}
+    focusVisibleStyle={
+      {
+        "outlineColor": "hsla(0, 0%, 70%, 0.6)",
+        "outlineStyle": "solid",
+        "outlineWidth": 2,
+      }
+    }
+    focusable={true}
+    keyboardType="default"
+    maxLength={255}
+    onBlur={[Function]}
+    onChangeText={[Function]}
+    onFocus={[Function]}
+    onSubmitEditing={[Function]}
+    placeholder="custom text input placeholder"
+    returnKeyType="done"
+    secureTextEntry={false}
+    style={
+      {
+        "backgroundColor": "hsla(0, 0%, 93%, 1)",
+        "borderBottomColor": "hsla(0, 0%, 80%, 1)",
+        "borderBottomLeftRadius": 9,
+        "borderBottomRightRadius": 9,
+        "borderBottomWidth": 1,
+        "borderLeftColor": "hsla(0, 0%, 80%, 1)",
+        "borderLeftWidth": 1,
+        "borderRightColor": "hsla(0, 0%, 80%, 1)",
+        "borderRightWidth": 1,
+        "borderStyle": "solid",
+        "borderTopColor": "hsla(0, 0%, 80%, 1)",
+        "borderTopLeftRadius": 9,
+        "borderTopRightRadius": 9,
+        "borderTopWidth": 1,
+        "color": "hsla(0, 0%, 14%, 1)",
+        "fontFamily": "InterBold",
+        "fontSize": 18,
+        "height": 44,
+        "minWidth": 0,
+        "outlineWidth": 0,
+        "paddingLeft": 16,
+        "paddingRight": 16,
+      }
+    }
+    submitBehavior="submit"
+  />
+</View>
 `;

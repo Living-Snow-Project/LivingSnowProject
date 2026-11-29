@@ -222,6 +222,25 @@ export const Labels = {
         return i18n.t("labels.modal.gpsManualEntry.body");
       },
     },
+    PendingRecord: {
+      get header(): string {
+        return i18n.t("labels.modal.pendingRecord.header");
+      },
+      get body(): string {
+        return i18n.t("labels.modal.pendingRecord.body");
+      },
+    },
+    PendingRecordActions: {
+      get title(): string {
+        return i18n.t("labels.modal.pendingRecordActions.title");
+      },
+      get edit(): string {
+        return i18n.t("labels.modal.pendingRecordActions.edit");
+      },
+      get delete(): string {
+        return i18n.t("labels.modal.pendingRecordActions.delete");
+      },
+    },
   },
 };
 

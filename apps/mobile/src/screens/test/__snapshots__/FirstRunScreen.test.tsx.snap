@@ -1,386 +1,119 @@
 // Jest Snapshot v1, https://goo.gl/fbAQLP
 
 exports[`validates Welcome Screen navigation 1`] = `
-<RNCSafeAreaProvider
-  onInsetsChange={[Function]}
+<View
   style={
-    [
-      {
-        "flex": 1,
-      },
-      undefined,
-    ]
+    {
+      "marginTop": 7,
+      "paddingLeft": 13,
+      "paddingRight": 13,
+    }
   }
 >
   <View
-    dataSet={{}}
     style={
       {
-        "marginTop": 8,
-        "paddingLeft": 12,
-        "paddingRight": 12,
+        "alignItems": "center",
+        "flexDirection": "column",
       }
     }
   >
     <View
-      dataSet={{}}
       style={
         {
           "alignItems": "center",
+          "flexDirection": "row",
+          "justifyContent": "space-between",
         }
       }
     >
+      <Text />
+      <Text />
       <View
-        dataSet={{}}
         style={
           {
             "alignItems": "center",
-            "flexDirection": "row",
-            "justifyContent": "space-between",
+            "flexDirection": "column",
           }
         }
       >
-        <Text />
-        <View
-          dataSet={{}}
-          style={{}}
-        />
-        <Text />
-        <View
-          dataSet={{}}
-          style={{}}
-        />
-        <View
-          dataSet={{}}
+        <Text
           style={
-            {
-              "alignItems": "center",
-            }
+            [
+              {
+                "fontFamily": "Inter",
+                "fontSize": 28,
+                "fontWeight": "bold",
+                "lineHeight": 40,
+              },
+              {
+                "color": "#cf3897",
+              },
+            ]
           }
         >
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#db2777",
-                "fontFamily": undefined,
-                "fontSize": 20,
-                "fontStyle": "normal",
-                "fontWeight": "700",
-                "letterSpacing": 0,
-                "lineHeight": 30,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-              Living Snow Project  
-          </Text>
-        </View>
-        <View
-          dataSet={{}}
-          style={{}}
-        />
-        <Text />
-        <View
-          dataSet={{}}
-          style={{}}
-        />
-        <Text />
+            Living Snow Project  
+        </Text>
       </View>
-      <View
-        dataSet={{}}
-        style={{}}
-      />
-      <Text
-        dataSet={{}}
-        style={
-          {
-            "backgroundColor": undefined,
-            "color": "#ec4899",
-            "fontFamily": undefined,
-            "fontSize": 14,
-            "fontStyle": "normal",
-            "fontWeight": "400",
-            "letterSpacing": 0,
-            "lineHeight": 21,
-            "textDecorationLine": undefined,
-          }
-        }
-      >
-        See pink snow? Share your observation!
-      </Text>
+      <Text />
+      <Text />
     </View>
     <Text
-      dataSet={{}}
       style={
-        {
-          "backgroundColor": undefined,
-          "color": "#171717",
-          "fontFamily": undefined,
-          "fontSize": 14,
-          "fontStyle": "normal",
-          "fontWeight": "400",
-          "letterSpacing": 0,
-          "lineHeight": 21,
-          "marginBottom": 8,
-          "marginTop": 8,
-          "textDecorationLine": undefined,
-        }
+        [
+          {
+            "fontFamily": "Inter",
+          },
+          {
+            "color": "#d6409f",
+          },
+        ]
       }
     >
-      Enter your name or remain anonymous. You can update your profile at any time in the Settings tab.
+      See pink snow? Share your observation!
     </Text>
-    <View
-      dataSet={{}}
-      isInvalid={false}
-      isReadOnly={false}
-      isRequired={false}
-      style={
+  </View>
+  <Text
+    style={
+      [
         {
-          "width": "100%",
-        }
-      }
-    >
-      <View
-        dataSet={{}}
-        feedbackId="field-3-feedback"
-        hasFeedbackText={true}
-        hasHelpText={false}
-        helpTextId="field-3-helptext"
-        isDisabled={false}
-        isInvalid={false}
-        isReadOnly={false}
-        isRequired={false}
-        labelId="field-3-label"
-        nativeID="field-3-label"
-        setHasFeedbackText={[Function]}
-        setHasHelpText={[Function]}
-        style={
-          {
-            "flexDirection": "row",
-            "justifyContent": "flex-start",
-            "marginBottom": 4,
-            "marginTop": 4,
-          }
-        }
-      >
-        <Text
-          dataSet={{}}
-          style={
-            {
-              "backgroundColor": undefined,
-              "color": "#737373",
-              "fontFamily": undefined,
-              "fontSize": 14,
-              "fontStyle": "normal",
-              "fontWeight": "500",
-              "letterSpacing": 0,
-              "lineHeight": 21,
-              "textDecorationLine": undefined,
-            }
-          }
-        >
-          Name
-        </Text>
-      </View>
-      <View
-        dataSet={{}}
-        isFocused={false}
-        style={
-          {
-            "alignItems": "center",
-            "borderColor": "#d4d4d4",
-            "borderRadius": 4,
-            "borderWidth": 1,
-            "flexDirection": "row",
-            "overflow": "hidden",
-          }
-        }
-      >
-        <TextInput
-          accessibilityDescribedBy="field-3-feedback"
-          accessible={true}
-          blurOnSubmit={false}
-          dataSet={{}}
-          disabled={false}
-          editable={true}
-          isRequired={false}
-          maxLength={50}
-          nativeID="field-3-input"
-          onBlur={[Function]}
-          onChangeText={[Function]}
-          onFocus={[Function]}
-          onKeyPress={[Function]}
-          onSubmitEditing={[Function]}
-          placeholder="Enter your name"
-          placeholderTextColor="#a3a3a3"
-          readOnly={false}
-          required={false}
-          returnKeyType="done"
-          secureTextEntry={false}
-          style={
-            {
-              "backgroundColor": "transparent",
-              "color": "#171717",
-              "flex": 1,
-              "fontFamily": undefined,
-              "fontSize": 16,
-              "fontStyle": "normal",
-              "fontWeight": "400",
-              "height": "100%",
-              "paddingBottom": 8,
-              "paddingLeft": 12,
-              "paddingRight": 12,
-              "paddingTop": 8,
-              "width": "100%",
-            }
-          }
-        />
-      </View>
-    </View>
-    <View
-      dataSet={{}}
-      isInvalid={false}
-      isReadOnly={false}
-      isRequired={false}
-      style={
+          "fontFamily": "Inter",
+          "marginBottom": 7,
+          "marginTop": 7,
+        },
         {
-          "width": "100%",
-        }
-      }
-    >
-      <View
-        dataSet={{}}
-        feedbackId="field-4-feedback"
-        hasFeedbackText={true}
-        hasHelpText={false}
-        helpTextId="field-4-helptext"
-        isDisabled={false}
-        isInvalid={false}
-        isReadOnly={false}
-        isRequired={false}
-        labelId="field-4-label"
-        nativeID="field-4-label"
-        setHasFeedbackText={[Function]}
-        setHasHelpText={[Function]}
-        style={
-          {
-            "flexDirection": "row",
-            "justifyContent": "flex-start",
-            "marginBottom": 4,
-            "marginTop": 4,
-          }
-        }
-      >
-        <Text
-          dataSet={{}}
-          style={
-            {
-              "backgroundColor": undefined,
-              "color": "#737373",
-              "fontFamily": undefined,
-              "fontSize": 14,
-              "fontStyle": "normal",
-              "fontWeight": "500",
-              "letterSpacing": 0,
-              "lineHeight": 21,
-              "textDecorationLine": undefined,
-            }
-          }
-        >
-          Organization
-        </Text>
-      </View>
-      <View
-        dataSet={{}}
-        isFocused={false}
-        style={
-          {
-            "alignItems": "center",
-            "borderColor": "#d4d4d4",
-            "borderRadius": 4,
-            "borderWidth": 1,
-            "flexDirection": "row",
-            "overflow": "hidden",
-          }
-        }
-      >
-        <TextInput
-          accessibilityDescribedBy="field-4-feedback"
-          accessible={true}
-          blurOnSubmit={true}
-          dataSet={{}}
-          disabled={false}
-          editable={true}
-          isRequired={false}
-          maxLength={50}
-          nativeID="field-4-input"
-          onBlur={[Function]}
-          onChangeText={[Function]}
-          onFocus={[Function]}
-          onKeyPress={[Function]}
-          onSubmitEditing={[Function]}
-          placeholder="Enter organization you belong to (if any)"
-          placeholderTextColor="#a3a3a3"
-          readOnly={false}
-          required={false}
-          returnKeyType="done"
-          secureTextEntry={false}
-          style={
-            {
-              "backgroundColor": "transparent",
-              "color": "#171717",
-              "flex": 1,
-              "fontFamily": undefined,
-              "fontSize": 16,
-              "fontStyle": "normal",
-              "fontWeight": "400",
-              "height": "100%",
-              "paddingBottom": 8,
-              "paddingLeft": 12,
-              "paddingRight": 12,
-              "paddingTop": 8,
-              "width": "100%",
-            }
-          }
-        />
-      </View>
-    </View>
+          "color": "hsla(0, 0%, 2%, 1)",
+        },
+      ]
+    }
+  >
+    Enter your name or remain anonymous. You can update your profile at any time in the Settings tab.
+  </Text>
+  <View
+    style={
+      [
+        {
+          "flexDirection": "column",
+          "gap": 2,
+        },
+        {
+          "opacity": 1,
+        },
+      ]
+    }
+  >
     <View
-      dataSet={{}}
       style={
         {
           "alignItems": "center",
+          "flexDirection": "row",
+          "gap": 2,
         }
       }
     >
-      <View
-        accessibilityRole="button"
-        accessibilityState={
-          {
-            "busy": undefined,
-            "checked": undefined,
-            "disabled": undefined,
-            "expanded": undefined,
-            "selected": undefined,
-          }
-        }
-        accessibilityValue={
-          {
-            "max": undefined,
-            "min": undefined,
-            "now": undefined,
-            "text": undefined,
-          }
-        }
-        accessible={true}
-        collapsable={false}
-        colorScheme="primary"
-        dataSet={{}}
-        focusable={true}
+      <Text
+        id="_r_5_"
         onBlur={[Function]}
-        onClick={[Function]}
         onFocus={[Function]}
         onResponderGrant={[Function]}
         onResponderMove={[Function]}
@@ -391,55 +124,236 @@ exports[`validates Welcome Screen navigation 1`] = `
         style={
           {
             "alignItems": "center",
-            "backgroundColor": "#0891b2",
-            "borderRadius": 4,
-            "flexDirection": "row",
-            "justifyContent": "center",
-            "marginTop": 20,
-            "paddingBottom": 10,
-            "paddingLeft": 12,
-            "paddingRight": 12,
-            "paddingTop": 10,
-            "width": 200,
+            "backgroundColor": "transparent",
+            "color": "hsla(0, 0%, 2%, 1)",
+            "cursor": "default",
+            "display": "flex",
+            "fontFamily": "Inter_500",
+            "lineHeight": 44,
           }
         }
+        suppressHighlighting={true}
       >
-        <View
-          dataSet={{}}
-          style={
-            {
-              "alignItems": "center",
-              "flexDirection": "row",
-            }
+        Name
+      </Text>
+    </View>
+    <TextInput
+      editable={true}
+      focusVisibleStyle={
+        {
+          "outlineColor": "hsla(0, 0%, 70%, 0.6)",
+          "outlineStyle": "solid",
+          "outlineWidth": 2,
+        }
+      }
+      focusable={true}
+      keyboardType="default"
+      maxLength={50}
+      onBlur={[Function]}
+      onChangeText={[Function]}
+      onFocus={[Function]}
+      onSubmitEditing={[Function]}
+      placeholder="Enter your name"
+      returnKeyType="done"
+      secureTextEntry={false}
+      style={
+        {
+          "backgroundColor": "hsla(0, 0%, 93%, 1)",
+          "borderBottomColor": "hsla(0, 0%, 80%, 1)",
+          "borderBottomLeftRadius": 9,
+          "borderBottomRightRadius": 9,
+          "borderBottomWidth": 1,
+          "borderLeftColor": "hsla(0, 0%, 80%, 1)",
+          "borderLeftWidth": 1,
+          "borderRightColor": "hsla(0, 0%, 80%, 1)",
+          "borderRightWidth": 1,
+          "borderStyle": "solid",
+          "borderTopColor": "hsla(0, 0%, 80%, 1)",
+          "borderTopLeftRadius": 9,
+          "borderTopRightRadius": 9,
+          "borderTopWidth": 1,
+          "color": "hsla(0, 0%, 14%, 1)",
+          "fontFamily": "InterBold",
+          "fontSize": 18,
+          "height": 44,
+          "minWidth": 0,
+          "outlineWidth": 0,
+          "paddingLeft": 16,
+          "paddingRight": 16,
+        }
+      }
+      submitBehavior="submit"
+    />
+  </View>
+  <View
+    style={
+      [
+        {
+          "flexDirection": "column",
+          "gap": 2,
+        },
+        {
+          "opacity": 1,
+        },
+      ]
+    }
+  >
+    <View
+      style={
+        {
+          "alignItems": "center",
+          "flexDirection": "row",
+          "gap": 2,
+        }
+      }
+    >
+      <Text
+        id="_r_b_"
+        onBlur={[Function]}
+        onFocus={[Function]}
+        onResponderGrant={[Function]}
+        onResponderMove={[Function]}
+        onResponderRelease={[Function]}
+        onResponderTerminate={[Function]}
+        onResponderTerminationRequest={[Function]}
+        onStartShouldSetResponder={[Function]}
+        style={
+          {
+            "alignItems": "center",
+            "backgroundColor": "transparent",
+            "color": "hsla(0, 0%, 2%, 1)",
+            "cursor": "default",
+            "display": "flex",
+            "fontFamily": "Inter_500",
+            "lineHeight": 44,
           }
-          test={true}
-        >
-          <View
-            dataSet={{}}
-            style={{}}
-          >
-            <Text
-              dataSet={{}}
-              style={
-                {
-                  "backgroundColor": undefined,
-                  "color": "#fafafa",
-                  "fontFamily": undefined,
-                  "fontSize": 14,
-                  "fontStyle": "normal",
-                  "fontWeight": "400",
-                  "letterSpacing": 0,
-                  "lineHeight": 21,
-                  "textDecorationLine": undefined,
-                }
-              }
-            >
-              Report an observation
-            </Text>
-          </View>
-        </View>
-      </View>
+        }
+        suppressHighlighting={true}
+      >
+        Organization
+      </Text>
+    </View>
+    <TextInput
+      editable={true}
+      focusVisibleStyle={
+        {
+          "outlineColor": "hsla(0, 0%, 70%, 0.6)",
+          "outlineStyle": "solid",
+          "outlineWidth": 2,
+        }
+      }
+      focusable={true}
+      keyboardType="default"
+      maxLength={50}
+      onBlur={[Function]}
+      onChangeText={[Function]}
+      onFocus={[Function]}
+      onSubmitEditing={[Function]}
+      placeholder="Enter organization you belong to (if any)"
+      returnKeyType="done"
+      secureTextEntry={false}
+      style={
+        {
+          "backgroundColor": "hsla(0, 0%, 93%, 1)",
+          "borderBottomColor": "hsla(0, 0%, 80%, 1)",
+          "borderBottomLeftRadius": 9,
+          "borderBottomRightRadius": 9,
+          "borderBottomWidth": 1,
+          "borderLeftColor": "hsla(0, 0%, 80%, 1)",
+          "borderLeftWidth": 1,
+          "borderRightColor": "hsla(0, 0%, 80%, 1)",
+          "borderRightWidth": 1,
+          "borderStyle": "solid",
+          "borderTopColor": "hsla(0, 0%, 80%, 1)",
+          "borderTopLeftRadius": 9,
+          "borderTopRightRadius": 9,
+          "borderTopWidth": 1,
+          "color": "hsla(0, 0%, 14%, 1)",
+          "fontFamily": "InterBold",
+          "fontSize": 18,
+          "height": 44,
+          "minWidth": 0,
+          "outlineWidth": 0,
+          "paddingLeft": 16,
+          "paddingRight": 16,
+        }
+      }
+      submitBehavior="blurAndSubmit"
+    />
+  </View>
+  <View
+    style={
+      {
+        "alignItems": "center",
+      }
+    }
+  >
+    <View
+      accessible={true}
+      focusVisibleStyle={
+        {
+          "outlineColor": "hsla(0, 0%, 70%, 0.6)",
+          "outlineStyle": "solid",
+          "outlineWidth": 2,
+        }
+      }
+      onBlur={[Function]}
+      onFocus={[Function]}
+      onResponderGrant={[Function]}
+      onResponderMove={[Function]}
+      onResponderRelease={[Function]}
+      onResponderTerminate={[Function]}
+      onResponderTerminationRequest={[Function]}
+      onStartShouldSetResponder={[Function]}
+      role="button"
+      style={
+        {
+          "alignItems": "center",
+          "backgroundColor": "hsla(0, 0%, 85%, 1)",
+          "borderBottomColor": "transparent",
+          "borderBottomLeftRadius": 9,
+          "borderBottomRightRadius": 9,
+          "borderBottomWidth": 1,
+          "borderLeftColor": "transparent",
+          "borderLeftWidth": 1,
+          "borderRightColor": "transparent",
+          "borderRightWidth": 1,
+          "borderStyle": "solid",
+          "borderTopColor": "transparent",
+          "borderTopLeftRadius": 9,
+          "borderTopRightRadius": 9,
+          "borderTopWidth": 1,
+          "cursor": "pointer",
+          "flexDirection": "row",
+          "flexWrap": "nowrap",
+          "gap": 9,
+          "height": 44,
+          "justifyContent": "center",
+          "marginTop": 24,
+          "paddingLeft": 18,
+          "paddingRight": 18,
+          "width": 200,
+        }
+      }
+      tabIndex={0}
+    >
+      <Text
+        lineBreakMode="clip"
+        numberOfLines={1}
+        style={
+          {
+            "color": "hsla(0, 0%, 14%, 1)",
+            "cursor": "pointer",
+            "flexGrow": 0,
+            "flexShrink": 1,
+            "fontFamily": "Inter",
+          }
+        }
+        suppressHighlighting={true}
+      >
+        Report an observation
+      </Text>
     </View>
   </View>
-</RNCSafeAreaProvider>
+</View>
 `;

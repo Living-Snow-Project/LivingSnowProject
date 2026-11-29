@@ -1,7 +1,6 @@
 import React from "react";
 import { render, waitFor } from "@testing-library/react-native";
-import * as FileSystem from "expo-file-system";
-import * as ImageManipulator from "expo-image-manipulator";
+import { File } from "expo-file-system";
 import NetInfo, { NetInfoState } from "@react-native-community/netinfo";
 import {
   makeExamplePhoto,
@@ -9,33 +8,15 @@ import {
   recordDateFormat,
   Photo,
 } from "@livingsnow/record";
-import { NativeBaseProviderForTesting } from "../../../jesttest.setup";
+import { ProvidersForTesting } from "../../../jesttest.setup";
 import { RecordDetailsScreenRouteProp } from "../../navigation/Routes";
 import { RecordDetailsScreen } from "../RecordDetailsScreen";
 import { productionExampleRecord } from "../../record/Record";
 import { Labels } from "../../constants/Strings";
-import { MinimalAlgaeRecord } from "../../../types";
+import { MinimalAlgaeRecordV3 } from "../../../types";
 
 // https://github.com/expo/expo/issues/23591
 jest.mock("expo-font");
-
-jest.mock("expo-file-system", () => ({
-  downloadAsync: jest.fn(() =>
-    Promise.resolve({ status: 200, md5: "md5", uri: "uri" }),
-  ),
-  getInfoAsync: jest.fn(() =>
-    Promise.resolve({ exists: true, md5: "md5", uri: "uri" }),
-  ),
-  readAsStringAsync: jest.fn(() => Promise.resolve()),
-  writeAsStringAsync: jest.fn(() => Promise.resolve()),
-  deleteAsync: jest.fn(() => Promise.resolve()),
-  moveAsync: jest.fn(() => Promise.resolve()),
-  copyAsync: jest.fn(() => Promise.resolve()),
-  makeDirectoryAsync: jest.fn(() => Promise.resolve()),
-  readDirectoryAsync: jest.fn(() => Promise.resolve()),
-  createDownloadResumable: jest.fn(() => Promise.resolve()),
-  documentDirectory: "file:///test-directory/",
-}));
 
 jest
   .spyOn(NetInfo, "fetch")
@@ -58,7 +39,7 @@ describe("RecordDetailsScreen test suite", () => {
 
     setPhotosHeight(photos);
 
-    const minimalRecord: MinimalAlgaeRecord = {
+    const minimalRecord: MinimalAlgaeRecordV3 = {
       record,
       photos,
     };
@@ -69,20 +50,12 @@ describe("RecordDetailsScreen test suite", () => {
       },
     } as RecordDetailsScreenRouteProp;
 
-    // only mock once, because makeExampleRecord contains 2 photos, and want to exercise both existing and download scenarios
-    jest
-      .spyOn(FileSystem, "getInfoAsync")
-      .mockResolvedValueOnce({ exists: false } as FileSystem.FileInfo);
-
-    jest.spyOn(ImageManipulator, "manipulateAsync").mockResolvedValueOnce({
-      uri: "new-uri",
-      base64: 0,
-    } as unknown as ImageManipulator.ImageResult);
+    // photos are not on disk (in-memory expo-file-system mock), so both are downloaded then resized
 
     const { getByText, toJSON } = render(
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <RecordDetailsScreen route={route} />
-      </NativeBaseProviderForTesting>,
+      </ProvidersForTesting>,
     );
 
     await waitFor(() => getByText(Labels.RecordDetailsScreen.DataSheet));
@@ -120,7 +93,7 @@ describe("RecordDetailsScreen test suite", () => {
 
     setPhotosHeight(photos);
 
-    const minimalRecord: MinimalAlgaeRecord = {
+    const minimalRecord: MinimalAlgaeRecordV3 = {
       record,
       photos,
     };
@@ -132,25 +105,14 @@ describe("RecordDetailsScreen test suite", () => {
     } as RecordDetailsScreenRouteProp;
 
     jest
-      .spyOn(FileSystem, "getInfoAsync")
-      .mockResolvedValueOnce({ exists: false } as FileSystem.FileInfo)
-      .mockResolvedValueOnce({ exists: false } as FileSystem.FileInfo)
-      .mockResolvedValueOnce({ exists: false } as FileSystem.FileInfo)
-      .mockResolvedValueOnce({ exists: false } as FileSystem.FileInfo);
-
-    jest
-      .spyOn(FileSystem, "downloadAsync")
-      .mockResolvedValueOnce({
-        status: 404,
-      } as FileSystem.FileSystemDownloadResult)
-      .mockResolvedValueOnce({
-        status: 404,
-      } as FileSystem.FileSystemDownloadResult);
+      .spyOn(File, "downloadFileAsync")
+      .mockRejectedValueOnce(new Error("404"))
+      .mockRejectedValueOnce(new Error("404"));
 
     const { getAllByText, getByText, toJSON } = render(
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <RecordDetailsScreen route={route} />
-      </NativeBaseProviderForTesting>,
+      </ProvidersForTesting>,
     );
 
     await waitFor(() => getAllByText("Error"));
@@ -188,9 +150,9 @@ describe("RecordDetailsScreen test suite", () => {
     } as RecordDetailsScreenRouteProp;
 
     const { getByText, toJSON } = render(
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <RecordDetailsScreen route={route} />
-      </NativeBaseProviderForTesting>,
+      </ProvidersForTesting>,
     );
 
     await waitFor(() => getByText(Labels.RecordDetailsScreen.DataSheet));
@@ -221,7 +183,7 @@ describe("RecordDetailsScreen test suite", () => {
   });
 
   test("sighting without photos", async () => {
-    const sighting: MinimalAlgaeRecord = {
+    const sighting: MinimalAlgaeRecordV3 = {
       record: { ...makeExampleRecord("Sighting") },
     };
 
@@ -232,9 +194,9 @@ describe("RecordDetailsScreen test suite", () => {
     } as RecordDetailsScreenRouteProp;
 
     const { getByText, queryByText } = render(
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <RecordDetailsScreen route={route} />
-      </NativeBaseProviderForTesting>,
+      </ProvidersForTesting>,
     );
 
     await waitFor(() => getByText(Labels.RecordDetailsScreen.DataSheet));
@@ -262,7 +224,7 @@ describe("RecordDetailsScreen test suite", () => {
   });
 
   test("sighting omit all optional fields", async () => {
-    const sighting: MinimalAlgaeRecord = {
+    const sighting: MinimalAlgaeRecordV3 = {
       record: {
         ...makeExampleRecord("Sighting"),
         organization: undefined,
@@ -279,9 +241,9 @@ describe("RecordDetailsScreen test suite", () => {
     } as RecordDetailsScreenRouteProp;
 
     const { getByText, queryByText } = render(
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <RecordDetailsScreen route={route} />
-      </NativeBaseProviderForTesting>,
+      </ProvidersForTesting>,
     );
 
     await waitFor(() => getByText(Labels.RecordDetailsScreen.DataSheet));
@@ -315,7 +277,7 @@ describe("RecordDetailsScreen test suite", () => {
 
     setPhotosHeight(photos);
 
-    const minimalRecord: MinimalAlgaeRecord = {
+    const minimalRecord: MinimalAlgaeRecordV3 = {
       record,
       photos,
     };
@@ -327,21 +289,14 @@ describe("RecordDetailsScreen test suite", () => {
     } as RecordDetailsScreenRouteProp;
 
     jest
-      .spyOn(FileSystem, "getInfoAsync")
-      .mockResolvedValueOnce({ exists: false } as FileSystem.FileInfo)
-      .mockResolvedValueOnce({ exists: false } as FileSystem.FileInfo)
-      .mockResolvedValueOnce({ exists: false } as FileSystem.FileInfo)
-      .mockResolvedValueOnce({ exists: false } as FileSystem.FileInfo);
-
-    jest
       .spyOn(NetInfo, "fetch")
       .mockResolvedValueOnce({ isConnected: false } as NetInfoState)
       .mockResolvedValueOnce({ isConnected: false } as NetInfoState);
 
     const { getByText, toJSON } = render(
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <RecordDetailsScreen route={route} />
-      </NativeBaseProviderForTesting>,
+      </ProvidersForTesting>,
     );
 
     await waitFor(() => getByText(Labels.RecordDetailsScreen.DataSheet));

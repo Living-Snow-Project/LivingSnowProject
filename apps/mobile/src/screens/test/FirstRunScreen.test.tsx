@@ -1,6 +1,6 @@
 import React from "react";
 import { render, fireEvent } from "@testing-library/react-native";
-import { NativeBaseProviderForTesting } from "../../../jesttest.setup";
+import { ProvidersForTesting } from "../../../jesttest.setup";
 import { FirstRunScreenNavigationProp } from "../../navigation/Routes";
 import { FirstRunScreen } from "../FirstRunScreen";
 import { Labels } from "../../constants";
@@ -11,9 +11,9 @@ test("validates Welcome Screen navigation", () => {
   navigation.navigate = jest.fn();
 
   const { getByText, toJSON } = render(
-    <NativeBaseProviderForTesting>
+    <ProvidersForTesting>
       <FirstRunScreen navigation={navigation} />
-    </NativeBaseProviderForTesting>,
+    </ProvidersForTesting>,
   );
 
   fireEvent.press(getByText(Labels.FirstRunScreen.StartReporting));

@@ -1,17 +1,7 @@
 // Jest Snapshot v1, https://goo.gl/fbAQLP
 
 exports[`TimelineRow test suite renders 1`] = `
-<RNCSafeAreaProvider
-  onInsetsChange={[Function]}
-  style={
-    [
-      {
-        "flex": 1,
-      },
-      undefined,
-    ]
-  }
->
+[
   <View
     accessibilityState={
       {
@@ -32,7 +22,6 @@ exports[`TimelineRow test suite renders 1`] = `
     }
     accessible={true}
     collapsable={false}
-    dataSet={{}}
     focusable={true}
     onBlur={[Function]}
     onClick={[Function]}
@@ -43,26 +32,32 @@ exports[`TimelineRow test suite renders 1`] = `
     onResponderTerminate={[Function]}
     onResponderTerminationRequest={[Function]}
     onStartShouldSetResponder={[Function]}
-    style={{}}
     testID="1234"
   >
     <View
-      dataSet={{}}
       style={
         {
-          "paddingBottom": 4,
-          "paddingLeft": 8,
-          "paddingRight": 8,
-          "paddingTop": 4,
+          "backgroundColor": {
+            "dynamic": {
+              "dark": "#1A202C",
+              "light": undefined,
+            },
+          },
+          "paddingBottom": 2,
+          "paddingLeft": 7,
+          "paddingRight": 7,
+          "paddingTop": 2,
         }
       }
     >
       <View
-        dataSet={{}}
-        style={{}}
+        style={
+          {
+            "flexDirection": "column",
+          }
+        }
       >
         <View
-          dataSet={{}}
           style={
             {
               "flexDirection": "row",
@@ -70,7 +65,6 @@ exports[`TimelineRow test suite renders 1`] = `
           }
         >
           <View
-            dataSet={{}}
             style={
               {
                 "width": "15%",
@@ -78,128 +72,116 @@ exports[`TimelineRow test suite renders 1`] = `
             }
           >
             <View
-              dataSet={{}}
               style={
                 {
                   "alignItems": "center",
-                  "backgroundColor": "#d8b4fe",
-                  "borderColor": "#27272a",
-                  "borderRadius": 9999,
-                  "height": 48,
+                  "borderBottomLeftRadius": 100000,
+                  "borderBottomRightRadius": 100000,
+                  "borderTopLeftRadius": 100000,
+                  "borderTopRightRadius": 100000,
+                  "flexDirection": "column",
+                  "height": 52,
                   "justifyContent": "center",
-                  "marginTop": 4,
+                  "marginTop": 2,
+                  "maxHeight": 52,
+                  "maxWidth": 52,
+                  "minHeight": 52,
+                  "minWidth": 52,
+                  "overflow": "hidden",
+                  "paddingBottom": 0,
+                  "paddingLeft": 0,
+                  "paddingRight": 0,
+                  "paddingTop": 0,
                   "position": "relative",
-                  "width": 48,
+                  "width": 52,
                 }
               }
             >
-              <Text
-                dataSet={{}}
+              <View
                 style={
                   {
-                    "backgroundColor": undefined,
-                    "color": "#fafafa",
-                    "fontFamily": undefined,
-                    "fontSize": 16,
-                    "fontStyle": "normal",
-                    "fontWeight": "600",
-                    "letterSpacing": 0,
-                    "lineHeight": 24,
-                    "textDecorationLine": undefined,
+                    "alignItems": "center",
+                    "backgroundColor": "#D8B4FE",
+                    "bottom": 0,
+                    "flexDirection": "column",
+                    "justifyContent": "center",
+                    "left": 0,
+                    "position": "absolute",
+                    "right": 0,
+                    "top": 0,
+                    "zIndex": 0,
                   }
                 }
               >
-                TN
-              </Text>
+                <Text
+                  style={
+                    {
+                      "color": "white",
+                      "fontSize": 14,
+                      "fontWeight": "bold",
+                    }
+                  }
+                >
+                  TN
+                </Text>
+              </View>
             </View>
           </View>
           <View
-            dataSet={{}}
             style={
               {
-                "paddingRight": 4,
+                "paddingRight": 2,
                 "width": "78%",
               }
             }
           >
             <View
-              dataSet={{}}
               style={
                 {
-                  "marginLeft": 8,
+                  "flexDirection": "column",
+                  "marginLeft": 7,
                 }
               }
             >
               <Text
-                dataSet={{}}
                 style={
-                  {
-                    "backgroundColor": undefined,
-                    "color": "#171717",
-                    "fontFamily": undefined,
-                    "fontSize": 14,
-                    "fontStyle": "normal",
-                    "fontWeight": "600",
-                    "letterSpacing": 0,
-                    "lineHeight": 21,
-                    "textDecorationLine": undefined,
-                  }
+                  [
+                    {
+                      "fontWeight": "600",
+                    },
+                    {
+                      "color": "hsla(0, 0%, 2%, 1)",
+                    },
+                  ]
                 }
               >
                 test name
               </Text>
-              <View
-                dataSet={{}}
-                style={{}}
-              />
               <Text
-                dataSet={{}}
                 style={
-                  {
-                    "backgroundColor": undefined,
-                    "color": "#171717",
-                    "fontFamily": undefined,
-                    "fontSize": 14,
-                    "fontStyle": "normal",
-                    "fontWeight": "400",
-                    "letterSpacing": 0,
-                    "lineHeight": 21,
-                    "textDecorationLine": undefined,
-                  }
+                  [
+                    {
+                      "color": "hsla(0, 0%, 2%, 1)",
+                    },
+                  ]
                 }
               >
                 test org
               </Text>
-              <View
-                dataSet={{}}
-                style={{}}
-              />
               <Text
-                dataSet={{}}
                 style={
                   {
-                    "backgroundColor": undefined,
                     "color": "#db2777",
-                    "fontFamily": undefined,
-                    "fontSize": 14,
-                    "fontStyle": "normal",
                     "fontWeight": "700",
-                    "letterSpacing": 0,
-                    "lineHeight": 21,
-                    "textDecorationLine": undefined,
                   }
                 }
+                suppressHighlighting={true}
               >
                 Sample, 2021-09-16
               </Text>
             </View>
           </View>
           <View
-            dataSet={{}}
-            style={{}}
-          />
-          <View
-            dataSet={{}}
             style={
               {
                 "width": "7%",
@@ -207,46 +189,27 @@ exports[`TimelineRow test suite renders 1`] = `
             }
           />
         </View>
-        <View
-          dataSet={{}}
-          style={{}}
-        />
         <Text
-          dataSet={{}}
           style={
-            {
-              "backgroundColor": undefined,
-              "color": "#171717",
-              "fontFamily": undefined,
-              "fontSize": 14,
-              "fontStyle": "normal",
-              "fontWeight": "500",
-              "letterSpacing": 0,
-              "lineHeight": 21,
-              "textDecorationLine": undefined,
-            }
+            [
+              {
+                "fontWeight": "500",
+              },
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
           }
         >
           test location
         </Text>
-        <View
-          dataSet={{}}
-          style={{}}
-        />
         <Text
-          dataSet={{}}
           style={
-            {
-              "backgroundColor": undefined,
-              "color": "#171717",
-              "fontFamily": undefined,
-              "fontSize": 14,
-              "fontStyle": "normal",
-              "fontWeight": "400",
-              "letterSpacing": 0,
-              "lineHeight": 21,
-              "textDecorationLine": undefined,
-            }
+            [
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
           }
         >
           test notes
@@ -254,7 +217,6 @@ exports[`TimelineRow test suite renders 1`] = `
       </View>
     </View>
     <View
-      dataSet={{}}
       style={
         {
           "alignItems": "center",
@@ -264,53 +226,45 @@ exports[`TimelineRow test suite renders 1`] = `
         }
       }
     >
-      <ActivityIndicator
-        accessibilityLabel="loading"
-        accessible={true}
-        color="#0891b2"
-        size="large"
-        style={
-          [
-            [
-              {},
-              {
-                "dataSet": {},
-              },
-              {},
-            ],
-            undefined,
-          ]
-        }
-      />
-      <Text
-        dataSet={{}}
+      <View
         style={
           {
-            "backgroundColor": undefined,
-            "color": "#171717",
-            "fontFamily": undefined,
-            "fontSize": 14,
-            "fontStyle": "normal",
-            "fontWeight": "400",
-            "letterSpacing": 0,
-            "lineHeight": 21,
-            "textDecorationLine": undefined,
+            "flexDirection": "column",
           }
+        }
+      >
+        <ActivityIndicator
+          size="large"
+        />
+      </View>
+      <Text
+        style={
+          [
+            {
+              "fontFamily": "Inter",
+            },
+            {
+              "color": "hsla(0, 0%, 2%, 1)",
+            },
+          ]
         }
       >
         Loading
       </Text>
     </View>
-  </View>
+  </View>,
   <View
-    dataSet={{}}
     style={
-      {
-        "backgroundColor": "#d6d3d1",
-        "height": 12,
-        "width": "100%",
-      }
+      [
+        {
+          "height": 8,
+          "width": "100%",
+        },
+        {
+          "backgroundColor": "#d6d3d1",
+        },
+      ]
     }
-  />
-</RNCSafeAreaProvider>
+  />,
+]
 `;

@@ -36,12 +36,10 @@
     "recordType": "Type",
     "slogan": "Ser du rosa snø? Del observasjonen din!",
     "tubeId": "Tube-ID",
-
     "firstRunScreen": {
       "startReporting": "Rapportér en observasjon",
       "usage": "Skriv inn navnet ditt eller forbli anonym. Du kan oppdatere profilen din når som helst i Innstillinger."
     },
-
     "recordScreen": {
       "bloomDepth": "Hvor dyp er blomsten (nærmeste anslag)?",
       "colors": "Farger (velg alle som gjelder)",
@@ -57,7 +55,6 @@
       "snowpackThickness": "Hvor tykk er snødekket?",
       "underSnowpack": "Hva er under snødekket?"
     },
-
     "recordDetailsScreen": {
       "bloomDepth": "Blomsterdybde",
       "colors": "Farger",
@@ -97,6 +94,15 @@
       "gpsManualEntry": {
         "header": "Angi koordinater manuelt?",
         "body": "Noen brukere angir koordinater manuelt hvis de ikke får GPS-signal eller når de kommer hjem. Denne meldingen kan deaktiveres i Innstillinger."
+      },
+      "pendingRecord": {
+        "header": "Bekreft sletting",
+        "body": "Er du sikker på at du vil slette denne ventende registreringen?"
+      },
+      "pendingRecordActions": {
+        "title": "Ventende registrering",
+        "edit": "Rediger",
+        "delete": "Slett"
       }
     }
   },

@@ -10,7 +10,7 @@ declare const RecordsApiV3: {
     getById: (id: string) => Promise<DataResponseV3>;
     getAll: () => Promise<AlgaeRecordResponseV3>;
     deleteRecord: (id: string, accessToken: string) => Promise<Response>;
-    postPhoto: (recordId: string, photoUri: string, requestId: string) => Promise<void>;
+    postPhoto: (recordId: string, photoBytes: Uint8Array, requestId: string) => Promise<void>;
     postMicrograph: (recordId: string, micrographFile: File) => Promise<void>;
 };
 export { RecordsApiV3 };

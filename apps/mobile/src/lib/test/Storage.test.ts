@@ -1,7 +1,11 @@
 import mockAsyncStorage from "@react-native-async-storage/async-storage/jest/async-storage-mock";
-import { makeExamplePhoto, makeExampleRecord } from "@livingsnow/record";
-import { DataResponseV2 } from "@livingsnow/network";
-import { PendingPhoto, PendingPhotos } from "../../../types";
+import {
+  AlgaeRecordType,
+  makeExamplePhoto,
+  makeExampleRecord,
+} from "@livingsnow/record";
+import { DataResponseV3 } from "@livingsnow/network";
+import { PendingPhotoV3, PendingPhotosV3 } from "../../../types";
 import * as Storage from "../Storage";
 import { AppSettings } from "../../../types/AppSettings";
 import { Errors } from "../../constants/Strings";
@@ -12,9 +16,22 @@ const makeTestAppConfig = (): AppSettings => ({
   showFirstRun: true,
   showGpsWarning: false,
   colorMode: "light",
+  language: "en",
 });
 
-const makePendingPhoto = () => makeExamplePhoto({ isLocal: true });
+const makePendingPhoto = (): PendingPhotoV3 => ({
+  ...makeExamplePhoto({ isLocal: true }),
+  requestId: "photo-request-id",
+});
+
+// pending (not yet uploaded) records carry the requestId used to de-duplicate uploads
+const makePendingRecord = (
+  type: AlgaeRecordType,
+  id?: string,
+): Storage.PendingAlgaeRecordV3 => ({
+  ...makeExampleRecord(type, id),
+  requestId: `request-${id ?? "1234"}`,
+});
 
 const mockOneAsyncStorageFailure = (
   method: keyof typeof mockAsyncStorage,
@@ -27,8 +44,8 @@ const mockOneAsyncStorageFailure = (
 
 describe("Storage test suite", () => {
   afterEach(() => {
-    Storage.clearPendingRecords();
-    Storage.clearPendingPhotos();
+    Storage.clearPendingRecordsV3();
+    Storage.clearPendingPhotosV3();
   });
 
   describe("AppConfig tests", () => {
@@ -82,77 +99,77 @@ describe("Storage test suite", () => {
 
   describe("pendingRecords tests", () => {
     test("loadPendingRecords succeeds with no records", async () => {
-      const received = await Storage.loadPendingRecords();
+      const received = await Storage.loadPendingRecordsV3();
       expect(received).toEqual([]);
     });
 
     test("loadPendingRecords fails", async () => {
       mockOneAsyncStorageFailure("getItem");
-      const received = await Storage.loadPendingRecords();
+      const received = await Storage.loadPendingRecordsV3();
       expect(received).toEqual([]);
     });
 
     test("savePendingRecords succeeds", async () => {
       const expected = [
-        makeExampleRecord("Sample"),
-        makeExampleRecord("Sighting"),
+        makePendingRecord("Sample"),
+        makePendingRecord("Sighting"),
       ];
 
-      const received = await Storage.savePendingRecords(expected);
+      const received = await Storage.savePendingRecordsV3(expected);
       expect(received).toEqual(expected);
 
-      const pending = await Storage.loadPendingRecords();
+      const pending = await Storage.loadPendingRecordsV3();
       expect(pending).toEqual(received);
     });
 
     test("savePendingRecords with empty records doesn't overwrite existing records", async () => {
       const expected = [
-        makeExampleRecord("Sample"),
-        makeExampleRecord("Sighting"),
+        makePendingRecord("Sample"),
+        makePendingRecord("Sighting"),
       ];
 
-      let received = await Storage.savePendingRecords(expected);
+      let received = await Storage.savePendingRecordsV3(expected);
       expect(received).toEqual(expected);
 
       // @ts-ignore
-      received = await Storage.savePendingRecords(null);
+      received = await Storage.savePendingRecordsV3(null);
       expect(received).toEqual(expected);
 
-      const pending = await Storage.loadPendingRecords();
+      const pending = await Storage.loadPendingRecordsV3();
       expect(pending).toEqual(received);
     });
 
     test("savePendingRecords fails", async () => {
-      const expected = [makeExampleRecord("Sighting")];
+      const expected = [makePendingRecord("Sighting")];
       const expectedError = mockOneAsyncStorageFailure("setItem");
 
-      const received = await Storage.savePendingRecords(expected);
+      const received = await Storage.savePendingRecordsV3(expected);
       expect(received).toEqual(expectedError);
     });
 
     test("deletePendingRecord removes record", async () => {
       const expected = [
-        { ...makeExampleRecord("Sample"), id: "1" },
-        { ...makeExampleRecord("Sighting"), id: "2" },
-        { ...makeExampleRecord("Sample"), id: "3" },
+        makePendingRecord("Sample", "1"),
+        makePendingRecord("Sighting", "2"),
+        makePendingRecord("Sample", "3"),
       ];
 
-      await Storage.savePendingRecords(expected);
-      const received = await Storage.deletePendingRecord(expected[1].id);
+      await Storage.savePendingRecordsV3(expected);
+      const received = await Storage.deletePendingRecordV3(expected[1].id);
       const newExpected = [expected[0], expected[2]];
       expect(received).toEqual(newExpected);
     });
 
     test("deletePendingRecord with record that does not exist", async () => {
       const expected = [
-        { ...makeExampleRecord("Sample"), id: "1" },
-        { ...makeExampleRecord("Sighting"), id: "2" },
-        { ...makeExampleRecord("Sample"), id: "3" },
+        makePendingRecord("Sample", "1"),
+        makePendingRecord("Sighting", "2"),
+        makePendingRecord("Sample", "3"),
       ];
 
-      await Storage.savePendingRecords(expected);
-      const received = await Storage.deletePendingRecord(
-        makeExampleRecord("Sample").id,
+      await Storage.savePendingRecordsV3(expected);
+      const received = await Storage.deletePendingRecordV3(
+        makePendingRecord("Sample").id,
       );
 
       expect(received).toEqual(expected);
@@ -160,92 +177,92 @@ describe("Storage test suite", () => {
 
     test("deleteRecord empty record", async () => {
       const expected = [
-        { ...makeExampleRecord("Sample"), id: "1" },
-        { ...makeExampleRecord("Sighting"), id: "2" },
-        { ...makeExampleRecord("Sample"), id: "3" },
+        makePendingRecord("Sample", "1"),
+        makePendingRecord("Sighting", "2"),
+        makePendingRecord("Sample", "3"),
       ];
 
-      await Storage.savePendingRecords(expected);
+      await Storage.savePendingRecordsV3(expected);
       // @ts-ignore
-      const received = await Storage.deletePendingRecord(null);
+      const received = await Storage.deletePendingRecordV3(null);
       expect(received).toEqual(expected);
     });
 
     test("clearPendingRecords succeeds", async () => {
       const expected = [
-        makeExampleRecord("Sample"),
-        makeExampleRecord("Sighting"),
+        makePendingRecord("Sample"),
+        makePendingRecord("Sighting"),
       ];
 
-      await Storage.savePendingRecords(expected);
-      let received = await Storage.loadPendingRecords();
+      await Storage.savePendingRecordsV3(expected);
+      let received = await Storage.loadPendingRecordsV3();
       expect(received).toEqual(expected);
 
-      await Storage.clearPendingRecords();
-      received = await Storage.loadPendingRecords();
+      await Storage.clearPendingRecordsV3();
+      received = await Storage.loadPendingRecordsV3();
       expect(received).toEqual([]);
     });
 
     test("clearPendingRecords fails", async () => {
       const expected = [
-        makeExampleRecord("Sample"),
-        makeExampleRecord("Sighting"),
+        makePendingRecord("Sample"),
+        makePendingRecord("Sighting"),
       ];
 
-      let received = await Storage.savePendingRecords(expected);
+      let received = await Storage.savePendingRecordsV3(expected);
       expect(received).toEqual(expected);
 
-      const pending = await Storage.loadPendingRecords();
+      const pending = await Storage.loadPendingRecordsV3();
       expect(pending).toEqual(received);
 
       const expectedError = mockOneAsyncStorageFailure("removeItem");
-      const receievedError = await Storage.clearPendingRecords();
+      const receievedError = await Storage.clearPendingRecordsV3();
       expect(receievedError).toEqual(expectedError);
 
-      await Storage.clearPendingRecords();
-      received = await Storage.loadPendingRecords();
+      await Storage.clearPendingRecordsV3();
+      received = await Storage.loadPendingRecordsV3();
       expect(received).toEqual([]);
     });
 
     test("savePendingRecord succeeds", async () => {
-      const expected = makeExampleRecord("Sample");
+      const expected = makePendingRecord("Sample");
 
-      const received = await Storage.savePendingRecord(expected);
+      const received = await Storage.savePendingRecordV3(expected);
       expect(received[0]).toEqual(expected);
 
-      const pending = await Storage.loadPendingRecords();
+      const pending = await Storage.loadPendingRecordsV3();
       expect(pending).toEqual(received);
     });
 
     test("savePendingRecord with empty record doesn't change existing records", async () => {
-      const expected = makeExampleRecord("Sample");
+      const expected = makePendingRecord("Sample");
 
-      let received = await Storage.savePendingRecord(expected);
+      let received = await Storage.savePendingRecordV3(expected);
       expect(received[0]).toEqual(expected);
 
       // @ts-ignore
-      received = await Storage.savePendingRecord(null);
+      received = await Storage.savePendingRecordV3(null);
       expect(received[0]).toEqual(expected);
 
-      const pending = await Storage.loadPendingRecords();
+      const pending = await Storage.loadPendingRecordsV3();
       expect(pending).toEqual(received);
     });
 
     test("savePendingRecord fails", async () => {
-      const expected = makeExampleRecord("Sighting");
+      const expected = makePendingRecord("Sighting");
       const expectedError = mockOneAsyncStorageFailure("setItem");
 
-      const received = await Storage.savePendingRecord(expected);
+      const received = await Storage.savePendingRecordV3(expected);
       expect(received).toEqual(expectedError);
     });
 
     test("updatePendingRecord succeeds", async () => {
-      const expected = makeExampleRecord("Sample");
+      const expected = makePendingRecord("Sample");
 
-      let received = await Storage.savePendingRecord(expected);
+      let received = await Storage.savePendingRecordV3(expected);
       expect(received[0]).toEqual(expected);
 
-      const pending = await Storage.loadPendingRecords();
+      const pending = await Storage.loadPendingRecordsV3();
       expect(pending).toEqual(received);
 
       expected.type = "Sighting";
@@ -255,13 +272,13 @@ describe("Storage test suite", () => {
       delete expected.locationDescription;
       delete expected.notes;
 
-      received = await Storage.updatePendingRecord(expected);
+      received = await Storage.updatePendingRecordV3(expected);
       expect(received[0]).toEqual(expected);
     });
 
     test("updatePendingRecord fails", async () => {
       try {
-        await Storage.updatePendingRecord(makeExampleRecord("Sample"));
+        await Storage.updatePendingRecordV3(makePendingRecord("Sample"));
         fail("updatePendingRecord was expected to fail");
       } catch (error) {
         expect(error).toEqual(Errors.recordNotFound);
@@ -271,13 +288,13 @@ describe("Storage test suite", () => {
 
   describe("cachedRecords tests", () => {
     test("loadCachedRecords succeeds with no records", async () => {
-      const received = await Storage.loadCachedRecords();
+      const received = await Storage.loadCachedRecordsV3();
       expect(received).toEqual([]);
     });
 
     test("loadCachedRecords fails", async () => {
       mockOneAsyncStorageFailure("getItem");
-      const received = await Storage.loadCachedRecords();
+      const received = await Storage.loadCachedRecordsV3();
       expect(received).toEqual([]);
     });
 
@@ -287,13 +304,13 @@ describe("Storage test suite", () => {
         makeExampleRecord("Sighting"),
       ];
 
-      const received = await Storage.saveCachedRecords(
-        expected as DataResponseV2[],
+      const received = await Storage.saveCachedRecordsV3(
+        expected as DataResponseV3[],
       );
 
       expect(received).toEqual(expected);
 
-      const pending = await Storage.loadCachedRecords();
+      const pending = await Storage.loadCachedRecordsV3();
       expect(pending).toEqual(received);
     });
 
@@ -303,16 +320,16 @@ describe("Storage test suite", () => {
         makeExampleRecord("Sighting"),
       ];
 
-      let received = await Storage.saveCachedRecords(
-        expected as DataResponseV2[],
+      let received = await Storage.saveCachedRecordsV3(
+        expected as DataResponseV3[],
       );
       expect(received).toEqual(expected);
 
       // @ts-ignore
-      received = await Storage.saveCachedRecords(null);
+      received = await Storage.saveCachedRecordsV3(null);
       expect(received).toEqual(expected);
 
-      const pending = await Storage.loadCachedRecords();
+      const pending = await Storage.loadCachedRecordsV3();
       expect(pending).toEqual(received);
     });
 
@@ -320,8 +337,8 @@ describe("Storage test suite", () => {
       const expected = [makeExampleRecord("Sighting")];
       const expectedError = mockOneAsyncStorageFailure("setItem");
 
-      const received = await Storage.saveCachedRecords(
-        expected as DataResponseV2[],
+      const received = await Storage.saveCachedRecordsV3(
+        expected as DataResponseV3[],
       );
       expect(received).toEqual(expectedError);
     });
@@ -329,7 +346,7 @@ describe("Storage test suite", () => {
 
   describe("pending photos tests", () => {
     test("load succeeds with no photos", async () => {
-      const received = await Storage.loadPendingPhotos();
+      const received = await Storage.loadPendingPhotosV3();
       expect(received).toEqual(new Map());
     });
 
@@ -337,7 +354,7 @@ describe("Storage test suite", () => {
       const expectedError = mockOneAsyncStorageFailure("getItem");
 
       try {
-        await Storage.loadPendingPhotos();
+        await Storage.loadPendingPhotosV3();
         throw new Error("loadPendingPhotos was expected to reject");
       } catch (error) {
         expect(error).toEqual(expectedError);
@@ -345,76 +362,76 @@ describe("Storage test suite", () => {
     });
 
     test("save succeeds", async () => {
-      const expected: PendingPhotos = new Map<string, PendingPhoto[]>();
+      const expected: PendingPhotosV3 = new Map<string, PendingPhotoV3[]>();
       expected.set("1", [makePendingPhoto()]);
 
-      const saved = await Storage.savePendingPhotos(expected);
+      const saved = await Storage.savePendingPhotosV3(expected);
       expect(saved).toEqual(expected);
 
-      const loaded = await Storage.loadPendingPhotos();
+      const loaded = await Storage.loadPendingPhotosV3();
       expect(loaded).toEqual(expected);
     });
 
     test("save with empty photos doesn't overwrite existing photos", async () => {
-      const expected: PendingPhotos = new Map<string, PendingPhoto[]>();
+      const expected: PendingPhotosV3 = new Map<string, PendingPhotoV3[]>();
       expected.set("1", [makePendingPhoto()]);
 
-      let saved = await Storage.savePendingPhotos(expected);
+      let saved = await Storage.savePendingPhotosV3(expected);
       expect(saved).toEqual(expected);
 
       // @ts-ignore
-      saved = await Storage.savePendingPhotos(undefined);
+      saved = await Storage.savePendingPhotosV3(undefined);
       expect(saved).toEqual(expected);
 
-      const loaded = await Storage.loadPendingPhotos();
+      const loaded = await Storage.loadPendingPhotosV3();
       expect(loaded).toEqual(expected);
     });
 
     test("save fails", async () => {
-      const expected: PendingPhotos = new Map<string, PendingPhoto[]>();
+      const expected: PendingPhotosV3 = new Map<string, PendingPhotoV3[]>();
       expected.set("1", [makePendingPhoto()]);
 
       const expectedError = mockOneAsyncStorageFailure("setItem");
 
       try {
-        await Storage.savePendingPhotos(expected);
-        throw new Error("Storage.savePendingPhotos was supposed to reject");
+        await Storage.savePendingPhotosV3(expected);
+        throw new Error("Storage.savePendingPhotosV3 was supposed to reject");
       } catch (error) {
         expect(error).toEqual(expectedError);
       }
     });
 
     test("clear succeeds", async () => {
-      const expected: PendingPhotos = new Map<string, PendingPhoto[]>();
+      const expected: PendingPhotosV3 = new Map<string, PendingPhotoV3[]>();
       expected.set("1", [makePendingPhoto()]);
 
-      const saved = await Storage.savePendingPhotos(expected);
+      const saved = await Storage.savePendingPhotosV3(expected);
       expect(saved).toEqual(expected);
 
-      await Storage.clearPendingPhotos();
-      const received = await Storage.loadPendingPhotos();
+      await Storage.clearPendingPhotosV3();
+      const received = await Storage.loadPendingPhotosV3();
       expect(received).toEqual(new Map());
     });
 
     test("clear fails", async () => {
-      const expected: PendingPhotos = new Map<string, PendingPhoto[]>();
+      const expected: PendingPhotosV3 = new Map<string, PendingPhotoV3[]>();
       expected.set("1", [makePendingPhoto()]);
 
-      await Storage.savePendingPhotos(expected);
-      let loaded = await Storage.loadPendingPhotos();
+      await Storage.savePendingPhotosV3(expected);
+      let loaded = await Storage.loadPendingPhotosV3();
       expect(loaded).toEqual(expected);
 
       const expectedError = mockOneAsyncStorageFailure("removeItem");
 
       try {
-        await Storage.clearPendingPhotos();
+        await Storage.clearPendingPhotosV3();
         throw new Error("clearPendingPhotos was expected to fail");
       } catch (error) {
         expect(error).toEqual(expectedError);
       }
 
-      await Storage.clearPendingPhotos();
-      loaded = await Storage.loadPendingPhotos();
+      await Storage.clearPendingPhotosV3();
+      loaded = await Storage.loadPendingPhotosV3();
       expect(loaded).toEqual(new Map());
     });
   });
