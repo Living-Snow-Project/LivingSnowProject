@@ -88,6 +88,16 @@ const recordsApiV3 = () => {
     const postUrl = baseUrl;
     // v3/photos take a Request-Id header (to prevent duplicate photo uploads on bad cell reception)
     const postPhotoUrl = (recordId) => `https://snowalgaeproductionapp.azurewebsites.net/api/v3/records/${recordId}/photo`;
+    // The request body and headers of post(), shared with the app's native background uploads so
+    // that both send the same request.
+    // server assigns id (fails if non-zero)
+    const postBody = (record) => JSON.stringify(Object.assign(Object.assign({}, removeEmptyFields(record)), { id: 0 }));
+    // the server de-duplicates posts that carry the same Request-Id
+    const postHeaders = (requestId) => ({
+        Accept: "application/json",
+        "Content-Type": "application/json",
+        "Request-Id": requestId,
+    });
     // continue using v2/micrographs because micrographs will always be uploaded by the lab on a solid connection
     const postMicrographUrl = (recordId, filename) => `https://snowalgaeproductionapp.azurewebsites.net/api/v2/records/${recordId}/micrograph?filename=${filename}`;
     return {
@@ -95,21 +105,17 @@ const recordsApiV3 = () => {
         getUrl,
         postUrl,
         postPhotoUrl,
+        postBody,
+        postHeaders,
         // rejects with an error string or the response object
         post: (record, requestId) => __awaiter(void 0, void 0, void 0, function* () {
             const operation = "post";
             dumpRecord(record);
-            record = removeEmptyFields(record);
-            dumpRecord(record);
+            dumpRecord(removeEmptyFields(record));
             return fetch(postUrl, {
                 method: "POST",
-                headers: {
-                    Accept: "application/json",
-                    "Content-Type": "application/json",
-                    "Request-Id": requestId,
-                },
-                // server assigns id (fails if non-zero)
-                body: JSON.stringify(Object.assign(Object.assign({}, record), { id: 0 })),
+                headers: postHeaders(requestId),
+                body: postBody(record),
             })
                 .then((response) => response.ok
                 ? response.text().then((text) => jsonToRecord(text))
@@ -163,7 +169,6 @@ const recordsApiV3 = () => {
             const operation = "postPhoto";
             const base64 = new File(photoUri).base64Sync();
             const binary = Uint8Array.from(atob(base64), (c) => c.charCodeAt(0));
-            
             return fetch(postPhotoUrl(recordId), {
                 method: "POST",
                 headers: { "Content-Type": "image/jpeg", "Request-Id": requestId },

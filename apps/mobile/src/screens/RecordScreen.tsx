@@ -15,7 +15,7 @@ import { SelectedPhoto } from "../../types";
 import { setOnFocusTimelineAction } from "./TimelineScreen";
 import { RecordManager, UploadError } from "../lib/RecordManager";
 import { PhotoManager } from "../lib/PhotoManager";
-import { updatePendingRecordV3, PendingAlgaeRecordV3 } from "../lib/Storage";
+import { PendingAlgaeRecordV3 } from "../lib/Storage";
 import { RecordScreenProps } from "../navigation/Routes";
 import { HeaderButton, ThemedBox } from "../components";
 import {
@@ -181,7 +181,11 @@ export function RecordScreen({ navigation, route }: RecordScreenProps) {
       title: Notifications.updateRecordSuccess.title,
     };
 
-    updatePendingRecordV3({ ...record, requestId } as PendingAlgaeRecordV3)
+    // also queues the edited record again for native background upload
+    RecordManager.updatePendingV3({
+      ...record,
+      requestId,
+    } as PendingAlgaeRecordV3)
       .catch(() => {
         // TODO: this case is most likely error and not info
         toastProps.status = "info";

@@ -25,6 +25,24 @@ jest.mock("react-native/Libraries/Animated/NativeAnimatedHelper");
 
 jest.mock("expo-font");
 
+// local native module: jest-expo throws for native modules it has no mock for
+jest.mock("./modules/background-uploader", () => ({
+  startUpload: jest.fn(() => Promise.resolve("mock-upload-id")),
+  startRecordUpload: jest.fn((options) =>
+    Promise.resolve({
+      uploadId: "mock-record-upload-id",
+      photoUploadIds: options.photos.map(
+        (_, index) => `mock-photo-upload-id-${index}`,
+      ),
+    }),
+  ),
+  cancelUpload: jest.fn(() => Promise.resolve()),
+  getCompletedUploads: jest.fn(() => Promise.resolve([])),
+  acknowledgeUploads: jest.fn(() => Promise.resolve()),
+  addUploadProgressListener: jest.fn(() => ({ remove: jest.fn() })),
+  addUploadCompleteListener: jest.fn(() => ({ remove: jest.fn() })),
+}));
+
 // TimelineRow calls useNavigation
 const mockedNavigate = jest.fn();
 

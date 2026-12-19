@@ -1,0 +1,10 @@
+{
+  "platforms": ["apple", "android"],
+  "apple": {
+    "modules": ["BackgroundUploaderModule"],
+    "appDelegateSubscribers": ["BackgroundUploaderAppDelegateSubscriber"]
+  },
+  "android": {
+    "modules": ["expo.modules.backgrounduploader.BackgroundUploaderModule"]
+  }
+}

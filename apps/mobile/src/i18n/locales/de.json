@@ -123,10 +123,6 @@
     "updateRecordFailed": {
       "title": "Aktualisierung fehlgeschlagen",
       "message": "Dies kann passieren, wenn die Internetverbindung wiederhergestellt wird, während der Eintrag aktualisiert wird."
-    },
-    "backgroundTasksNotAllowed": {
-      "title": "Hintergrund-Uploads nicht aktiviert",
-      "message": "Bitte aktivieren Sie Hintergrundaktualisierungen, wenn Sie möchten, dass gespeicherte Einträge im Hintergrund hochgeladen werden."
     }
   },
   "validations": {
@@ -207,9 +203,6 @@
     "stream": "Fluss",
     "mixed": "Gemischt",
     "iDontKnow": "Ich weiß es nicht"
-  },
-  "backgroundTasks": {
-    "uploadData": "hintergrund-upload-aufgabe"
   },
   "headers": {
     "diskUsage": "Speicherplatz",

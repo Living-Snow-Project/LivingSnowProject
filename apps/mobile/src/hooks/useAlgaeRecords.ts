@@ -1,7 +1,4 @@
 import React, { useContext, useMemo, useReducer } from "react";
-import * as TaskManager from "expo-task-manager";
-import * as BackgroundTask from "expo-background-task";
-import Logger from "@livingsnow/logger";
 import {
   RecordsApiV3,
   AlgaeRecordResponseV3,
@@ -11,10 +8,10 @@ import {
   AlgaeRecordsStates,
   IAlgaeRecords,
   LocalAlgaeRecordV3,
+  RetryPendingOptions,
 } from "../../types/AlgaeRecords";
 import * as Storage from "../lib/Storage";
 import { RecordManager } from "../lib/RecordManager";
-import { BackgroundTasks } from "../constants/Strings";
 import { PhotoManager } from "../lib/PhotoManager";
 
 type NoPayloadTransitionOnlyStates =
@@ -57,6 +54,13 @@ type AlgaeRecordsActions =
     }
   | {
       type: "END_UPLOAD_RECORD";
+      payload: {
+        pendingRecords: LocalAlgaeRecordV3[];
+      };
+    }
+  | {
+      // pending records changed outside an action (a native upload finished): leaves state as is
+      type: "REFRESH_PENDING";
       payload: {
         pendingRecords: LocalAlgaeRecordV3[];
       };
@@ -123,6 +127,12 @@ const algaeRecordsReducer = (
       return {
         ...currentState,
         state: defaultState,
+        pendingRecords: action.payload.pendingRecords,
+      };
+
+    case "REFRESH_PENDING":
+      return {
+        ...currentState,
         pendingRecords: action.payload.pendingRecords,
       };
 
@@ -218,6 +228,11 @@ function useAlgaeRecords(): [IAlgaeRecords] {
         });
       },
 
+      refreshPending: async () => {
+        const pendingRecords = await RecordManager.loadPendingV3();
+        dispatch({ type: "REFRESH_PENDING", payload: { pendingRecords } });
+      },
+
       delete: async (recordId: string) => {
         dispatch({ type: "START_DELETING" });
         const pendingRecords = await RecordManager.deletePendingV3(recordId);
@@ -283,14 +298,14 @@ function useAlgaeRecords(): [IAlgaeRecords] {
         });
       },
 
-      fullSync: async () => {
+      fullSync: async (options?: RetryPendingOptions) => {
         let pendingRecords: LocalAlgaeRecordV3[] | undefined;
         let downloadedRecords: AlgaeRecordResponseV3 | undefined;
 
         // avoids intermediate "Idle" state between upload and download
         try {
           dispatch({ type: "START_RETRY" });
-          pendingRecords = await RecordManager.retryPendingV3();
+          pendingRecords = await RecordManager.retryPendingV3(options);
           await PhotoManager.retryPendingV3();
 
           dispatch({ type: "START_DOWNLOADING" });
@@ -338,22 +353,6 @@ const useAlgaeRecordsContext = (): IAlgaeRecords => {
 
   return context;
 };
-
-// Defines tasks which can be executed in the background later
-// must return a BackgroundFetchResult; explained here: https://tinyurl.com/5yau6c5y
-TaskManager.defineTask(BackgroundTasks.UploadData, async () => {
-  Logger.Info("Executing background data upload attempt...");
-  await RecordManager.retryPendingV3();
-  const { length } = await Storage.loadPendingRecordsV3();
-  const { size } = await Storage.loadPendingPhotosV3();
-
-  if (length == 0 && size == 0) {
-    RecordManager.unregisterBackgroundFetchAsync(BackgroundTasks.UploadData);
-    return BackgroundTask.BackgroundTaskResult.Success;
-  }
-
-  return BackgroundTask.BackgroundTaskResult.Failed;
-});
 
 // for unit tests
 export { algaeRecordsReducer };

@@ -123,10 +123,6 @@
     "updateRecordFailed": {
       "title": "Oppdatering mislyktes",
       "message": "Dette kan skje hvis internettforbindelsen gjenopprettes mens registreringen oppdateres."
-    },
-    "backgroundTasksNotAllowed": {
-      "title": "Bakgrunnsopplasting ikke aktivert",
-      "message": "Aktiver oppdatering i bakgrunnen om du vil at lagrede registreringer skal lastes opp automatisk."
     }
   },
   "validations": {
@@ -207,9 +203,6 @@
     "stream": "Bekk",
     "mixed": "Blandet",
     "iDontKnow": "Jeg vet ikke"
-  },
-  "backgroundTasks": {
-    "uploadData": "opplastingsoppgave-i-bakgrunnen"
   },
   "headers": {
     "diskUsage": "Diskbruk",

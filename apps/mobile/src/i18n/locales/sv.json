@@ -123,10 +123,6 @@
     "updateRecordFailed": {
       "title": "Uppdatering misslyckades",
       "message": "Detta kan hända när internetanslutningen återställs medan posten uppdateras."
-    },
-    "backgroundTasksNotAllowed": {
-      "title": "Bakgrundsuppladdning inte aktiverad",
-      "message": "Aktivera bakgrundsuppdatering om du vill att sparade poster ska laddas upp automatiskt."
     }
   },
   "validations": {
@@ -207,9 +203,6 @@
     "stream": "Bäck",
     "mixed": "Blandat",
     "iDontKnow": "Jag vet inte"
-  },
-  "backgroundTasks": {
-    "uploadData": "bakgrundsuppgift-för-uppladdning"
   },
   "headers": {
     "diskUsage": "Diskanvändning",

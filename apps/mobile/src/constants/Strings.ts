@@ -271,14 +271,6 @@ export const Notifications = {
       return i18n.t("notifications.updateRecordFailed.message");
     },
   },
-  backgroundTasksNotAllowed: {
-    get title(): string {
-      return i18n.t("notifications.backgroundTasksNotAllowed.title");
-    },
-    get message(): string {
-      return i18n.t("notifications.backgroundTasksNotAllowed.message");
-    },
-  },
 };
 
 export const Validations = {
@@ -482,12 +474,6 @@ export const UnderSnowpackDescription = {
   },
   get IdontKnow(): string {
     return i18n.t("underSnowpackDescription.iDontKnow");
-  },
-};
-
-export const BackgroundTasks = {
-  get UploadData(): string {
-    return i18n.t("backgroundTasks.uploadData");
   },
 };
 

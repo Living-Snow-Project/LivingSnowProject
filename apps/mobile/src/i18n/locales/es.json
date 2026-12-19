@@ -123,10 +123,6 @@
     "updateRecordFailed": {
       "title": "Error de Actualización",
       "message": "Esto puede suceder cuando la conectividad a Internet se restaura mientras se actualiza el registro."
-    },
-    "backgroundTasksNotAllowed": {
-      "title": "Cargas en segundo plano no habilitadas",
-      "message": "Habilita la Actualización en Segundo Plano si deseas que los registros guardados se suban automáticamente."
     }
   },
   "validations": {
@@ -207,9 +203,6 @@
     "stream": "Arroyo",
     "mixed": "Mixto",
     "iDontKnow": "No lo sé"
-  },
-  "backgroundTasks": {
-    "uploadData": "tarea-de-carga-en-segundo-plano"
   },
   "headers": {
     "diskUsage": "Uso del Disco",

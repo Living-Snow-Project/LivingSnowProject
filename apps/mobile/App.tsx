@@ -7,6 +7,7 @@ import { ThemeProvider } from "./src/providers/Theme";
 import { LanguageProvider } from "./src/providers/Language";
 import { Navigation } from "./src/navigation/MainTabNavigator";
 import { useCachedResources } from "./src/hooks/useCachedResources";
+import { useDrainCompletedUploads } from "./src/hooks/useDrainCompletedUploads";
 import {
   useAlgaeRecords,
   AlgaeRecordsContext,
@@ -19,6 +20,16 @@ import i18n from "./src/i18n";
 export function App() {
   const [algaeRecords] = useAlgaeRecords();
   const isLoadingComplete = useCachedResources();
+  useDrainCompletedUploads(({ recordsChanged, recordsUploaded }) => {
+    if (recordsChanged) {
+      algaeRecords.refreshPending();
+    }
+
+    // before seeding finishes, the Timeline downloads when it opens
+    if (recordsUploaded && algaeRecords.isSeeded()) {
+      algaeRecords.download();
+    }
+  });
   const [themeName, setThemeName] = useState<"light" | "dark">(
     getAppSettings().colorMode ?? "light",
   );

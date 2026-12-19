@@ -16,6 +16,8 @@ const StorageKeys = {
 // TODO: not sure if this should be type'd here but don't have time and brain space to think about it right now
 export type PendingAlgaeRecordV3 = AlgaeRecordV3 & {
   requestId: string; // used to track the upload request
+  uploadId?: string; // set while a native background upload of the record is queued or running
+  attempts?: number; // native uploads queued for the record since it was last saved by the user
 };
 
 // TODO: don't hide errors and make the app handle them
@@ -72,6 +74,23 @@ export async function savePendingRecordsV3(
       Logger.Error(`savePendingRecordsV3: ${error}`);
       return error;
     });
+}
+
+// Like loadPendingRecordsV3() and savePendingRecordsV3(), but these reject when storage fails
+// instead of returning an empty list or the error: code that merges upload results must not save
+// over records it could not read, nor report a save that did not happen.
+export async function readPendingRecordsV3(): Promise<PendingAlgaeRecordV3[]> {
+  const value = await AsyncStorage.getItem(StorageKeys.pendingRecordsV3);
+  return value ? jsonToRecord<PendingAlgaeRecordV3[]>(value) : [];
+}
+
+export async function writePendingRecordsV3(
+  records: PendingAlgaeRecordV3[],
+): Promise<void> {
+  await AsyncStorage.setItem(
+    StorageKeys.pendingRecordsV3,
+    JSON.stringify(records),
+  );
 }
 
 export async function clearPendingRecordsV3(): Promise<void> {

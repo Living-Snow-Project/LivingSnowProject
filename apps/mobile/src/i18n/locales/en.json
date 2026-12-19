@@ -123,10 +123,6 @@
     "updateRecordFailed": {
       "title": "Update Failed",
       "message": "This can happen when Internet connectivity is restored while updating the record."
-    },
-    "backgroundTasksNotAllowed": {
-      "title": "Background Uploads Not Enabled",
-      "message": "Please enable Background App Refresh if you would like stored records to be uploaded in the background."
     }
   },
   "validations": {
@@ -207,9 +203,6 @@
     "stream": "Stream",
     "mixed": "Mixed",
     "iDontKnow": "I don't know"
-  },
-  "backgroundTasks": {
-    "uploadData": "background-upload-task"
   },
   "headers": {
     "diskUsage": "App Storage",

@@ -92,9 +92,8 @@ export function ExpoPhotoSelector({
       }, Promise.resolve());
 
       // at this point, the image chosen from the album has been resized and also exists in Cache directory
-      // this resized flavor is for uploading
-      await PhotoManager.addSelected(recordId, assets);
-      setSelectedPhotos(assets);
+      // this resized flavor is for uploading; addSelected copies it to the documents directory
+      setSelectedPhotos(await PhotoManager.addSelected(recordId, assets));
     } catch (error) {
       toast.show(
         <ToastAlert

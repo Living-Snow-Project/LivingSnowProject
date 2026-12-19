@@ -21,6 +21,7 @@ export const makeAlgaeRecordsMock = (
     isSeeded: () => false,
 
     seed: jest.fn(() => Promise.resolve()),
+    refreshPending: jest.fn(() => Promise.resolve()),
     delete: jest.fn(() => Promise.resolve()),
 
     fullSync: jest.fn(() => Promise.resolve()),

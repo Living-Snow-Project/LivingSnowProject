@@ -109,6 +109,19 @@ const recordsApiV3 = () => {
   // v3/photos take a Request-Id header (to prevent duplicate photo uploads on bad cell reception)
   const postPhotoUrl = (recordId: string) =>
     `https://snowalgaeproductionapp.azurewebsites.net/api/v3/records/${recordId}/photo`;
+
+  // The request body and headers of post(), shared with the app's native background uploads so
+  // that both send the same request.
+  // server assigns id (fails if non-zero)
+  const postBody = (record: AlgaeRecordV3): string =>
+    JSON.stringify({ ...removeEmptyFields(record), id: 0 });
+
+  // the server de-duplicates posts that carry the same Request-Id
+  const postHeaders = (requestId: string): Record<string, string> => ({
+    Accept: "application/json",
+    "Content-Type": "application/json",
+    "Request-Id": requestId,
+  });
   // continue using v2/micrographs because micrographs will always be uploaded by the lab on a solid connection
   const postMicrographUrl = (recordId: string, filename: string) =>
     `https://snowalgaeproductionapp.azurewebsites.net/api/v2/records/${recordId}/micrograph?filename=${filename}`;
@@ -118,6 +131,8 @@ const recordsApiV3 = () => {
     getUrl,
     postUrl,
     postPhotoUrl,
+    postBody,
+    postHeaders,
 
     // rejects with an error string or the response object
     post: async (
@@ -126,18 +141,12 @@ const recordsApiV3 = () => {
     ): Promise<AlgaeRecordV3> => {
       const operation = "post";
       dumpRecord(record);
-      record = removeEmptyFields(record);
-      dumpRecord(record);
+      dumpRecord(removeEmptyFields(record));
 
       return fetch(postUrl, {
         method: "POST",
-        headers: {
-          Accept: "application/json",
-          "Content-Type": "application/json",
-          "Request-Id": requestId,
-        },
-        // server assigns id (fails if non-zero)
-        body: JSON.stringify({ ...record, id: 0 }),
+        headers: postHeaders(requestId),
+        body: postBody(record),
       })
         .then((response) =>
           response.ok

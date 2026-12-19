@@ -123,10 +123,6 @@
     "updateRecordFailed": {
       "title": "更新に失敗しました",
       "message": "これは、記録の更新中にインターネット接続が回復したことが原因の可能性があります."
-    },
-    "backgroundTasksNotAllowed": {
-      "title": "バックグラウンドアップロードが有効になっていません",
-      "message": "保存された記録をバックグラウンドでアップロードしたい場合は、バックグラウンド アプリ更新を有効にしてください."
     }
   },
   "validations": {
@@ -207,9 +203,6 @@
     "stream": "小川",
     "mixed": "混合",
     "iDontKnow": "わかりません"
-  },
-  "backgroundTasks": {
-    "uploadData": "バックグラウンドでアップロード中"
   },
   "headers": {
     "diskUsage": "ディスク使用量",

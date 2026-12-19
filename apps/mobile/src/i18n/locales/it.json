@@ -123,10 +123,6 @@
     "updateRecordFailed": {
       "title": "Aggiornamento fallito",
       "message": "Questo può accadere quando la connessione Internet viene ripristinata durante l’aggiornamento della registrazione."
-    },
-    "backgroundTasksNotAllowed": {
-      "title": "Caricamenti in background non abilitati",
-      "message": "Abilita l’Aggiornamento in background se desideri caricare automaticamente le registrazioni salvate."
     }
   },
   "validations": {
@@ -207,9 +203,6 @@
     "stream": "Ruscello",
     "mixed": "Misto",
     "iDontKnow": "Non lo so"
-  },
-  "backgroundTasks": {
-    "uploadData": "attività-di-caricamento-in-background"
   },
   "headers": {
     "diskUsage": "Utilizzo del disco",

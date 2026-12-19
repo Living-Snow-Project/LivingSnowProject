@@ -123,10 +123,6 @@
     "updateRecordFailed": {
       "title": "Échec de la mise à jour",
       "message": "Cela peut se produire lorsque la connectivité Internet est rétablie pendant la mise à jour de l’enregistrement."
-    },
-    "backgroundTasksNotAllowed": {
-      "title": "Téléversement en arrière-plan non activé",
-      "message": "Veuillez activer l’actualisation en arrière-plan si vous souhaitez que les enregistrements stockés soient téléversés en arrière-plan."
     }
   },
   "validations": {
@@ -207,9 +203,6 @@
     "stream": "Ruisseau",
     "mixed": "Mixte",
     "iDontKnow": "Je ne sais pas"
-  },
-  "backgroundTasks": {
-    "uploadData": "tâche-de-téléversement-en-arrière-plan"
   },
   "headers": {
     "diskUsage": "Utilisation du disque",

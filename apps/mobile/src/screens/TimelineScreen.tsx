@@ -64,7 +64,8 @@ export function TimelineScreen({ navigation }: TimelineScreenProps) {
 
   const onRefreshHandler = () => {
     if (connected && !refreshing) {
-      algaeRecords.fullSync();
+      // the user asked: upload now even records queued for native background upload
+      algaeRecords.fullSync({ takeOverQueued: true });
     }
   };
 
