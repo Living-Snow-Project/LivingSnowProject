@@ -351,16 +351,20 @@ describe("TimelineScreen test suite", () => {
 
     test("cancel delete record", () => {
       setIsConnected(false);
+      (algaeRecords.delete as jest.Mock).mockClear();
 
-      const { getByTestId, getByText } = customRender();
+      const { getByTestId, getByText, queryByTestId } = customRender();
 
       expect(getByText(Labels.TimelineScreen.PendingRecords)).toBeTruthy();
 
+      expect(queryByTestId(TestIds.RecordList.DeleteRecordAction)).toBeNull();
       fireEvent.press(getByTestId(TestIds.RecordList.MenuTrigger));
       fireEvent.press(getByTestId(TestIds.RecordList.DeleteRecordAction));
 
       expect(getByText("Confirm Delete")).toBeTruthy();
       fireEvent.press(getByTestId(TestIds.Modal.NoButton));
+
+      expect(algaeRecords.delete).not.toBeCalled();
     });
 
     test("edit record", () => {

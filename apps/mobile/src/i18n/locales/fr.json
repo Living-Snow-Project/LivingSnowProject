@@ -79,6 +79,11 @@
       "exampleRecords": "Exemple d’enregistrement",
       "pendingRecords": "En attente"
     },
+    "recordList": {
+      "actions": "Actions sur l’enregistrement",
+      "edit": "Modifier",
+      "delete": "Supprimer"
+    },
     "settingsScreen": {
       "darkMode": "Sombre",
       "manualCoordinates": "Avertissement pour coordonnées manuelles",
@@ -90,6 +95,10 @@
     "modal": {
       "cancel": "Annuler",
       "confirm": "Confirmer",
+      "deletePendingRecord": {
+        "header": "Confirmer la suppression",
+        "body": "Voulez-vous vraiment supprimer cet enregistrement en attente ?"
+      },
       "diskUsage": {
         "header": "Confirmer la suppression",
         "body": "Voulez-vous vraiment supprimer les photos enregistrées ?"

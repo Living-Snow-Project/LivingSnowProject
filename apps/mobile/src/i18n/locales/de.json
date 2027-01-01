@@ -79,6 +79,11 @@
       "exampleRecords": "Beispieldatensatz",
       "pendingRecords": "Ausstehend"
     },
+    "recordList": {
+      "actions": "Aktionen für den Datensatz",
+      "edit": "Bearbeiten",
+      "delete": "Löschen"
+    },
     "settingsScreen": {
       "darkMode": "Dunkelmodus",
       "manualCoordinates": "Warnung: manuelle Koordinaten",
@@ -90,6 +95,10 @@
     "modal": {
       "cancel": "Abbrechen",
       "confirm": "Bestätigen",
+      "deletePendingRecord": {
+        "header": "Löschung bestätigen",
+        "body": "Möchten Sie diesen ausstehenden Datensatz wirklich löschen?"
+      },
       "diskUsage": {
         "header": "Löschung bestätigen",
         "body": "Möchten Sie die gespeicherten Fotos wirklich löschen?"

@@ -79,6 +79,11 @@
       "exampleRecords": "Esempio di registrazione",
       "pendingRecords": "In sospeso"
     },
+    "recordList": {
+      "actions": "Azioni sulla registrazione",
+      "edit": "Modifica",
+      "delete": "Elimina"
+    },
     "settingsScreen": {
       "darkMode": "Modalità scura",
       "manualCoordinates": "Avvertenza coordinate manuali",
@@ -90,6 +95,10 @@
     "modal": {
       "cancel": "Annulla",
       "confirm": "Conferma",
+      "deletePendingRecord": {
+        "header": "Conferma eliminazione",
+        "body": "Sei sicuro di voler eliminare questa registrazione in sospeso?"
+      },
       "diskUsage": {
         "header": "Conferma eliminazione",
         "body": "Sei sicuro di voler eliminare le foto salvate?"

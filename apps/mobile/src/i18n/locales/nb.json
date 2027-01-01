@@ -79,6 +79,11 @@
       "exampleRecords": "Eksempelregistrering",
       "pendingRecords": "Avventer"
     },
+    "recordList": {
+      "actions": "Handlinger for registrering",
+      "edit": "Rediger",
+      "delete": "Slett"
+    },
     "settingsScreen": {
       "darkMode": "Mørk",
       "manualCoordinates": "Advarsel om manuelle koordinater",
@@ -90,6 +95,10 @@
     "modal": {
       "cancel": "Avbryt",
       "confirm": "Bekreft",
+      "deletePendingRecord": {
+        "header": "Bekreft sletting",
+        "body": "Er du sikker på at du vil slette denne ventende registreringen?"
+      },
       "diskUsage": {
         "header": "Bekreft sletting",
         "body": "Er du sikker på at du vil slette lagrede bilder?"

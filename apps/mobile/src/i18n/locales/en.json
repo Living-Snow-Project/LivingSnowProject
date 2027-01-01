@@ -79,6 +79,11 @@
       "exampleRecords": "Example Record",
       "pendingRecords": "Pending"
     },
+    "recordList": {
+      "actions": "Record actions",
+      "edit": "Edit",
+      "delete": "Delete"
+    },
     "settingsScreen": {
       "darkMode": "Dark",
       "manualCoordinates": "Manual Coordinates Warning",
@@ -90,6 +95,10 @@
     "modal": {
       "cancel": "Cancel",
       "confirm": "Confirm",
+      "deletePendingRecord": {
+        "header": "Confirm Delete",
+        "body": "Are you sure you want to delete this pending record?"
+      },
       "diskUsage": {
         "header": "Confirm Delete",
         "body": "Are you sure you want to delete saved photos?"

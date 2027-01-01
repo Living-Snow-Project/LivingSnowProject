@@ -183,6 +183,17 @@ export const Labels = {
       return i18n.t("labels.timelineScreen.pendingRecords");
     },
   },
+  RecordList: {
+    get Actions(): string {
+      return i18n.t("labels.recordList.actions");
+    },
+    get Edit(): string {
+      return i18n.t("labels.recordList.edit");
+    },
+    get Delete(): string {
+      return i18n.t("labels.recordList.delete");
+    },
+  },
   SettingsScreen: {
     get DarkMode(): string {
       return i18n.t("labels.settingsScreen.darkMode");
@@ -205,6 +216,14 @@ export const Labels = {
     },
     get Confirm(): string {
       return i18n.t("labels.modal.confirm");
+    },
+    DeletePendingRecord: {
+      get header(): string {
+        return i18n.t("labels.modal.deletePendingRecord.header");
+      },
+      get body(): string {
+        return i18n.t("labels.modal.deletePendingRecord.body");
+      },
     },
     DiskUsage: {
       get header(): string {

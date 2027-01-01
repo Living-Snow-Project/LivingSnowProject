@@ -79,6 +79,11 @@
       "exampleRecords": "Exempelpost",
       "pendingRecords": "Avvaktar"
     },
+    "recordList": {
+      "actions": "Åtgärder för posten",
+      "edit": "Redigera",
+      "delete": "Radera"
+    },
     "settingsScreen": {
       "darkMode": "Mörkt läge",
       "manualCoordinates": "Varning för manuella koordinater",
@@ -90,6 +95,10 @@
     "modal": {
       "cancel": "Avbryt",
       "confirm": "Bekräfta",
+      "deletePendingRecord": {
+        "header": "Bekräfta radering",
+        "body": "Är du säker på att du vill radera denna väntande post?"
+      },
       "diskUsage": {
         "header": "Bekräfta radering",
         "body": "Är du säker på att du vill radera sparade foton?"
