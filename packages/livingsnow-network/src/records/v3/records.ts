@@ -1,4 +1,3 @@
-import { File } from "expo-file-system";
 import Logger from "@livingsnow/logger";
 import { AlgaeRecordV3, jsonToRecord } from "@livingsnow/record";
 
@@ -215,28 +214,6 @@ const recordsApiV3 = () => {
           Authorization: `Bearer ${accessToken}`,
         },
       });
-    },
-
-    // rejects with an error string or the response object
-    postPhoto: async (
-      recordId: string,
-      photoUri: string,
-      requestId: string, // prevents duplicate uploads on bad cell reception (response may be dropped)
-    ): Promise<void> => {
-      const operation = "postPhoto";
-
-      const base64 = new File(photoUri).base64Sync();
-      const binary = Uint8Array.from(atob(base64), (c) => c.charCodeAt(0));
-
-      return fetch(postPhotoUrl(recordId), {
-        method: "POST",
-        headers: { "Content-Type": "image/jpeg", "Request-Id": requestId },
-        body: binary,
-      })
-        .then((response) =>
-          response.ok ? Promise.resolve() : Promise.reject(response),
-        )
-        .catch((error) => Promise.reject(failedFetch(operation, error)));
     },
 
     // rejects with an error string or the response object
