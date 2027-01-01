@@ -61,15 +61,27 @@ export function createExpoFileSystemMock() {
       contents.set(this.uri, content);
     }
 
-    copy(destination: File) {
+    // The real copy() and move() finish later, so a caller that forgets to await them must see
+    // the files unchanged here too.
+    async copy(destination: File) {
+      await Promise.resolve();
+      this.copySync(destination);
+    }
+
+    async move(destination: File) {
+      await Promise.resolve();
+      this.moveSync(destination);
+    }
+
+    copySync(destination: File) {
       if (!files.has(this.uri)) {
         throw new Error(`no file at ${this.uri}`);
       }
       files.add(destination.uri);
     }
 
-    move(destination: File) {
-      this.copy(destination);
+    moveSync(destination: File) {
+      this.copySync(destination);
       contents.set(destination.uri, contents.get(this.uri) ?? "");
       this.delete();
       this.uri = destination.uri;

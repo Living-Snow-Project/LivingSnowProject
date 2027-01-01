@@ -57,7 +57,7 @@ function copyToUploadsDirectory(uri: string, name: string): string {
 
   // an earlier attempt may have copied the photo but stopped before saving the new uri
   if (!copy.exists) {
-    new File(uri).copy(copy);
+    new File(uri).copySync(copy);
   }
 
   return copy.uri;

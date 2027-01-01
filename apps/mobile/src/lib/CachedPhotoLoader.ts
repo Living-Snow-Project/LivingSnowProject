@@ -43,8 +43,8 @@ export async function getCachedPhoto({
     const manipulatedFile = new File(manipulatedUri);
     const resizedFile = new File(resizedLocalFileUri);
 
-    // TODO: apparently move() can throw
-    manipulatedFile.move(resizedFile);
+    // TODO: apparently moveSync() can throw
+    manipulatedFile.moveSync(resizedFile);
 
     const base64uri = `data:image/jpg;base64,${resizedFile.base64Sync()}`;
     cachedPhotos.set(fileCacheKey, base64uri);

@@ -2,7 +2,7 @@ import React from "react";
 import { Pressable } from "react-native";
 import { FormField, FormLabel } from "./FormField";
 import * as ImagePicker from "expo-image-picker";
-import * as MediaLibrary from "expo-media-library";
+import * as MediaLibrary from "expo-media-library/legacy";
 import { ImageManipulator } from "expo-image-manipulator";
 import { SelectedPhoto } from "../../../types";
 import { ThemedBox } from "../layout";

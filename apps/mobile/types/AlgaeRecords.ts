@@ -1,6 +1,6 @@
 import { AlgaeRecordV3, Photo } from "@livingsnow/record";
 import { DataResponseV3 } from "@livingsnow/network";
-import { Asset } from "expo-media-library";
+import { Asset } from "expo-media-library/legacy";
 
 const AlgaeRecordsStatesArray = [
   "Idle",

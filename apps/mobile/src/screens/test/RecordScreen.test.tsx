@@ -1,6 +1,6 @@
 import React from "react";
 import { render, fireEvent } from "@testing-library/react-native";
-// import { Asset } from "expo-media-library";
+// import { Asset } from "expo-media-library/legacy";
 import * as Location from "expo-location";
 import { NavigationContainer } from "@react-navigation/native";
 import {
@@ -64,8 +64,8 @@ jest.mock("expo-location", () => ({
   },
 }));
 
-jest.mock("expo-media-library", () => ({
-  ...jest.requireActual("expo-media-library"),
+jest.mock("expo-media-library/legacy", () => ({
+  ...jest.requireActual("expo-media-library/legacy"),
   getPermissionsAsync: async () => Promise.resolve({ granted: true }),
 }));
 

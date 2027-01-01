@@ -1,5 +1,5 @@
 import { AlgaeRecordType } from "@livingsnow/record";
-import { Asset } from "expo-media-library";
+import { Asset } from "expo-media-library/legacy";
 import { RecordDescription } from "../constants/Strings";
 import { LocalAlgaeRecordV3 } from "../../types";
 
