@@ -1,5 +1,5 @@
 import React from "react";
-import { render, fireEvent, waitFor } from "@testing-library/react-native";
+import { render, fireEvent } from "@testing-library/react-native";
 // import { Asset } from "expo-media-library";
 import * as Location from "expo-location";
 import { NavigationContainer } from "@react-navigation/native";
@@ -8,7 +8,7 @@ import {
   jsonToRecord,
   //  makeExampleRecord,
 } from "@livingsnow/record";
-import { NativeBaseProviderForTesting } from "../../../jesttest.setup";
+import { ProvidersForTesting } from "../../mocks/ProvidersForTesting";
 import {
   RecordScreenNavigationProp,
   RecordScreenRouteProp,
@@ -38,7 +38,7 @@ navigation.setOptions = (/*{
   headerRight: () => JSX.Element;
 }*/) => {
   //recordActionButton = (
-  //  <NativeBaseProviderForTesting>{headerRight()}</NativeBaseProviderForTesting>
+  //  <ProvidersForTesting>{headerRight()}</ProvidersForTesting>
   //);
 };
 
@@ -82,11 +82,11 @@ const customRender = async (
   route: RecordScreenRouteProp = defaultRouteProp,
 ) => {
   const result = render(
-    <NativeBaseProviderForTesting>
+    <ProvidersForTesting>
       <NavigationContainer>
         <RecordScreen navigation={navigation} route={route} />
       </NavigationContainer>
-    </NativeBaseProviderForTesting>,
+    </ProvidersForTesting>,
   );
 
   let coordinates = "123.456, -98.765";
@@ -100,7 +100,7 @@ const customRender = async (
   }
 
   // waitFor coordinates to render; the test finishes before watch location subscription set up
-  await waitFor(() => result.findByDisplayValue(coordinates));
+  await result.findByDisplayValue(coordinates);
 
   return result;
 };
@@ -142,7 +142,7 @@ describe("RecordScreen test suite", () => {
     const { getByTestId, toJSON } = await customRender();
 
     fireEvent.press(getByTestId("calendar-pressable"));
-    fireEvent(getByTestId("calendar"), "onDayPress", {
+    fireEvent(getByTestId("calendar.header"), "onDayPress", {
       dateString: "2022-01-01",
     });
 

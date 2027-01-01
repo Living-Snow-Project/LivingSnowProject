@@ -1,329 +1,297 @@
 // Jest Snapshot v1, https://goo.gl/fbAQLP
 
 exports[`SettingsScreen test suite renders 1`] = `
-<RNCSafeAreaProvider
-  onInsetsChange={[Function]}
-  style={
-    [
-      {
-        "flex": 1,
-      },
-      undefined,
-    ]
-  }
->
+[
   <View
-    dataSet={{}}
-    style={{}}
+    style={
+      {
+        "backgroundColor": {
+          "dynamic": {
+            "dark": "#1A202C",
+            "light": undefined,
+          },
+        },
+      }
+    }
   >
     <View
-      dataSet={{}}
-      style={{}}
+      style={
+        {
+          "flexDirection": "column",
+        }
+      }
     >
       <View
-        dataSet={{}}
         style={
           {
-            "marginBottom": 4,
+            "marginBottom": 2,
           }
         }
       >
         <View
-          dataSet={{}}
           style={
             {
-              "paddingLeft": 8,
-              "paddingRight": 8,
+              "paddingLeft": 7,
+              "paddingRight": 7,
             }
           }
         >
           <Text
-            dataSet={{}}
             style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 16,
-                "fontStyle": "normal",
-                "fontWeight": "700",
-                "letterSpacing": 0,
-                "lineHeight": 20,
-                "marginBottom": 4,
-                "marginTop": 4,
-                "textDecorationLine": undefined,
-              }
+              [
+                {
+                  "fontFamily": "InterBold",
+                  "fontSize": 16,
+                  "lineHeight": 24,
+                  "marginBottom": 2,
+                  "marginLeft": 0,
+                  "marginRight": 0,
+                  "marginTop": 2,
+                },
+                {
+                  "color": "hsla(0, 0%, 2%, 1)",
+                },
+              ]
             }
           >
             Profile
           </Text>
           <View
-            dataSet={{}}
-            isInvalid={false}
-            isReadOnly={false}
-            isRequired={false}
             style={
-              {
-                "width": "100%",
-              }
+              [
+                {
+                  "flexDirection": "column",
+                  "gap": 2,
+                },
+                {
+                  "opacity": 1,
+                },
+              ]
             }
           >
             <View
-              dataSet={{}}
-              feedbackId="field-3-feedback"
-              hasFeedbackText={true}
-              hasHelpText={false}
-              helpTextId="field-3-helptext"
-              isDisabled={false}
-              isInvalid={false}
-              isReadOnly={false}
-              isRequired={false}
-              labelId="field-3-label"
-              nativeID="field-3-label"
-              setHasFeedbackText={[Function]}
-              setHasHelpText={[Function]}
               style={
                 {
+                  "alignItems": "center",
                   "flexDirection": "row",
-                  "justifyContent": "flex-start",
-                  "marginBottom": 4,
-                  "marginTop": 4,
+                  "gap": 2,
                 }
               }
             >
               <Text
-                dataSet={{}}
+                id="_r_4_"
+                onBlur={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
                 style={
                   {
-                    "backgroundColor": undefined,
-                    "color": "#737373",
-                    "fontFamily": undefined,
-                    "fontSize": 14,
-                    "fontStyle": "normal",
-                    "fontWeight": "500",
-                    "letterSpacing": 0,
-                    "lineHeight": 21,
-                    "textDecorationLine": undefined,
+                    "alignItems": "center",
+                    "backgroundColor": "transparent",
+                    "color": "hsla(0, 0%, 2%, 1)",
+                    "cursor": "default",
+                    "display": "flex",
+                    "fontFamily": "Inter_500",
+                    "lineHeight": 44,
                   }
                 }
+                suppressHighlighting={true}
               >
                 Name
               </Text>
             </View>
-            <View
-              dataSet={{}}
-              isFocused={false}
+            <TextInput
+              editable={true}
+              focusVisibleStyle={
+                {
+                  "outlineColor": "hsla(0, 0%, 70%, 0.6)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": 2,
+                }
+              }
+              focusable={true}
+              keyboardType="default"
+              maxLength={50}
+              onBlur={[Function]}
+              onChangeText={[Function]}
+              onFocus={[Function]}
+              onSubmitEditing={[Function]}
+              placeholder="Enter your name"
+              returnKeyType="done"
+              secureTextEntry={false}
               style={
                 {
-                  "alignItems": "center",
-                  "borderColor": "#d4d4d4",
-                  "borderRadius": 4,
-                  "borderWidth": 1,
-                  "flexDirection": "row",
-                  "overflow": "hidden",
+                  "backgroundColor": "hsla(0, 0%, 93%, 1)",
+                  "borderBottomColor": "hsla(0, 0%, 80%, 1)",
+                  "borderBottomLeftRadius": 9,
+                  "borderBottomRightRadius": 9,
+                  "borderBottomWidth": 1,
+                  "borderLeftColor": "hsla(0, 0%, 80%, 1)",
+                  "borderLeftWidth": 1,
+                  "borderRightColor": "hsla(0, 0%, 80%, 1)",
+                  "borderRightWidth": 1,
+                  "borderStyle": "solid",
+                  "borderTopColor": "hsla(0, 0%, 80%, 1)",
+                  "borderTopLeftRadius": 9,
+                  "borderTopRightRadius": 9,
+                  "borderTopWidth": 1,
+                  "color": "hsla(0, 0%, 14%, 1)",
+                  "fontFamily": "InterBold",
+                  "fontSize": 18,
+                  "height": 44,
+                  "minWidth": 0,
+                  "outlineWidth": 0,
+                  "paddingLeft": 16,
+                  "paddingRight": 16,
                 }
               }
-            >
-              <TextInput
-                accessibilityDescribedBy="field-3-feedback"
-                accessible={true}
-                blurOnSubmit={false}
-                dataSet={{}}
-                disabled={false}
-                editable={true}
-                isRequired={false}
-                maxLength={50}
-                nativeID="field-3-input"
-                onBlur={[Function]}
-                onChangeText={[Function]}
-                onFocus={[Function]}
-                onKeyPress={[Function]}
-                onSubmitEditing={[Function]}
-                placeholder="Enter your name"
-                placeholderTextColor="#a3a3a3"
-                readOnly={false}
-                required={false}
-                returnKeyType="done"
-                secureTextEntry={false}
-                style={
-                  {
-                    "backgroundColor": "transparent",
-                    "color": "#171717",
-                    "flex": 1,
-                    "fontFamily": undefined,
-                    "fontSize": 16,
-                    "fontStyle": "normal",
-                    "fontWeight": "400",
-                    "height": "100%",
-                    "paddingBottom": 8,
-                    "paddingLeft": 12,
-                    "paddingRight": 12,
-                    "paddingTop": 8,
-                    "width": "100%",
-                  }
-                }
-              />
-            </View>
+              submitBehavior="submit"
+            />
           </View>
           <View
-            dataSet={{}}
-            isInvalid={false}
-            isReadOnly={false}
-            isRequired={false}
             style={
-              {
-                "width": "100%",
-              }
+              [
+                {
+                  "flexDirection": "column",
+                  "gap": 2,
+                },
+                {
+                  "opacity": 1,
+                },
+              ]
             }
           >
             <View
-              dataSet={{}}
-              feedbackId="field-4-feedback"
-              hasFeedbackText={true}
-              hasHelpText={false}
-              helpTextId="field-4-helptext"
-              isDisabled={false}
-              isInvalid={false}
-              isReadOnly={false}
-              isRequired={false}
-              labelId="field-4-label"
-              nativeID="field-4-label"
-              setHasFeedbackText={[Function]}
-              setHasHelpText={[Function]}
               style={
                 {
+                  "alignItems": "center",
                   "flexDirection": "row",
-                  "justifyContent": "flex-start",
-                  "marginBottom": 4,
-                  "marginTop": 4,
+                  "gap": 2,
                 }
               }
             >
               <Text
-                dataSet={{}}
+                id="_r_a_"
+                onBlur={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
                 style={
                   {
-                    "backgroundColor": undefined,
-                    "color": "#737373",
-                    "fontFamily": undefined,
-                    "fontSize": 14,
-                    "fontStyle": "normal",
-                    "fontWeight": "500",
-                    "letterSpacing": 0,
-                    "lineHeight": 21,
-                    "textDecorationLine": undefined,
+                    "alignItems": "center",
+                    "backgroundColor": "transparent",
+                    "color": "hsla(0, 0%, 2%, 1)",
+                    "cursor": "default",
+                    "display": "flex",
+                    "fontFamily": "Inter_500",
+                    "lineHeight": 44,
                   }
                 }
+                suppressHighlighting={true}
               >
                 Organization
               </Text>
             </View>
-            <View
-              dataSet={{}}
-              isFocused={false}
-              style={
+            <TextInput
+              editable={true}
+              focusVisibleStyle={
                 {
-                  "alignItems": "center",
-                  "borderColor": "#d4d4d4",
-                  "borderRadius": 4,
-                  "borderWidth": 1,
-                  "flexDirection": "row",
-                  "overflow": "hidden",
+                  "outlineColor": "hsla(0, 0%, 70%, 0.6)",
+                  "outlineStyle": "solid",
+                  "outlineWidth": 2,
                 }
               }
-            >
-              <TextInput
-                accessibilityDescribedBy="field-4-feedback"
-                accessible={true}
-                blurOnSubmit={true}
-                dataSet={{}}
-                disabled={false}
-                editable={true}
-                isRequired={false}
-                maxLength={50}
-                nativeID="field-4-input"
-                onBlur={[Function]}
-                onChangeText={[Function]}
-                onFocus={[Function]}
-                onKeyPress={[Function]}
-                onSubmitEditing={[Function]}
-                placeholder="Enter organization you belong to (if any)"
-                placeholderTextColor="#a3a3a3"
-                readOnly={false}
-                required={false}
-                returnKeyType="done"
-                secureTextEntry={false}
-                style={
-                  {
-                    "backgroundColor": "transparent",
-                    "color": "#171717",
-                    "flex": 1,
-                    "fontFamily": undefined,
-                    "fontSize": 16,
-                    "fontStyle": "normal",
-                    "fontWeight": "400",
-                    "height": "100%",
-                    "paddingBottom": 8,
-                    "paddingLeft": 12,
-                    "paddingRight": 12,
-                    "paddingTop": 8,
-                    "width": "100%",
-                  }
+              focusable={true}
+              keyboardType="default"
+              maxLength={50}
+              onBlur={[Function]}
+              onChangeText={[Function]}
+              onFocus={[Function]}
+              onSubmitEditing={[Function]}
+              placeholder="Enter organization you belong to (if any)"
+              returnKeyType="done"
+              secureTextEntry={false}
+              style={
+                {
+                  "backgroundColor": "hsla(0, 0%, 93%, 1)",
+                  "borderBottomColor": "hsla(0, 0%, 80%, 1)",
+                  "borderBottomLeftRadius": 9,
+                  "borderBottomRightRadius": 9,
+                  "borderBottomWidth": 1,
+                  "borderLeftColor": "hsla(0, 0%, 80%, 1)",
+                  "borderLeftWidth": 1,
+                  "borderRightColor": "hsla(0, 0%, 80%, 1)",
+                  "borderRightWidth": 1,
+                  "borderStyle": "solid",
+                  "borderTopColor": "hsla(0, 0%, 80%, 1)",
+                  "borderTopLeftRadius": 9,
+                  "borderTopRightRadius": 9,
+                  "borderTopWidth": 1,
+                  "color": "hsla(0, 0%, 14%, 1)",
+                  "fontFamily": "InterBold",
+                  "fontSize": 18,
+                  "height": 44,
+                  "minWidth": 0,
+                  "outlineWidth": 0,
+                  "paddingLeft": 16,
+                  "paddingRight": 16,
                 }
-              />
-            </View>
+              }
+              submitBehavior="blurAndSubmit"
+            />
           </View>
         </View>
       </View>
       <View
-        dataSet={{}}
-        style={{}}
-      />
-      <View
-        dataSet={{}}
         style={
-          {
-            "backgroundColor": "#d6d3d1",
-            "height": 12,
-            "width": "100%",
-          }
+          [
+            {
+              "height": 8,
+              "width": "100%",
+            },
+            {
+              "backgroundColor": "#d6d3d1",
+            },
+          ]
         }
       />
       <View
-        dataSet={{}}
-        style={{}}
-      />
-      <View
-        dataSet={{}}
         style={
           {
-            "paddingLeft": 8,
-            "paddingRight": 8,
+            "paddingLeft": 7,
+            "paddingRight": 7,
           }
         }
       >
         <Text
-          dataSet={{}}
           style={
-            {
-              "backgroundColor": undefined,
-              "color": "#171717",
-              "fontFamily": undefined,
-              "fontSize": 16,
-              "fontStyle": "normal",
-              "fontWeight": "700",
-              "letterSpacing": 0,
-              "lineHeight": 20,
-              "marginBottom": 4,
-              "marginTop": 4,
-              "textDecorationLine": undefined,
-            }
+            [
+              {
+                "fontFamily": "InterBold",
+                "fontSize": 16,
+                "lineHeight": 24,
+                "marginBottom": 2,
+                "marginLeft": 0,
+                "marginRight": 0,
+                "marginTop": 2,
+              },
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
           }
         >
           Prompts
         </Text>
         <View
-          dataSet={{}}
           style={
             {
               "flexDirection": "row",
@@ -333,108 +301,127 @@ exports[`SettingsScreen test suite renders 1`] = `
           }
         >
           <Text
-            dataSet={{}}
             style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 16,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 24,
-                "marginTop": 12,
-                "textDecorationLine": undefined,
-              }
+              [
+                {
+                  "fontSize": 18,
+                  "marginTop": 13,
+                },
+                {
+                  "color": "hsla(0, 0%, 2%, 1)",
+                },
+              ]
             }
           >
             Manual Coordinates Warning
           </Text>
           <View
-            dataSet={{}}
-            style={{}}
-          />
-          <RCTSwitch
-            accessibilityRole="switch"
-            activeThumbColor="#fafafa"
-            colorScheme="primary"
-            dataSet={{}}
-            onChange={[Function]}
+            accessible={true}
+            focusVisibleStyle={
+              {
+                "outlineColor": "hsla(0, 0%, 70%, 0.6)",
+                "outlineStyle": "solid",
+                "outlineWidth": 2,
+              }
+            }
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="#0891b2"
             style={
-              [
-                {
-                  "height": 31,
-                  "width": 51,
-                },
-                [
-                  {},
-                  {
-                    "backgroundColor": "#d4d4d4",
-                    "borderRadius": 16,
-                  },
-                ],
-              ]
+              {
+                "backgroundColor": "hsla(0, 0%, 85%, 1)",
+                "borderBottomLeftRadius": 1000,
+                "borderBottomRightRadius": 1000,
+                "borderTopLeftRadius": 1000,
+                "borderTopRightRadius": 1000,
+                "flexDirection": "column",
+                "height": 29,
+                "minHeight": 29,
+                "width": 58,
+              }
             }
+            tabIndex={0}
             testID="settings-screen-show-gps-warning"
-            thumbTintColor="#fafafa"
-            tintColor="#d4d4d4"
-            value={true}
-          />
+          >
+            <View
+              onLayout={[Function]}
+              style={
+                {
+                  "alignSelf": "stretch",
+                  "flex": 1,
+                }
+              }
+            >
+              <View
+                onLayout={[Function]}
+                style={
+                  {
+                    "alignSelf": "flex-end",
+                    "backgroundColor": "hsla(0, 0%, 14%, 1)",
+                    "borderBottomLeftRadius": 1000,
+                    "borderBottomRightRadius": 1000,
+                    "borderTopLeftRadius": 1000,
+                    "borderTopRightRadius": 1000,
+                    "flexDirection": "column",
+                    "height": 29,
+                    "transform": [
+                      {
+                        "translateX": 0,
+                      },
+                    ],
+                    "width": 29,
+                  }
+                }
+              />
+            </View>
+          </View>
         </View>
       </View>
       <View
-        dataSet={{}}
-        style={{}}
-      />
-      <View
-        dataSet={{}}
         style={
-          {
-            "backgroundColor": "#d6d3d1",
-            "height": 12,
-            "width": "100%",
-          }
+          [
+            {
+              "height": 8,
+              "width": "100%",
+            },
+            {
+              "backgroundColor": "#d6d3d1",
+            },
+          ]
         }
       />
       <View
-        dataSet={{}}
-        style={{}}
-      />
-      <View
-        dataSet={{}}
         style={
           {
-            "paddingLeft": 8,
-            "paddingRight": 8,
+            "paddingLeft": 7,
+            "paddingRight": 7,
           }
         }
       >
         <Text
-          dataSet={{}}
           style={
-            {
-              "backgroundColor": undefined,
-              "color": "#171717",
-              "fontFamily": undefined,
-              "fontSize": 16,
-              "fontStyle": "normal",
-              "fontWeight": "700",
-              "letterSpacing": 0,
-              "lineHeight": 20,
-              "marginBottom": 4,
-              "marginTop": 4,
-              "textDecorationLine": undefined,
-            }
+            [
+              {
+                "fontFamily": "InterBold",
+                "fontSize": 16,
+                "lineHeight": 24,
+                "marginBottom": 2,
+                "marginLeft": 0,
+                "marginRight": 0,
+                "marginTop": 2,
+              },
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
           }
         >
           Theme
         </Text>
         <View
-          dataSet={{}}
           style={
             {
               "flexDirection": "row",
@@ -444,108 +431,248 @@ exports[`SettingsScreen test suite renders 1`] = `
           }
         >
           <Text
-            dataSet={{}}
             style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 16,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 24,
-                "marginTop": 12,
-                "textDecorationLine": undefined,
-              }
+              [
+                {
+                  "fontSize": 18,
+                  "marginTop": 13,
+                },
+                {
+                  "color": "hsla(0, 0%, 2%, 1)",
+                },
+              ]
             }
           >
             Dark
           </Text>
           <View
-            dataSet={{}}
-            style={{}}
-          />
-          <RCTSwitch
-            accessibilityRole="switch"
-            activeThumbColor="#fafafa"
-            colorScheme="primary"
-            dataSet={{}}
-            onChange={[Function]}
+            accessible={true}
+            focusVisibleStyle={
+              {
+                "outlineColor": "hsla(0, 0%, 70%, 0.6)",
+                "outlineStyle": "solid",
+                "outlineWidth": 2,
+              }
+            }
+            onResponderGrant={[Function]}
+            onResponderMove={[Function]}
+            onResponderRelease={[Function]}
+            onResponderTerminate={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
-            onTintColor="#0891b2"
             style={
-              [
-                {
-                  "height": 31,
-                  "width": 51,
-                },
-                [
-                  {},
-                  {
-                    "backgroundColor": "#d4d4d4",
-                    "borderRadius": 16,
-                  },
-                ],
-              ]
+              {
+                "backgroundColor": "hsla(0, 0%, 85%, 1)",
+                "borderBottomLeftRadius": 1000,
+                "borderBottomRightRadius": 1000,
+                "borderTopLeftRadius": 1000,
+                "borderTopRightRadius": 1000,
+                "flexDirection": "column",
+                "height": 29,
+                "minHeight": 29,
+                "width": 58,
+              }
             }
+            tabIndex={0}
             testID="Dark Mode"
-            thumbTintColor="#fafafa"
-            tintColor="#d4d4d4"
-            value={false}
-          />
+          >
+            <View
+              onLayout={[Function]}
+              style={
+                {
+                  "alignSelf": "stretch",
+                  "flex": 1,
+                }
+              }
+            >
+              <View
+                onLayout={[Function]}
+                style={
+                  {
+                    "alignSelf": "flex-start",
+                    "backgroundColor": "hsla(0, 0%, 14%, 1)",
+                    "borderBottomLeftRadius": 1000,
+                    "borderBottomRightRadius": 1000,
+                    "borderTopLeftRadius": 1000,
+                    "borderTopRightRadius": 1000,
+                    "flexDirection": "column",
+                    "height": 29,
+                    "transform": [
+                      {
+                        "translateX": 0,
+                      },
+                    ],
+                    "width": 29,
+                  }
+                }
+              />
+            </View>
+          </View>
         </View>
       </View>
       <View
-        dataSet={{}}
-        style={{}}
-      />
-      <View
-        dataSet={{}}
         style={
-          {
-            "backgroundColor": "#d6d3d1",
-            "height": 12,
-            "width": "100%",
-          }
+          [
+            {
+              "height": 8,
+              "width": "100%",
+            },
+            {
+              "backgroundColor": "#d6d3d1",
+            },
+          ]
         }
       />
       <View
-        dataSet={{}}
-        style={{}}
-      />
-      <View
-        dataSet={{}}
         style={
           {
-            "paddingLeft": 8,
-            "paddingRight": 8,
+            "paddingLeft": 7,
+            "paddingRight": 7,
           }
         }
       >
         <Text
-          dataSet={{}}
           style={
+            [
+              {
+                "fontFamily": "InterBold",
+                "fontSize": 16,
+                "lineHeight": 24,
+                "marginBottom": 2,
+                "marginLeft": 0,
+                "marginRight": 0,
+                "marginTop": 2,
+              },
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
+          }
+        >
+          Language
+        </Text>
+        <View
+          accessibilityState={
             {
-              "backgroundColor": undefined,
-              "color": "#171717",
-              "fontFamily": undefined,
-              "fontSize": 16,
-              "fontStyle": "normal",
-              "fontWeight": "700",
-              "letterSpacing": 0,
-              "lineHeight": 20,
-              "marginBottom": 4,
-              "marginTop": 4,
-              "textDecorationLine": undefined,
+              "busy": undefined,
+              "checked": undefined,
+              "disabled": undefined,
+              "expanded": undefined,
+              "selected": undefined,
             }
+          }
+          accessibilityValue={
+            {
+              "max": undefined,
+              "min": undefined,
+              "now": undefined,
+              "text": undefined,
+            }
+          }
+          accessible={true}
+          collapsable={false}
+          focusable={true}
+          onBlur={[Function]}
+          onClick={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
+        >
+          <View
+            style={
+              [
+                {
+                  "alignItems": "center",
+                  "borderBottomLeftRadius": 7,
+                  "borderBottomRightRadius": 7,
+                  "borderBottomWidth": 1,
+                  "borderLeftWidth": 1,
+                  "borderRightWidth": 1,
+                  "borderStyle": "solid",
+                  "borderTopLeftRadius": 7,
+                  "borderTopRightRadius": 7,
+                  "borderTopWidth": 1,
+                  "flexDirection": "row",
+                  "justifyContent": "space-between",
+                  "paddingBottom": 7,
+                  "paddingLeft": 13,
+                  "paddingRight": 13,
+                  "paddingTop": 7,
+                },
+                {
+                  "backgroundColor": "hsla(0, 0%, 97%, 1)",
+                  "borderBottomColor": "hsla(0, 0%, 85%, 1)",
+                  "borderLeftColor": "hsla(0, 0%, 85%, 1)",
+                  "borderRightColor": "hsla(0, 0%, 85%, 1)",
+                  "borderTopColor": "hsla(0, 0%, 85%, 1)",
+                },
+              ]
+            }
+          >
+            <Text
+              style={
+                [
+                  {
+                    "color": "hsla(0, 0%, 2%, 1)",
+                  },
+                  {
+                    "color": "hsla(0, 0%, 2%, 1)",
+                  },
+                ]
+              }
+            >
+              English
+            </Text>
+            <Text />
+          </View>
+        </View>
+      </View>
+      <View
+        style={
+          [
+            {
+              "height": 8,
+              "width": "100%",
+            },
+            {
+              "backgroundColor": "#d6d3d1",
+            },
+          ]
+        }
+      />
+      <View
+        style={
+          {
+            "paddingLeft": 7,
+            "paddingRight": 7,
+          }
+        }
+      >
+        <Text
+          style={
+            [
+              {
+                "fontFamily": "InterBold",
+                "fontSize": 16,
+                "lineHeight": 24,
+                "marginBottom": 2,
+                "marginLeft": 0,
+                "marginRight": 0,
+                "marginTop": 2,
+              },
+              {
+                "color": "hsla(0, 0%, 2%, 1)",
+              },
+            ]
           }
         >
           App Storage
         </Text>
         <View
-          dataSet={{}}
           style={
             {
               "flexDirection": "row",
@@ -555,58 +682,30 @@ exports[`SettingsScreen test suite renders 1`] = `
           }
         >
           <Text
-            dataSet={{}}
             style={
-              {
-                "backgroundColor": undefined,
-                "color": "#171717",
-                "fontFamily": undefined,
-                "fontSize": 16,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 24,
-                "marginTop": 12,
-                "textDecorationLine": undefined,
-              }
+              [
+                {
+                  "fontSize": 18,
+                  "marginTop": 13,
+                },
+                {
+                  "color": "hsla(0, 0%, 2%, 1)",
+                },
+              ]
             }
           >
-            Calculating
+            0 bytes / -1 photos
           </Text>
           <View
-            dataSet={{}}
-            style={{}}
-          />
-          <View
-            dataSet={{}}
-            style={{}}
-          />
-          <View
-            accessibilityRole="button"
-            accessibilityState={
-              {
-                "busy": undefined,
-                "checked": undefined,
-                "disabled": undefined,
-                "expanded": undefined,
-                "selected": undefined,
-              }
-            }
-            accessibilityValue={
-              {
-                "max": undefined,
-                "min": undefined,
-                "now": undefined,
-                "text": undefined,
-              }
-            }
             accessible={true}
-            collapsable={false}
-            colorScheme="primary"
-            dataSet={{}}
-            focusable={true}
+            focusVisibleStyle={
+              {
+                "outlineColor": "hsla(0, 0%, 70%, 0.6)",
+                "outlineStyle": "solid",
+                "outlineWidth": 2,
+              }
+            }
             onBlur={[Function]}
-            onClick={[Function]}
             onFocus={[Function]}
             onResponderGrant={[Function]}
             onResponderMove={[Function]}
@@ -614,633 +713,706 @@ exports[`SettingsScreen test suite renders 1`] = `
             onResponderTerminate={[Function]}
             onResponderTerminationRequest={[Function]}
             onStartShouldSetResponder={[Function]}
+            role="button"
             style={
               {
                 "alignItems": "center",
-                "backgroundColor": "#0891b2",
-                "borderRadius": 4,
+                "backgroundColor": "hsla(0, 0%, 85%, 1)",
+                "borderBottomColor": "transparent",
+                "borderBottomLeftRadius": 9,
+                "borderBottomRightRadius": 9,
+                "borderBottomWidth": 1,
+                "borderLeftColor": "transparent",
+                "borderLeftWidth": 1,
+                "borderRightColor": "transparent",
+                "borderRightWidth": 1,
+                "borderStyle": "solid",
+                "borderTopColor": "transparent",
+                "borderTopLeftRadius": 9,
+                "borderTopRightRadius": 9,
+                "borderTopWidth": 1,
+                "cursor": "pointer",
                 "flexDirection": "row",
+                "flexWrap": "nowrap",
+                "gap": 9,
                 "height": 32,
                 "justifyContent": "center",
                 "paddingBottom": 4,
-                "paddingLeft": 12,
-                "paddingRight": 12,
+                "paddingLeft": 18,
+                "paddingRight": 18,
                 "paddingTop": 4,
               }
             }
+            tabIndex={0}
           >
-            <View
-              dataSet={{}}
+            <Text
+              lineBreakMode="clip"
+              numberOfLines={1}
               style={
                 {
-                  "alignItems": "center",
-                  "flexDirection": "row",
+                  "color": "hsla(0, 0%, 14%, 1)",
+                  "cursor": "pointer",
+                  "flexGrow": 0,
+                  "flexShrink": 1,
+                  "fontFamily": "Inter",
                 }
               }
-              test={true}
+              suppressHighlighting={true}
             >
-              <View
-                dataSet={{}}
-                style={{}}
-              >
-                <Text
-                  dataSet={{}}
-                  style={
-                    {
-                      "backgroundColor": undefined,
-                      "color": "#fafafa",
-                      "fontFamily": undefined,
-                      "fontSize": 14,
-                      "fontStyle": "normal",
-                      "fontWeight": "400",
-                      "letterSpacing": 0,
-                      "lineHeight": 21,
-                      "textDecorationLine": undefined,
-                    }
-                  }
-                >
-                  Empty
-                </Text>
-              </View>
-            </View>
+              Empty
+            </Text>
           </View>
         </View>
       </View>
     </View>
-  </View>
+  </View>,
   <View
-    collapsable={false}
     pointerEvents="box-none"
     style={
-      [
-        {
-          "bottom": 0,
-          "left": 0,
-          "position": "absolute",
-          "right": 0,
-          "top": 0,
-        },
-        {
-          "display": "none",
-        },
-      ]
+      {
+        "bottom": 0,
+        "left": 0,
+        "maxWidth": "100%",
+        "position": "absolute",
+        "right": 0,
+        "top": 0,
+        "zIndex": 105002,
+      }
     }
   >
     <View
       collapsable={false}
-      pointerEvents="none"
+      disableClassName={true}
+      onLayout={[Function]}
       style={
         {
-          "bottom": 0,
-          "left": 0,
+          "height": "80%",
+          "minHeight": "80%",
           "opacity": 0,
+          "pointerEvents": "none",
           "position": "absolute",
-          "right": 0,
-          "top": 0,
           "transform": [
             {
-              "translateY": 0,
-            },
-            {
-              "translateX": 0,
-            },
-            {
-              "scale": 1,
-            },
-            {
-              "scaleX": 1,
-            },
-            {
-              "scaleY": 1,
-            },
-            {
-              "rotate": "0deg",
+              "translateY": 10000.1,
             },
           ],
+          "width": "100%",
+          "zIndex": 100001,
         }
       }
+      transition={null}
     >
       <View
-        accessibilityState={
-          {
-            "busy": undefined,
-            "checked": undefined,
-            "disabled": undefined,
-            "expanded": undefined,
-            "selected": undefined,
-          }
-        }
-        accessibilityValue={
-          {
-            "max": undefined,
-            "min": undefined,
-            "now": undefined,
-            "text": undefined,
-          }
-        }
-        accessible={false}
-        collapsable={false}
-        dataSet={{}}
-        focusable={true}
-        importantForAccessibility="no"
-        onBlur={[Function]}
-        onClick={[Function]}
-        onFocus={[Function]}
-        onResponderGrant={[Function]}
-        onResponderMove={[Function]}
-        onResponderRelease={[Function]}
-        onResponderTerminate={[Function]}
-        onResponderTerminationRequest={[Function]}
-        onStartShouldSetResponder={[Function]}
         style={
           {
-            "backgroundColor": "rgb(0, 0, 0)",
-            "bottom": 0,
-            "left": 0,
-            "opacity": 0.3,
-            "position": "absolute",
-            "right": 0,
-            "top": 0,
-          }
-        }
-      />
-    </View>
-    <View
-      collapsable={false}
-      pointerEvents="none"
-      style={
-        {
-          "bottom": 0,
-          "left": 0,
-          "opacity": 0,
-          "position": "absolute",
-          "right": 0,
-          "top": 0,
-          "transform": [
-            {
-              "translateY": 0,
-            },
-            {
-              "translateX": 0,
-            },
-            {
-              "scale": 1,
-            },
-            {
-              "scaleX": 1,
-            },
-            {
-              "scaleY": 1,
-            },
-            {
-              "rotate": "0deg",
-            },
-          ],
-        }
-      }
-    >
-      <View
-        closeOnOverlayClick={true}
-        dataSet={{}}
-        pointerEvents="box-none"
-        style={
-          {
-            "alignItems": "center",
+            "flex": 1,
             "height": "100%",
-            "justifyContent": "center",
             "width": "100%",
           }
         }
-        testID="disk-usage-delete-photos-modal"
       >
         <View
-          accessibilityViewIsModal={true}
-          aria-modal="true"
-          dataSet={{}}
-          onAccessibilityEscape={[Function]}
+          pointerEvents="none"
           style={
             {
-              "backgroundColor": "#fafafa",
-              "borderRadius": 8,
-              "elevation": 2,
-              "maxHeight": 1184,
-              "maxWidth": 320,
+              "backgroundColor": "hsla(0, 0%, 97%, 1)",
+              "borderTopLeftRadius": 9,
+              "borderTopRightRadius": 9,
+              "flex": 1,
+              "flexDirection": "column",
+              "height": 0,
+              "maxHeight": "100%",
               "overflow": "hidden",
-              "shadowColor": "#000000",
-              "shadowOffset": {
-                "height": 1,
-                "width": 0,
-              },
-              "shadowOpacity": 0.2,
-              "shadowRadius": 1.41,
-              "width": "65%",
+              "width": "100%",
             }
           }
         >
-          <View
-            accessibilityRole="button"
-            accessibilityState={
-              {
-                "busy": undefined,
-                "checked": undefined,
-                "disabled": undefined,
-                "expanded": undefined,
-                "selected": undefined,
-              }
-            }
-            accessibilityValue={
-              {
-                "max": undefined,
-                "min": undefined,
-                "now": undefined,
-                "text": undefined,
-              }
-            }
-            accessible={true}
-            collapsable={false}
-            colorScheme="coolGray"
-            dataSet={{}}
-            focusable={true}
-            onBlur={[Function]}
-            onClick={[Function]}
-            onFocus={[Function]}
-            onResponderGrant={[Function]}
-            onResponderMove={[Function]}
-            onResponderRelease={[Function]}
-            onResponderTerminate={[Function]}
-            onResponderTerminationRequest={[Function]}
-            onStartShouldSetResponder={[Function]}
-            style={
-              {
-                "backgroundColor": "transparent",
-                "borderRadius": 4,
-                "paddingBottom": 8,
-                "paddingLeft": 8,
-                "paddingRight": 8,
-                "paddingTop": 8,
-                "position": "absolute",
-                "right": 12,
-                "top": 12,
-                "zIndex": 1,
-              }
-            }
-          >
-            <RNSVGSvgView
-              accessibilityRole="image"
-              align="xMidYMid"
-              bbHeight={16}
-              bbWidth={16}
-              dataSet={{}}
-              focusable={false}
-              meetOrSlice={0}
-              minX={0}
-              minY={0}
-              stroke=""
-              style={
-                [
-                  {
-                    "backgroundColor": "transparent",
-                    "borderWidth": 0,
-                  },
-                  {
-                    "color": "#737373",
-                    "height": 16,
-                    "width": 16,
-                  },
-                  {
-                    "flex": 0,
-                    "height": 16,
-                    "width": 16,
-                  },
-                ]
-              }
-              tintColor="#737373"
-              vbHeight={24}
-              vbWidth={24}
-            >
-              <RNSVGGroup
-                fill={
-                  {
-                    "payload": 4278190080,
-                    "type": 0,
-                  }
-                }
-                propList={
-                  [
-                    "stroke",
-                  ]
-                }
-                stroke={null}
-              >
-                <RNSVGGroup
-                  fill={
-                    {
-                      "payload": 4278190080,
-                      "type": 0,
-                    }
-                  }
-                >
-                  <RNSVGPath
-                    d="M12 9.77778L4.22222 2L2 4.22222L9.77778 12L2 19.7778L4.22222 22L12 14.2222L19.7778 22L22 19.7778L14.2222 12L22 4.22222L19.7778 2L12 9.77778Z"
-                    fill={
-                      {
-                        "type": 2,
-                      }
-                    }
-                    propList={
-                      [
-                        "fill",
-                        "stroke",
-                      ]
-                    }
-                    stroke={null}
-                  />
-                </RNSVGGroup>
-              </RNSVGGroup>
-            </RNSVGSvgView>
-          </View>
-          <View
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": "#fafafa",
-                "borderBottomWidth": 1,
-                "borderColor": "#d4d4d4",
-                "paddingBottom": 16,
-                "paddingLeft": 16,
-                "paddingRight": 16,
-                "paddingTop": 16,
-              }
-            }
-          >
-            <Text
-              dataSet={{}}
-              style={
-                {
-                  "backgroundColor": undefined,
-                  "color": "#171717",
-                  "fontFamily": undefined,
-                  "fontSize": 16,
-                  "fontStyle": "normal",
-                  "fontWeight": "600",
-                  "letterSpacing": 0,
-                  "lineHeight": 20,
-                  "textDecorationLine": undefined,
-                }
-              }
-            >
-              Confirm Delete
-            </Text>
-          </View>
           <RCTScrollView
-            contentContainerStyle={
-              [
-                {},
-                {
-                  "dataSet": {},
-                },
-                {},
-              ]
-            }
-            dataSet={{}}
-            style={{}}
+            scrollEnabled={true}
           >
             <View>
               <View
-                dataSet={{}}
-                style={
+                accessibilityState={
                   {
-                    "paddingBottom": 16,
-                    "paddingLeft": 16,
-                    "paddingRight": 16,
-                    "paddingTop": 16,
+                    "busy": undefined,
+                    "checked": undefined,
+                    "disabled": undefined,
+                    "expanded": undefined,
+                    "selected": undefined,
                   }
                 }
+                accessibilityValue={
+                  {
+                    "max": undefined,
+                    "min": undefined,
+                    "now": undefined,
+                    "text": undefined,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
               >
-                <Text
-                  dataSet={{}}
+                <View
                   style={
-                    {
-                      "backgroundColor": undefined,
-                      "color": "#171717",
-                      "fontFamily": undefined,
-                      "fontSize": 14,
-                      "fontStyle": "normal",
-                      "fontWeight": "400",
-                      "letterSpacing": 0,
-                      "lineHeight": 21,
-                      "textDecorationLine": undefined,
-                    }
+                    [
+                      {
+                        "alignItems": "center",
+                        "flexDirection": "row",
+                        "justifyContent": "space-between",
+                        "paddingBottom": 13,
+                        "paddingLeft": 18,
+                        "paddingRight": 18,
+                        "paddingTop": 13,
+                      },
+                      {
+                        "backgroundColor": "#d5efff",
+                      },
+                    ]
                   }
                 >
-                  Are you sure you want to delete saved photos?
-                </Text>
+                  <Text
+                    style={
+                      [
+                        {
+                          "color": "hsla(0, 0%, 2%, 1)",
+                        },
+                      ]
+                    }
+                  >
+                    English
+                  </Text>
+                  <Text />
+                </View>
+              </View>
+              <View
+                accessibilityState={
+                  {
+                    "busy": undefined,
+                    "checked": undefined,
+                    "disabled": undefined,
+                    "expanded": undefined,
+                    "selected": undefined,
+                  }
+                }
+                accessibilityValue={
+                  {
+                    "max": undefined,
+                    "min": undefined,
+                    "now": undefined,
+                    "text": undefined,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+              >
+                <View
+                  style={
+                    [
+                      {
+                        "alignItems": "center",
+                        "flexDirection": "row",
+                        "justifyContent": "space-between",
+                        "paddingBottom": 13,
+                        "paddingLeft": 18,
+                        "paddingRight": 18,
+                        "paddingTop": 13,
+                      },
+                      null,
+                    ]
+                  }
+                >
+                  <Text
+                    style={
+                      [
+                        {
+                          "color": "hsla(0, 0%, 2%, 1)",
+                        },
+                      ]
+                    }
+                  >
+                    Français
+                  </Text>
+                </View>
+              </View>
+              <View
+                accessibilityState={
+                  {
+                    "busy": undefined,
+                    "checked": undefined,
+                    "disabled": undefined,
+                    "expanded": undefined,
+                    "selected": undefined,
+                  }
+                }
+                accessibilityValue={
+                  {
+                    "max": undefined,
+                    "min": undefined,
+                    "now": undefined,
+                    "text": undefined,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+              >
+                <View
+                  style={
+                    [
+                      {
+                        "alignItems": "center",
+                        "flexDirection": "row",
+                        "justifyContent": "space-between",
+                        "paddingBottom": 13,
+                        "paddingLeft": 18,
+                        "paddingRight": 18,
+                        "paddingTop": 13,
+                      },
+                      null,
+                    ]
+                  }
+                >
+                  <Text
+                    style={
+                      [
+                        {
+                          "color": "hsla(0, 0%, 2%, 1)",
+                        },
+                      ]
+                    }
+                  >
+                    Deutsch
+                  </Text>
+                </View>
+              </View>
+              <View
+                accessibilityState={
+                  {
+                    "busy": undefined,
+                    "checked": undefined,
+                    "disabled": undefined,
+                    "expanded": undefined,
+                    "selected": undefined,
+                  }
+                }
+                accessibilityValue={
+                  {
+                    "max": undefined,
+                    "min": undefined,
+                    "now": undefined,
+                    "text": undefined,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+              >
+                <View
+                  style={
+                    [
+                      {
+                        "alignItems": "center",
+                        "flexDirection": "row",
+                        "justifyContent": "space-between",
+                        "paddingBottom": 13,
+                        "paddingLeft": 18,
+                        "paddingRight": 18,
+                        "paddingTop": 13,
+                      },
+                      null,
+                    ]
+                  }
+                >
+                  <Text
+                    style={
+                      [
+                        {
+                          "color": "hsla(0, 0%, 2%, 1)",
+                        },
+                      ]
+                    }
+                  >
+                    Español
+                  </Text>
+                </View>
+              </View>
+              <View
+                accessibilityState={
+                  {
+                    "busy": undefined,
+                    "checked": undefined,
+                    "disabled": undefined,
+                    "expanded": undefined,
+                    "selected": undefined,
+                  }
+                }
+                accessibilityValue={
+                  {
+                    "max": undefined,
+                    "min": undefined,
+                    "now": undefined,
+                    "text": undefined,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+              >
+                <View
+                  style={
+                    [
+                      {
+                        "alignItems": "center",
+                        "flexDirection": "row",
+                        "justifyContent": "space-between",
+                        "paddingBottom": 13,
+                        "paddingLeft": 18,
+                        "paddingRight": 18,
+                        "paddingTop": 13,
+                      },
+                      null,
+                    ]
+                  }
+                >
+                  <Text
+                    style={
+                      [
+                        {
+                          "color": "hsla(0, 0%, 2%, 1)",
+                        },
+                      ]
+                    }
+                  >
+                    Italiano
+                  </Text>
+                </View>
+              </View>
+              <View
+                accessibilityState={
+                  {
+                    "busy": undefined,
+                    "checked": undefined,
+                    "disabled": undefined,
+                    "expanded": undefined,
+                    "selected": undefined,
+                  }
+                }
+                accessibilityValue={
+                  {
+                    "max": undefined,
+                    "min": undefined,
+                    "now": undefined,
+                    "text": undefined,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+              >
+                <View
+                  style={
+                    [
+                      {
+                        "alignItems": "center",
+                        "flexDirection": "row",
+                        "justifyContent": "space-between",
+                        "paddingBottom": 13,
+                        "paddingLeft": 18,
+                        "paddingRight": 18,
+                        "paddingTop": 13,
+                      },
+                      null,
+                    ]
+                  }
+                >
+                  <Text
+                    style={
+                      [
+                        {
+                          "color": "hsla(0, 0%, 2%, 1)",
+                        },
+                      ]
+                    }
+                  >
+                    日本語
+                  </Text>
+                </View>
+              </View>
+              <View
+                accessibilityState={
+                  {
+                    "busy": undefined,
+                    "checked": undefined,
+                    "disabled": undefined,
+                    "expanded": undefined,
+                    "selected": undefined,
+                  }
+                }
+                accessibilityValue={
+                  {
+                    "max": undefined,
+                    "min": undefined,
+                    "now": undefined,
+                    "text": undefined,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+              >
+                <View
+                  style={
+                    [
+                      {
+                        "alignItems": "center",
+                        "flexDirection": "row",
+                        "justifyContent": "space-between",
+                        "paddingBottom": 13,
+                        "paddingLeft": 18,
+                        "paddingRight": 18,
+                        "paddingTop": 13,
+                      },
+                      null,
+                    ]
+                  }
+                >
+                  <Text
+                    style={
+                      [
+                        {
+                          "color": "hsla(0, 0%, 2%, 1)",
+                        },
+                      ]
+                    }
+                  >
+                    Norsk Bokmål
+                  </Text>
+                </View>
+              </View>
+              <View
+                accessibilityState={
+                  {
+                    "busy": undefined,
+                    "checked": undefined,
+                    "disabled": undefined,
+                    "expanded": undefined,
+                    "selected": undefined,
+                  }
+                }
+                accessibilityValue={
+                  {
+                    "max": undefined,
+                    "min": undefined,
+                    "now": undefined,
+                    "text": undefined,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+              >
+                <View
+                  style={
+                    [
+                      {
+                        "alignItems": "center",
+                        "flexDirection": "row",
+                        "justifyContent": "space-between",
+                        "paddingBottom": 13,
+                        "paddingLeft": 18,
+                        "paddingRight": 18,
+                        "paddingTop": 13,
+                      },
+                      null,
+                    ]
+                  }
+                >
+                  <Text
+                    style={
+                      [
+                        {
+                          "color": "hsla(0, 0%, 2%, 1)",
+                        },
+                      ]
+                    }
+                  >
+                    Svenska
+                  </Text>
+                </View>
+              </View>
+              <View
+                accessibilityState={
+                  {
+                    "busy": undefined,
+                    "checked": undefined,
+                    "disabled": undefined,
+                    "expanded": undefined,
+                    "selected": undefined,
+                  }
+                }
+                accessibilityValue={
+                  {
+                    "max": undefined,
+                    "min": undefined,
+                    "now": undefined,
+                    "text": undefined,
+                  }
+                }
+                accessible={true}
+                collapsable={false}
+                focusable={true}
+                onBlur={[Function]}
+                onClick={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+              >
+                <View
+                  style={
+                    [
+                      {
+                        "alignItems": "center",
+                        "flexDirection": "row",
+                        "justifyContent": "space-between",
+                        "paddingBottom": 13,
+                        "paddingLeft": 18,
+                        "paddingRight": 18,
+                        "paddingTop": 13,
+                      },
+                      null,
+                    ]
+                  }
+                >
+                  <Text
+                    style={
+                      [
+                        {
+                          "color": "hsla(0, 0%, 2%, 1)",
+                        },
+                      ]
+                    }
+                  >
+                    Монгол
+                  </Text>
+                </View>
               </View>
             </View>
           </RCTScrollView>
-          <View
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": "#fafafa",
-                "borderColor": "#d4d4d4",
-                "borderTopWidth": 1,
-                "flexDirection": "row",
-                "flexWrap": "wrap",
-                "justifyContent": "flex-end",
-                "paddingBottom": 16,
-                "paddingLeft": 16,
-                "paddingRight": 16,
-                "paddingTop": 16,
-              }
-            }
-          >
-            <View
-              dataSet={{}}
-              style={
-                {
-                  "flexDirection": "row",
-                }
-              }
-            >
-              <View
-                accessibilityRole="button"
-                accessibilityState={
-                  {
-                    "busy": undefined,
-                    "checked": undefined,
-                    "disabled": undefined,
-                    "expanded": undefined,
-                    "selected": undefined,
-                  }
-                }
-                accessibilityValue={
-                  {
-                    "max": undefined,
-                    "min": undefined,
-                    "now": undefined,
-                    "text": undefined,
-                  }
-                }
-                accessible={true}
-                collapsable={false}
-                colorScheme="blueGray"
-                dataSet={{}}
-                focusable={true}
-                onBlur={[Function]}
-                onClick={[Function]}
-                onFocus={[Function]}
-                onResponderGrant={[Function]}
-                onResponderMove={[Function]}
-                onResponderRelease={[Function]}
-                onResponderTerminate={[Function]}
-                onResponderTerminationRequest={[Function]}
-                onStartShouldSetResponder={[Function]}
-                style={
-                  {
-                    "alignItems": "center",
-                    "borderRadius": 4,
-                    "flexDirection": "row",
-                    "justifyContent": "center",
-                    "paddingBottom": 10,
-                    "paddingLeft": 12,
-                    "paddingRight": 12,
-                    "paddingTop": 10,
-                  }
-                }
-                testID="modal-no-button"
-              >
-                <View
-                  dataSet={{}}
-                  style={
-                    {
-                      "alignItems": "center",
-                      "flexDirection": "row",
-                    }
-                  }
-                  test={true}
-                >
-                  <View
-                    dataSet={{}}
-                    style={{}}
-                  >
-                    <Text
-                      dataSet={{}}
-                      style={
-                        {
-                          "backgroundColor": undefined,
-                          "color": "#475569",
-                          "fontFamily": undefined,
-                          "fontSize": 14,
-                          "fontStyle": "normal",
-                          "fontWeight": "400",
-                          "letterSpacing": 0,
-                          "lineHeight": 21,
-                          "textDecorationLine": undefined,
-                        }
-                      }
-                    >
-                      Cancel
-                    </Text>
-                  </View>
-                </View>
-              </View>
-              <View
-                dataSet={{}}
-                style={
-                  {
-                    "width": 8,
-                  }
-                }
-              />
-              <View
-                accessibilityRole="button"
-                accessibilityState={
-                  {
-                    "busy": undefined,
-                    "checked": undefined,
-                    "disabled": undefined,
-                    "expanded": undefined,
-                    "selected": undefined,
-                  }
-                }
-                accessibilityValue={
-                  {
-                    "max": undefined,
-                    "min": undefined,
-                    "now": undefined,
-                    "text": undefined,
-                  }
-                }
-                accessible={true}
-                collapsable={false}
-                colorScheme="primary"
-                dataSet={{}}
-                focusable={true}
-                onBlur={[Function]}
-                onClick={[Function]}
-                onFocus={[Function]}
-                onResponderGrant={[Function]}
-                onResponderMove={[Function]}
-                onResponderRelease={[Function]}
-                onResponderTerminate={[Function]}
-                onResponderTerminationRequest={[Function]}
-                onStartShouldSetResponder={[Function]}
-                style={
-                  {
-                    "alignItems": "center",
-                    "backgroundColor": "#0891b2",
-                    "borderRadius": 4,
-                    "flexDirection": "row",
-                    "justifyContent": "center",
-                    "paddingBottom": 10,
-                    "paddingLeft": 12,
-                    "paddingRight": 12,
-                    "paddingTop": 10,
-                  }
-                }
-                testID="modal-confirm-button"
-              >
-                <View
-                  dataSet={{}}
-                  style={
-                    {
-                      "alignItems": "center",
-                      "flexDirection": "row",
-                    }
-                  }
-                  test={true}
-                >
-                  <View
-                    dataSet={{}}
-                    style={{}}
-                  >
-                    <Text
-                      dataSet={{}}
-                      style={
-                        {
-                          "backgroundColor": undefined,
-                          "color": "#fafafa",
-                          "fontFamily": undefined,
-                          "fontSize": 14,
-                          "fontStyle": "normal",
-                          "fontWeight": "400",
-                          "letterSpacing": 0,
-                          "lineHeight": 21,
-                          "textDecorationLine": undefined,
-                        }
-                      }
-                    >
-                      Confirm
-                    </Text>
-                  </View>
-                </View>
-              </View>
-            </View>
-          </View>
         </View>
+        <View
+          style={
+            {
+              "backgroundColor": "hsla(0, 0%, 97%, 1)",
+              "borderBottomLeftRadius": 0,
+              "borderBottomRightRadius": 0,
+              "borderBottomWidth": 0,
+              "borderLeftWidth": 0,
+              "borderRightWidth": 0,
+              "borderStyle": "solid",
+              "borderTopLeftRadius": 0,
+              "borderTopRightRadius": 0,
+              "borderTopWidth": 0,
+              "bottom": "-100%",
+              "flex": 1,
+              "flexDirection": "column",
+              "height": 0,
+              "left": 0,
+              "maxHeight": "100%",
+              "overflow": "hidden",
+              "position": "absolute",
+              "right": 0,
+              "shadowColor": undefined,
+              "shadowOffset": {
+                "height": 0,
+                "width": 0,
+              },
+              "shadowOpacity": 0,
+              "shadowRadius": 0,
+              "width": "100%",
+              "zIndex": -1,
+            }
+          }
+        />
       </View>
     </View>
-  </View>
-</RNCSafeAreaProvider>
+  </View>,
+]
 `;

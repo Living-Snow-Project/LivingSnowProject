@@ -11,7 +11,561 @@ exports[`App test suite renders 1`] = `
       undefined,
     ]
   }
-/>
+>
+  <RNSScreenStack
+    iosPreventReattachmentOfDismissedScreens={false}
+    style={
+      {
+        "flex": 1,
+      }
+    }
+  >
+    <RNSScreen
+      androidResetScreenShadowStateOnOrientationChangeEnabled={true}
+      collapsable={false}
+      fullScreenSwipeEnabled="undefined"
+      fullScreenSwipeShadowEnabled={false}
+      gestureResponseDistance={
+        {
+          "bottom": -1,
+          "end": -1,
+          "start": -1,
+          "top": -1,
+        }
+      }
+      hasLargeHeader={false}
+      nativeBackButtonDismissalEnabled={false}
+      onAppear={[Function]}
+      onDisappear={[Function]}
+      onDismissed={[Function]}
+      onGestureCancel={[Function]}
+      onHeaderBackButtonClicked={[Function]}
+      onNativeDismissCancelled={[Function]}
+      onTransitionProgress={[Function]}
+      onWillAppear={[Function]}
+      onWillDisappear={[Function]}
+      replaceAnimation="push"
+      sheetAllowedDetents={
+        [
+          1,
+        ]
+      }
+      sheetCornerRadius={-1}
+      sheetDefaultResizeAnimationEnabled={true}
+      sheetElevation={24}
+      sheetExpandsWhenScrolledToEdge={true}
+      sheetGrabberVisible={false}
+      sheetInitialDetent={0}
+      sheetLargestUndimmedDetent={-1}
+      sheetShouldOverflowTopInset={false}
+      stackPresentation="push"
+      style={
+        {
+          "bottom": 0,
+          "left": 0,
+          "position": "absolute",
+          "right": 0,
+          "top": 0,
+          "zIndex": undefined,
+        }
+      }
+      swipeDirection="horizontal"
+      synchronousShadowStateUpdatesEnabled={false}
+    >
+      <View
+        accessibilityElementsHidden={false}
+        importantForAccessibility="auto"
+        style={
+          {
+            "flex": 1,
+            "flexDirection": "column-reverse",
+          }
+        }
+      >
+        <View
+          collapsable={false}
+          style={
+            [
+              {
+                "flex": 1,
+              },
+              {
+                "backgroundColor": "rgb(242, 242, 242)",
+              },
+              undefined,
+            ]
+          }
+        >
+          <View
+            style={
+              {
+                "marginTop": 7,
+                "paddingLeft": 13,
+                "paddingRight": 13,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "flexDirection": "column",
+                }
+              }
+            >
+              <View
+                style={
+                  {
+                    "alignItems": "center",
+                    "flexDirection": "row",
+                    "justifyContent": "space-between",
+                  }
+                }
+              >
+                <Text
+                  allowFontScaling={false}
+                  selectable={false}
+                  style={
+                    [
+                      {
+                        "color": "#ec4899",
+                        "fontSize": 24,
+                      },
+                      undefined,
+                      {
+                        "fontFamily": "ionicons",
+                        "fontStyle": "normal",
+                        "fontWeight": "normal",
+                      },
+                      {},
+                    ]
+                  }
+                  testID="snow-icon"
+                >
+                  
+                </Text>
+                <Text
+                  allowFontScaling={false}
+                  selectable={false}
+                  style={
+                    [
+                      {
+                        "color": "#ec4899",
+                        "fontSize": 24,
+                      },
+                      undefined,
+                      {
+                        "fontFamily": "ionicons",
+                        "fontStyle": "normal",
+                        "fontWeight": "normal",
+                      },
+                      {},
+                    ]
+                  }
+                  testID="snow-icon"
+                >
+                  
+                </Text>
+                <View
+                  style={
+                    {
+                      "alignItems": "center",
+                      "flexDirection": "column",
+                    }
+                  }
+                >
+                  <Text
+                    style={
+                      [
+                        {
+                          "fontFamily": "Inter",
+                          "fontSize": 28,
+                          "fontWeight": "bold",
+                          "lineHeight": 40,
+                        },
+                        {
+                          "color": "#cf3897",
+                        },
+                      ]
+                    }
+                  >
+                      Living Snow Project  
+                  </Text>
+                </View>
+                <Text
+                  allowFontScaling={false}
+                  selectable={false}
+                  style={
+                    [
+                      {
+                        "color": "#ec4899",
+                        "fontSize": 24,
+                      },
+                      undefined,
+                      {
+                        "fontFamily": "ionicons",
+                        "fontStyle": "normal",
+                        "fontWeight": "normal",
+                      },
+                      {},
+                    ]
+                  }
+                  testID="snow-icon"
+                >
+                  
+                </Text>
+                <Text
+                  allowFontScaling={false}
+                  selectable={false}
+                  style={
+                    [
+                      {
+                        "color": "#ec4899",
+                        "fontSize": 24,
+                      },
+                      undefined,
+                      {
+                        "fontFamily": "ionicons",
+                        "fontStyle": "normal",
+                        "fontWeight": "normal",
+                      },
+                      {},
+                    ]
+                  }
+                  testID="snow-icon"
+                >
+                  
+                </Text>
+              </View>
+              <Text
+                style={
+                  [
+                    {
+                      "fontFamily": "Inter",
+                    },
+                    {
+                      "color": "#d6409f",
+                    },
+                  ]
+                }
+              >
+                See pink snow? Share your observation!
+              </Text>
+            </View>
+            <Text
+              style={
+                [
+                  {
+                    "fontFamily": "Inter",
+                    "marginBottom": 7,
+                    "marginTop": 7,
+                  },
+                  {
+                    "color": "hsla(0, 0%, 2%, 1)",
+                  },
+                ]
+              }
+            >
+              Enter your name or remain anonymous. You can update your profile at any time in the Settings tab.
+            </Text>
+            <View
+              style={
+                [
+                  {
+                    "flexDirection": "column",
+                    "gap": 2,
+                  },
+                  {
+                    "opacity": 1,
+                  },
+                ]
+              }
+            >
+              <View
+                style={
+                  {
+                    "alignItems": "center",
+                    "flexDirection": "row",
+                    "gap": 2,
+                  }
+                }
+              >
+                <Text
+                  id="_r_6_"
+                  onBlur={[Function]}
+                  onFocus={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "alignItems": "center",
+                      "backgroundColor": "transparent",
+                      "color": "hsla(0, 0%, 2%, 1)",
+                      "cursor": "default",
+                      "display": "flex",
+                      "fontFamily": "Inter_500",
+                      "lineHeight": 44,
+                    }
+                  }
+                  suppressHighlighting={true}
+                >
+                  Name
+                </Text>
+              </View>
+              <TextInput
+                editable={true}
+                focusVisibleStyle={
+                  {
+                    "outlineColor": "hsla(0, 0%, 70%, 0.6)",
+                    "outlineStyle": "solid",
+                    "outlineWidth": 2,
+                  }
+                }
+                focusable={true}
+                keyboardType="default"
+                maxLength={50}
+                onBlur={[Function]}
+                onChangeText={[Function]}
+                onFocus={[Function]}
+                onSubmitEditing={[Function]}
+                placeholder="Enter your name"
+                returnKeyType="done"
+                secureTextEntry={false}
+                style={
+                  {
+                    "backgroundColor": "hsla(0, 0%, 93%, 1)",
+                    "borderBottomColor": "hsla(0, 0%, 80%, 1)",
+                    "borderBottomLeftRadius": 9,
+                    "borderBottomRightRadius": 9,
+                    "borderBottomWidth": 1,
+                    "borderLeftColor": "hsla(0, 0%, 80%, 1)",
+                    "borderLeftWidth": 1,
+                    "borderRightColor": "hsla(0, 0%, 80%, 1)",
+                    "borderRightWidth": 1,
+                    "borderStyle": "solid",
+                    "borderTopColor": "hsla(0, 0%, 80%, 1)",
+                    "borderTopLeftRadius": 9,
+                    "borderTopRightRadius": 9,
+                    "borderTopWidth": 1,
+                    "color": "hsla(0, 0%, 14%, 1)",
+                    "fontFamily": "InterBold",
+                    "fontSize": 18,
+                    "height": 44,
+                    "minWidth": 0,
+                    "outlineWidth": 0,
+                    "paddingLeft": 16,
+                    "paddingRight": 16,
+                  }
+                }
+                submitBehavior="submit"
+              />
+            </View>
+            <View
+              style={
+                [
+                  {
+                    "flexDirection": "column",
+                    "gap": 2,
+                  },
+                  {
+                    "opacity": 1,
+                  },
+                ]
+              }
+            >
+              <View
+                style={
+                  {
+                    "alignItems": "center",
+                    "flexDirection": "row",
+                    "gap": 2,
+                  }
+                }
+              >
+                <Text
+                  id="_r_c_"
+                  onBlur={[Function]}
+                  onFocus={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "alignItems": "center",
+                      "backgroundColor": "transparent",
+                      "color": "hsla(0, 0%, 2%, 1)",
+                      "cursor": "default",
+                      "display": "flex",
+                      "fontFamily": "Inter_500",
+                      "lineHeight": 44,
+                    }
+                  }
+                  suppressHighlighting={true}
+                >
+                  Organization
+                </Text>
+              </View>
+              <TextInput
+                editable={true}
+                focusVisibleStyle={
+                  {
+                    "outlineColor": "hsla(0, 0%, 70%, 0.6)",
+                    "outlineStyle": "solid",
+                    "outlineWidth": 2,
+                  }
+                }
+                focusable={true}
+                keyboardType="default"
+                maxLength={50}
+                onBlur={[Function]}
+                onChangeText={[Function]}
+                onFocus={[Function]}
+                onSubmitEditing={[Function]}
+                placeholder="Enter organization you belong to (if any)"
+                returnKeyType="done"
+                secureTextEntry={false}
+                style={
+                  {
+                    "backgroundColor": "hsla(0, 0%, 93%, 1)",
+                    "borderBottomColor": "hsla(0, 0%, 80%, 1)",
+                    "borderBottomLeftRadius": 9,
+                    "borderBottomRightRadius": 9,
+                    "borderBottomWidth": 1,
+                    "borderLeftColor": "hsla(0, 0%, 80%, 1)",
+                    "borderLeftWidth": 1,
+                    "borderRightColor": "hsla(0, 0%, 80%, 1)",
+                    "borderRightWidth": 1,
+                    "borderStyle": "solid",
+                    "borderTopColor": "hsla(0, 0%, 80%, 1)",
+                    "borderTopLeftRadius": 9,
+                    "borderTopRightRadius": 9,
+                    "borderTopWidth": 1,
+                    "color": "hsla(0, 0%, 14%, 1)",
+                    "fontFamily": "InterBold",
+                    "fontSize": 18,
+                    "height": 44,
+                    "minWidth": 0,
+                    "outlineWidth": 0,
+                    "paddingLeft": 16,
+                    "paddingRight": 16,
+                  }
+                }
+                submitBehavior="blurAndSubmit"
+              />
+            </View>
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                }
+              }
+            >
+              <View
+                accessible={true}
+                focusVisibleStyle={
+                  {
+                    "outlineColor": "hsla(0, 0%, 70%, 0.6)",
+                    "outlineStyle": "solid",
+                    "outlineWidth": 2,
+                  }
+                }
+                onBlur={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+                role="button"
+                style={
+                  {
+                    "alignItems": "center",
+                    "backgroundColor": "hsla(0, 0%, 85%, 1)",
+                    "borderBottomColor": "transparent",
+                    "borderBottomLeftRadius": 9,
+                    "borderBottomRightRadius": 9,
+                    "borderBottomWidth": 1,
+                    "borderLeftColor": "transparent",
+                    "borderLeftWidth": 1,
+                    "borderRightColor": "transparent",
+                    "borderRightWidth": 1,
+                    "borderStyle": "solid",
+                    "borderTopColor": "transparent",
+                    "borderTopLeftRadius": 9,
+                    "borderTopRightRadius": 9,
+                    "borderTopWidth": 1,
+                    "cursor": "pointer",
+                    "flexDirection": "row",
+                    "flexWrap": "nowrap",
+                    "gap": 9,
+                    "height": 44,
+                    "justifyContent": "center",
+                    "marginTop": 24,
+                    "paddingLeft": 18,
+                    "paddingRight": 18,
+                    "width": 200,
+                  }
+                }
+                tabIndex={0}
+              >
+                <Text
+                  lineBreakMode="clip"
+                  numberOfLines={1}
+                  style={
+                    {
+                      "color": "hsla(0, 0%, 14%, 1)",
+                      "cursor": "pointer",
+                      "flexGrow": 0,
+                      "flexShrink": 1,
+                      "fontFamily": "Inter",
+                    }
+                  }
+                  suppressHighlighting={true}
+                >
+                  Report an observation
+                </Text>
+              </View>
+            </View>
+          </View>
+        </View>
+      </View>
+      <RNSScreenStackHeaderConfig
+        backButtonInCustomView={false}
+        backTitleVisible={true}
+        backgroundColor="rgb(255, 255, 255)"
+        color="#0588f0"
+        direction="ltr"
+        disableBackButtonMenu={false}
+        hidden={false}
+        hideBackButton={false}
+        largeTitleHideShadow={false}
+        pointerEvents="box-none"
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "justifyContent": "space-between",
+            "position": "absolute",
+            "width": "100%",
+          }
+        }
+        synchronousShadowStateUpdatesEnabled={false}
+        title="Welcome"
+        titleColor="rgb(28, 28, 30)"
+        topInsetEnabled={false}
+        translucent={false}
+      />
+    </RNSScreen>
+  </RNSScreenStack>
+</RNCSafeAreaProvider>
 `;
 
 exports[`App test suite renders if SplashScreen has a failure 1`] = `
@@ -25,5 +579,559 @@ exports[`App test suite renders if SplashScreen has a failure 1`] = `
       undefined,
     ]
   }
-/>
+>
+  <RNSScreenStack
+    iosPreventReattachmentOfDismissedScreens={false}
+    style={
+      {
+        "flex": 1,
+      }
+    }
+  >
+    <RNSScreen
+      androidResetScreenShadowStateOnOrientationChangeEnabled={true}
+      collapsable={false}
+      fullScreenSwipeEnabled="undefined"
+      fullScreenSwipeShadowEnabled={false}
+      gestureResponseDistance={
+        {
+          "bottom": -1,
+          "end": -1,
+          "start": -1,
+          "top": -1,
+        }
+      }
+      hasLargeHeader={false}
+      nativeBackButtonDismissalEnabled={false}
+      onAppear={[Function]}
+      onDisappear={[Function]}
+      onDismissed={[Function]}
+      onGestureCancel={[Function]}
+      onHeaderBackButtonClicked={[Function]}
+      onNativeDismissCancelled={[Function]}
+      onTransitionProgress={[Function]}
+      onWillAppear={[Function]}
+      onWillDisappear={[Function]}
+      replaceAnimation="push"
+      sheetAllowedDetents={
+        [
+          1,
+        ]
+      }
+      sheetCornerRadius={-1}
+      sheetDefaultResizeAnimationEnabled={true}
+      sheetElevation={24}
+      sheetExpandsWhenScrolledToEdge={true}
+      sheetGrabberVisible={false}
+      sheetInitialDetent={0}
+      sheetLargestUndimmedDetent={-1}
+      sheetShouldOverflowTopInset={false}
+      stackPresentation="push"
+      style={
+        {
+          "bottom": 0,
+          "left": 0,
+          "position": "absolute",
+          "right": 0,
+          "top": 0,
+          "zIndex": undefined,
+        }
+      }
+      swipeDirection="horizontal"
+      synchronousShadowStateUpdatesEnabled={false}
+    >
+      <View
+        accessibilityElementsHidden={false}
+        importantForAccessibility="auto"
+        style={
+          {
+            "flex": 1,
+            "flexDirection": "column-reverse",
+          }
+        }
+      >
+        <View
+          collapsable={false}
+          style={
+            [
+              {
+                "flex": 1,
+              },
+              {
+                "backgroundColor": "rgb(242, 242, 242)",
+              },
+              undefined,
+            ]
+          }
+        >
+          <View
+            style={
+              {
+                "marginTop": 7,
+                "paddingLeft": 13,
+                "paddingRight": 13,
+              }
+            }
+          >
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                  "flexDirection": "column",
+                }
+              }
+            >
+              <View
+                style={
+                  {
+                    "alignItems": "center",
+                    "flexDirection": "row",
+                    "justifyContent": "space-between",
+                  }
+                }
+              >
+                <Text
+                  allowFontScaling={false}
+                  selectable={false}
+                  style={
+                    [
+                      {
+                        "color": "#ec4899",
+                        "fontSize": 24,
+                      },
+                      undefined,
+                      {
+                        "fontFamily": "ionicons",
+                        "fontStyle": "normal",
+                        "fontWeight": "normal",
+                      },
+                      {},
+                    ]
+                  }
+                  testID="snow-icon"
+                >
+                  
+                </Text>
+                <Text
+                  allowFontScaling={false}
+                  selectable={false}
+                  style={
+                    [
+                      {
+                        "color": "#ec4899",
+                        "fontSize": 24,
+                      },
+                      undefined,
+                      {
+                        "fontFamily": "ionicons",
+                        "fontStyle": "normal",
+                        "fontWeight": "normal",
+                      },
+                      {},
+                    ]
+                  }
+                  testID="snow-icon"
+                >
+                  
+                </Text>
+                <View
+                  style={
+                    {
+                      "alignItems": "center",
+                      "flexDirection": "column",
+                    }
+                  }
+                >
+                  <Text
+                    style={
+                      [
+                        {
+                          "fontFamily": "Inter",
+                          "fontSize": 28,
+                          "fontWeight": "bold",
+                          "lineHeight": 40,
+                        },
+                        {
+                          "color": "#cf3897",
+                        },
+                      ]
+                    }
+                  >
+                      Living Snow Project  
+                  </Text>
+                </View>
+                <Text
+                  allowFontScaling={false}
+                  selectable={false}
+                  style={
+                    [
+                      {
+                        "color": "#ec4899",
+                        "fontSize": 24,
+                      },
+                      undefined,
+                      {
+                        "fontFamily": "ionicons",
+                        "fontStyle": "normal",
+                        "fontWeight": "normal",
+                      },
+                      {},
+                    ]
+                  }
+                  testID="snow-icon"
+                >
+                  
+                </Text>
+                <Text
+                  allowFontScaling={false}
+                  selectable={false}
+                  style={
+                    [
+                      {
+                        "color": "#ec4899",
+                        "fontSize": 24,
+                      },
+                      undefined,
+                      {
+                        "fontFamily": "ionicons",
+                        "fontStyle": "normal",
+                        "fontWeight": "normal",
+                      },
+                      {},
+                    ]
+                  }
+                  testID="snow-icon"
+                >
+                  
+                </Text>
+              </View>
+              <Text
+                style={
+                  [
+                    {
+                      "fontFamily": "Inter",
+                    },
+                    {
+                      "color": "#d6409f",
+                    },
+                  ]
+                }
+              >
+                See pink snow? Share your observation!
+              </Text>
+            </View>
+            <Text
+              style={
+                [
+                  {
+                    "fontFamily": "Inter",
+                    "marginBottom": 7,
+                    "marginTop": 7,
+                  },
+                  {
+                    "color": "hsla(0, 0%, 2%, 1)",
+                  },
+                ]
+              }
+            >
+              Enter your name or remain anonymous. You can update your profile at any time in the Settings tab.
+            </Text>
+            <View
+              style={
+                [
+                  {
+                    "flexDirection": "column",
+                    "gap": 2,
+                  },
+                  {
+                    "opacity": 1,
+                  },
+                ]
+              }
+            >
+              <View
+                style={
+                  {
+                    "alignItems": "center",
+                    "flexDirection": "row",
+                    "gap": 2,
+                  }
+                }
+              >
+                <Text
+                  id="_r_s_"
+                  onBlur={[Function]}
+                  onFocus={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "alignItems": "center",
+                      "backgroundColor": "transparent",
+                      "color": "hsla(0, 0%, 2%, 1)",
+                      "cursor": "default",
+                      "display": "flex",
+                      "fontFamily": "Inter_500",
+                      "lineHeight": 44,
+                    }
+                  }
+                  suppressHighlighting={true}
+                >
+                  Name
+                </Text>
+              </View>
+              <TextInput
+                editable={true}
+                focusVisibleStyle={
+                  {
+                    "outlineColor": "hsla(0, 0%, 70%, 0.6)",
+                    "outlineStyle": "solid",
+                    "outlineWidth": 2,
+                  }
+                }
+                focusable={true}
+                keyboardType="default"
+                maxLength={50}
+                onBlur={[Function]}
+                onChangeText={[Function]}
+                onFocus={[Function]}
+                onSubmitEditing={[Function]}
+                placeholder="Enter your name"
+                returnKeyType="done"
+                secureTextEntry={false}
+                style={
+                  {
+                    "backgroundColor": "hsla(0, 0%, 93%, 1)",
+                    "borderBottomColor": "hsla(0, 0%, 80%, 1)",
+                    "borderBottomLeftRadius": 9,
+                    "borderBottomRightRadius": 9,
+                    "borderBottomWidth": 1,
+                    "borderLeftColor": "hsla(0, 0%, 80%, 1)",
+                    "borderLeftWidth": 1,
+                    "borderRightColor": "hsla(0, 0%, 80%, 1)",
+                    "borderRightWidth": 1,
+                    "borderStyle": "solid",
+                    "borderTopColor": "hsla(0, 0%, 80%, 1)",
+                    "borderTopLeftRadius": 9,
+                    "borderTopRightRadius": 9,
+                    "borderTopWidth": 1,
+                    "color": "hsla(0, 0%, 14%, 1)",
+                    "fontFamily": "InterBold",
+                    "fontSize": 18,
+                    "height": 44,
+                    "minWidth": 0,
+                    "outlineWidth": 0,
+                    "paddingLeft": 16,
+                    "paddingRight": 16,
+                  }
+                }
+                submitBehavior="submit"
+              />
+            </View>
+            <View
+              style={
+                [
+                  {
+                    "flexDirection": "column",
+                    "gap": 2,
+                  },
+                  {
+                    "opacity": 1,
+                  },
+                ]
+              }
+            >
+              <View
+                style={
+                  {
+                    "alignItems": "center",
+                    "flexDirection": "row",
+                    "gap": 2,
+                  }
+                }
+              >
+                <Text
+                  id="_r_12_"
+                  onBlur={[Function]}
+                  onFocus={[Function]}
+                  onResponderGrant={[Function]}
+                  onResponderMove={[Function]}
+                  onResponderRelease={[Function]}
+                  onResponderTerminate={[Function]}
+                  onResponderTerminationRequest={[Function]}
+                  onStartShouldSetResponder={[Function]}
+                  style={
+                    {
+                      "alignItems": "center",
+                      "backgroundColor": "transparent",
+                      "color": "hsla(0, 0%, 2%, 1)",
+                      "cursor": "default",
+                      "display": "flex",
+                      "fontFamily": "Inter_500",
+                      "lineHeight": 44,
+                    }
+                  }
+                  suppressHighlighting={true}
+                >
+                  Organization
+                </Text>
+              </View>
+              <TextInput
+                editable={true}
+                focusVisibleStyle={
+                  {
+                    "outlineColor": "hsla(0, 0%, 70%, 0.6)",
+                    "outlineStyle": "solid",
+                    "outlineWidth": 2,
+                  }
+                }
+                focusable={true}
+                keyboardType="default"
+                maxLength={50}
+                onBlur={[Function]}
+                onChangeText={[Function]}
+                onFocus={[Function]}
+                onSubmitEditing={[Function]}
+                placeholder="Enter organization you belong to (if any)"
+                returnKeyType="done"
+                secureTextEntry={false}
+                style={
+                  {
+                    "backgroundColor": "hsla(0, 0%, 93%, 1)",
+                    "borderBottomColor": "hsla(0, 0%, 80%, 1)",
+                    "borderBottomLeftRadius": 9,
+                    "borderBottomRightRadius": 9,
+                    "borderBottomWidth": 1,
+                    "borderLeftColor": "hsla(0, 0%, 80%, 1)",
+                    "borderLeftWidth": 1,
+                    "borderRightColor": "hsla(0, 0%, 80%, 1)",
+                    "borderRightWidth": 1,
+                    "borderStyle": "solid",
+                    "borderTopColor": "hsla(0, 0%, 80%, 1)",
+                    "borderTopLeftRadius": 9,
+                    "borderTopRightRadius": 9,
+                    "borderTopWidth": 1,
+                    "color": "hsla(0, 0%, 14%, 1)",
+                    "fontFamily": "InterBold",
+                    "fontSize": 18,
+                    "height": 44,
+                    "minWidth": 0,
+                    "outlineWidth": 0,
+                    "paddingLeft": 16,
+                    "paddingRight": 16,
+                  }
+                }
+                submitBehavior="blurAndSubmit"
+              />
+            </View>
+            <View
+              style={
+                {
+                  "alignItems": "center",
+                }
+              }
+            >
+              <View
+                accessible={true}
+                focusVisibleStyle={
+                  {
+                    "outlineColor": "hsla(0, 0%, 70%, 0.6)",
+                    "outlineStyle": "solid",
+                    "outlineWidth": 2,
+                  }
+                }
+                onBlur={[Function]}
+                onFocus={[Function]}
+                onResponderGrant={[Function]}
+                onResponderMove={[Function]}
+                onResponderRelease={[Function]}
+                onResponderTerminate={[Function]}
+                onResponderTerminationRequest={[Function]}
+                onStartShouldSetResponder={[Function]}
+                role="button"
+                style={
+                  {
+                    "alignItems": "center",
+                    "backgroundColor": "hsla(0, 0%, 85%, 1)",
+                    "borderBottomColor": "transparent",
+                    "borderBottomLeftRadius": 9,
+                    "borderBottomRightRadius": 9,
+                    "borderBottomWidth": 1,
+                    "borderLeftColor": "transparent",
+                    "borderLeftWidth": 1,
+                    "borderRightColor": "transparent",
+                    "borderRightWidth": 1,
+                    "borderStyle": "solid",
+                    "borderTopColor": "transparent",
+                    "borderTopLeftRadius": 9,
+                    "borderTopRightRadius": 9,
+                    "borderTopWidth": 1,
+                    "cursor": "pointer",
+                    "flexDirection": "row",
+                    "flexWrap": "nowrap",
+                    "gap": 9,
+                    "height": 44,
+                    "justifyContent": "center",
+                    "marginTop": 24,
+                    "paddingLeft": 18,
+                    "paddingRight": 18,
+                    "width": 200,
+                  }
+                }
+                tabIndex={0}
+              >
+                <Text
+                  lineBreakMode="clip"
+                  numberOfLines={1}
+                  style={
+                    {
+                      "color": "hsla(0, 0%, 14%, 1)",
+                      "cursor": "pointer",
+                      "flexGrow": 0,
+                      "flexShrink": 1,
+                      "fontFamily": "Inter",
+                    }
+                  }
+                  suppressHighlighting={true}
+                >
+                  Report an observation
+                </Text>
+              </View>
+            </View>
+          </View>
+        </View>
+      </View>
+      <RNSScreenStackHeaderConfig
+        backButtonInCustomView={false}
+        backTitleVisible={true}
+        backgroundColor="rgb(255, 255, 255)"
+        color="#0588f0"
+        direction="ltr"
+        disableBackButtonMenu={false}
+        hidden={false}
+        hideBackButton={false}
+        largeTitleHideShadow={false}
+        pointerEvents="box-none"
+        style={
+          {
+            "alignItems": "center",
+            "flexDirection": "row",
+            "justifyContent": "space-between",
+            "position": "absolute",
+            "width": "100%",
+          }
+        }
+        synchronousShadowStateUpdatesEnabled={false}
+        title="Welcome"
+        titleColor="rgb(28, 28, 30)"
+        topInsetEnabled={false}
+        translucent={false}
+      />
+    </RNSScreen>
+  </RNSScreenStack>
+</RNCSafeAreaProvider>
 `;

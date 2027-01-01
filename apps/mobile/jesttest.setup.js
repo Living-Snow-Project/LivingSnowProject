@@ -1,6 +1,4 @@
-import "@testing-library/jest-native/extend-expect";
 import mockAsyncStorage from "@react-native-async-storage/async-storage/jest/async-storage-mock";
-import { NativeBaseProvider } from "native-base";
 import mockRNCNetInfo from "@react-native-community/netinfo/jest/netinfo-mock.js";
 
 jest.mock("@react-native-community/netinfo", () => mockRNCNetInfo);
@@ -19,11 +17,37 @@ jest.mock("react-native-avoid-softinput", () => {
   return mock;
 });
 
-// useNativeDriver for animations doesn't exist in test environment
-// https://github.com/ptomasroos/react-native-scrollable-tab-view/issues/642
-jest.mock("react-native/Libraries/Animated/NativeAnimatedHelper");
-
 jest.mock("expo-font");
+
+// native modules jest-expo mocks only partly, or not at all
+jest.mock("expo-file-system", () =>
+  require("./src/mocks/expoFileSystem.mock").createExpoFileSystemMock(),
+);
+
+// resizing writes a new file in the cache directory
+jest.mock("expo-image-manipulator", () => ({
+  ImageManipulator: {
+    manipulate: (uri) => ({
+      resize: () => ({
+        renderAsync: async () => ({
+          saveAsync: async () => {
+            const { mockFiles } = jest.requireMock("expo-file-system");
+            const resized = uri.replace("/documents/", "/cache/");
+            mockFiles.add(resized);
+            return { uri: resized };
+          },
+        }),
+      }),
+    }),
+  },
+}));
+
+jest.mock("react-native-maps", () => ({
+  __esModule: true,
+  default: "MapView",
+  Marker: "Marker",
+  Polygon: "Polygon",
+}));
 
 // local native module: jest-expo throws for native modules it has no mock for
 jest.mock("./modules/background-uploader", () => ({
@@ -56,20 +80,6 @@ jest.mock("@react-navigation/native", () => {
   };
 });
 
-// https://docs.nativebase.io/testing
-const inset = {
-  frame: { x: 0, y: 0, width: 0, height: 0 },
-  insets: { top: 0, left: 0, right: 0, bottom: 0 },
-};
-
-function NativeBaseProviderForTesting({ children }) {
-  return (
-    <NativeBaseProvider initialWindowMetrics={inset}>
-      {children}
-    </NativeBaseProvider>
-  );
-}
-
 jest.mock("expo-localization", () => {
   const actual = jest.requireActual("expo-localization");
 
@@ -79,4 +89,4 @@ jest.mock("expo-localization", () => {
   };
 });
 
-export { mockedNavigate, NativeBaseProviderForTesting };
+export { mockedNavigate };

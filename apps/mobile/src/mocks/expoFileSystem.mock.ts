@@ -29,6 +29,26 @@ export function createExpoFileSystemMock() {
       return files.has(this.uri);
     }
 
+    get size() {
+      return contents.get(this.uri)?.length ?? 0;
+    }
+
+    info() {
+      return { exists: this.exists, uri: this.uri };
+    }
+
+    base64Sync() {
+      if (!files.has(this.uri)) {
+        throw new Error(`no file at ${this.uri}`);
+      }
+      return btoa(contents.get(this.uri) ?? "");
+    }
+
+    static async downloadFileAsync(_url: string, destination: File) {
+      files.add(destination.uri);
+      return destination;
+    }
+
     create() {
       if (files.has(this.uri)) {
         throw new Error(`a file already exists at ${this.uri}`);
@@ -48,6 +68,13 @@ export function createExpoFileSystemMock() {
       files.add(destination.uri);
     }
 
+    move(destination: File) {
+      this.copy(destination);
+      contents.set(destination.uri, contents.get(this.uri) ?? "");
+      this.delete();
+      this.uri = destination.uri;
+    }
+
     delete() {
       files.delete(this.uri);
       contents.delete(this.uri);
@@ -62,6 +89,12 @@ export function createExpoFileSystemMock() {
     }
 
     create() {}
+
+    list() {
+      return [...files]
+        .filter((uri) => uri.startsWith(this.uri))
+        .map((uri) => new File(uri));
+    }
   }
 
   return {
