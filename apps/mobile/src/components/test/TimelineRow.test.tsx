@@ -5,13 +5,13 @@ import {
   makeExamplePhoto,
   AlgaeRecord,
 } from "@livingsnow/record";
-import { NativeBaseProviderForTesting } from "../../../jesttest.setup";
+import { ProvidersForTesting } from "../../mocks/ProvidersForTesting";
 import { TimelineRow } from "../screens";
 import { Labels } from "../../constants";
-import { MinimalAlgaeRecord } from "../../../types";
+import { MinimalAlgaeRecordV3 } from "../../../types";
 
 describe("TimelineRow test suite", () => {
-  const expectedRecord: MinimalAlgaeRecord = {
+  const expectedRecord: MinimalAlgaeRecordV3 = {
     record: {} as AlgaeRecord,
     photos: undefined,
   };
@@ -21,34 +21,34 @@ describe("TimelineRow test suite", () => {
     expectedRecord.photos = [makeExamplePhoto({ width: 720, height: 480 })];
   });
 
-  test("renders", () => {
+  test("renders", async () => {
     const { getByText, toJSON } = render(
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <TimelineRow
           record={expectedRecord.record}
           photos={expectedRecord.photos}
         />
-      </NativeBaseProviderForTesting>,
+      </ProvidersForTesting>,
     );
 
     // name = "test name"
-    waitFor(() => getByText("TN"));
+    await waitFor(() => getByText("TN"));
 
     expect(toJSON()).toMatchSnapshot();
   });
 
-  test("missing name", () => {
+  test("missing name", async () => {
     expectedRecord.record.name = undefined;
 
     const { getByText } = render(
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <TimelineRow
           record={expectedRecord.record}
           photos={expectedRecord.photos}
         />
-      </NativeBaseProviderForTesting>,
+      </ProvidersForTesting>,
     );
 
-    waitFor(() => getByText(Labels.DefaultName));
+    await waitFor(() => getByText(Labels.DefaultName));
   });
 });

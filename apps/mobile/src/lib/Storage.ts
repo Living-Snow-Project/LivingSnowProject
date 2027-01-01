@@ -1,7 +1,7 @@
 import AsyncStorage from "@react-native-async-storage/async-storage";
 import Logger from "@livingsnow/logger";
-import { AlgaeRecord, AlgaeRecordV3, jsonToRecord } from "@livingsnow/record";
-import { DataResponseV2, DataResponseV3 } from "@livingsnow/network";
+import { AlgaeRecordV3, jsonToRecord } from "@livingsnow/record";
+import { DataResponseV3 } from "@livingsnow/network";
 import { AppSettings, PendingPhotosV3, SelectedPhotos } from "../../types";
 import { Errors } from "../constants/Strings";
 

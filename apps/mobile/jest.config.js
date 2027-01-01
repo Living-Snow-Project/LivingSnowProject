@@ -3,6 +3,11 @@
  * https://jestjs.io/docs/en/configuration.html
  */
 
+const expoPreset = require("jest-expo/jest-preset");
+
+// these packages ship ES modules, which jest can only load transformed
+const esmPackages = ["tamagui", "@tamagui/", "uuid"];
+
 module.exports = {
   collectCoverage: true,
   collectCoverageFrom: [
@@ -24,13 +29,13 @@ module.exports = {
     "!**/src/navigation/Routes.ts",
   ],
   moduleFileExtensions: ["ts", "tsx", "js"],
+  // like Metro, resolve an image to a number
+  moduleNameMapper: { "\\.png$": "<rootDir>/src/mocks/image.mock.js" },
   preset: "jest-expo",
-  setupFilesAfterEnv: [
-    "./jesttest.setup.js",
-    "@testing-library/jest-native/extend-expect",
-  ],
-  transform: {
-    "\\.[jt]sx?$": "babel-jest",
-  },
+  setupFilesAfterEnv: ["./jesttest.setup.js"],
+  snapshotSerializers: ["<rootDir>/src/mocks/reactElementSerializer.js"],
+  transformIgnorePatterns: expoPreset.transformIgnorePatterns.map((pattern) =>
+    pattern.replace("(?!", `(?!${esmPackages.join("|")}|`),
+  ),
   verbose: true,
 };

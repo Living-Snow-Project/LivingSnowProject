@@ -79,6 +79,11 @@
       "exampleRecords": "記録例",
       "pendingRecords": "保留中"
     },
+    "recordList": {
+      "actions": "記録の操作",
+      "edit": "編集",
+      "delete": "削除"
+    },
     "settingsScreen": {
       "darkMode": "ダークモード",
       "manualCoordinates": "手動入力した座標",
@@ -90,6 +95,10 @@
     "modal": {
       "cancel": "キャンセル",
       "confirm": "確認する",
+      "deletePendingRecord": {
+        "header": "削除の確認",
+        "body": "この保留中の記録を削除してもよろしいですか?"
+      },
       "diskUsage": {
         "header": "削除の確認",
         "body": "保存した写真を削除してもよろしいですか?"

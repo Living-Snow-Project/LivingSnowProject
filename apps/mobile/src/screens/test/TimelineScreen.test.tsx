@@ -5,7 +5,7 @@ import NetInfo, {
   NetInfoState,
 } from "@react-native-community/netinfo";
 import { makeExampleRecord } from "@livingsnow/record";
-import { DataResponseV2 } from "@livingsnow/network";
+import { DataResponseV3 } from "@livingsnow/network";
 import {
   RootStackNavigationProp,
   TimelineScreenNavigationProp,
@@ -16,10 +16,8 @@ import {
   NewRecordButton,
 } from "../../navigation/MainTabNavigator";
 import { Labels, TestIds } from "../../constants";
-import {
-  NativeBaseProviderForTesting,
-  mockedNavigate,
-} from "../../../jesttest.setup";
+import { mockedNavigate } from "../../../jesttest.setup";
+import { ProvidersForTesting } from "../../mocks/ProvidersForTesting";
 import { AlgaeRecordsContext } from "../../hooks/useAlgaeRecords";
 import { makeAlgaeRecordsMock } from "../../mocks/useAlgaeRecords.mock";
 
@@ -80,11 +78,11 @@ describe("TimelineScreen test suite", () => {
     setIsConnected(true);
 
     const { getByText, toJSON } = render(
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <AlgaeRecordsContext.Provider value={algaeRecords}>
           <TimelineScreen navigation={navigation} />
         </AlgaeRecordsContext.Provider>
-      </NativeBaseProviderForTesting>,
+      </ProvidersForTesting>,
     );
 
     await waitFor(() => getByText("Idle"));
@@ -96,11 +94,11 @@ describe("TimelineScreen test suite", () => {
     const algaeRecords = setupDownloadSuccess();
 
     const { getByTestId, getByText } = render(
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <AlgaeRecordsContext.Provider value={algaeRecords}>
           <TimelineScreen navigation={navigation} />
         </AlgaeRecordsContext.Provider>
-      </NativeBaseProviderForTesting>,
+      </ProvidersForTesting>,
     );
 
     await waitFor(() => getByTestId(downloadedRecord.id));
@@ -113,11 +111,11 @@ describe("TimelineScreen test suite", () => {
     const recordReducerActionsMock = setupDownloadFailed();
 
     const { getByText } = render(
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <AlgaeRecordsContext.Provider value={recordReducerActionsMock}>
           <TimelineScreen navigation={navigation} />
         </AlgaeRecordsContext.Provider>
-      </NativeBaseProviderForTesting>,
+      </ProvidersForTesting>,
     );
 
     await waitFor(() => getByText(Labels.TimelineScreen.ExampleRecords));
@@ -127,11 +125,11 @@ describe("TimelineScreen test suite", () => {
   test("connection lost", async () => {
     setIsConnected(false);
     const { getByText } = render(
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <AlgaeRecordsContext.Provider value={makeAlgaeRecordsMock()}>
           <TimelineScreen navigation={navigation} />
         </AlgaeRecordsContext.Provider>
-      </NativeBaseProviderForTesting>,
+      </ProvidersForTesting>,
     );
 
     await waitFor(() => getByText(Labels.StatusBar.NoConnection));
@@ -150,11 +148,11 @@ describe("TimelineScreen test suite", () => {
       });
 
     const { getByText, queryByText } = render(
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <AlgaeRecordsContext.Provider value={makeAlgaeRecordsMock()}>
           <TimelineScreen navigation={navigation} />
         </AlgaeRecordsContext.Provider>
-      </NativeBaseProviderForTesting>,
+      </ProvidersForTesting>,
     );
 
     await waitFor(() => getByText(Labels.StatusBar.NoConnection));
@@ -168,11 +166,11 @@ describe("TimelineScreen test suite", () => {
     const algaeRecords = setupDownloadSuccess();
 
     const { getByText, getByTestId } = render(
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <AlgaeRecordsContext.Provider value={algaeRecords}>
           <TimelineScreen navigation={navigation} />
         </AlgaeRecordsContext.Provider>
-      </NativeBaseProviderForTesting>,
+      </ProvidersForTesting>,
     );
 
     await waitFor(() =>
@@ -191,13 +189,13 @@ describe("TimelineScreen test suite", () => {
     setIsConnected(false);
 
     const { getByText, getByTestId } = render(
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <AlgaeRecordsContext.Provider
           value={makeAlgaeRecordsMock({ isEmpty: true })}
         >
           <TimelineScreen navigation={navigation} />
         </AlgaeRecordsContext.Provider>
-      </NativeBaseProviderForTesting>,
+      </ProvidersForTesting>,
     );
 
     await act(async () =>
@@ -214,11 +212,11 @@ describe("TimelineScreen test suite", () => {
     algaeRecords.getDownloaded = () => [{ ...downloadedRecord, photos: {} }];
 
     const { getByText, getByTestId } = render(
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <AlgaeRecordsContext.Provider value={algaeRecords}>
           <TimelineScreen navigation={navigation} />
         </AlgaeRecordsContext.Provider>
-      </NativeBaseProviderForTesting>,
+      </ProvidersForTesting>,
     );
 
     await waitFor(() => getByText("No Internet Connection"));
@@ -244,9 +242,9 @@ describe("TimelineScreen test suite", () => {
     navigationInner.navigate = jest.fn();
 
     const { getByTestId } = render(
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <SettingsButton navigation={navigationInner} />
-      </NativeBaseProviderForTesting>,
+      </ProvidersForTesting>,
     );
 
     fireEvent.press(getByTestId(TestIds.TimelineScreen.SettingsButton));
@@ -259,9 +257,9 @@ describe("TimelineScreen test suite", () => {
     navigationInner.navigate = jest.fn();
 
     const { getByTestId } = render(
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <NewRecordButton navigation={navigationInner} />
-      </NativeBaseProviderForTesting>,
+      </ProvidersForTesting>,
     );
 
     fireEvent.press(getByTestId(TestIds.TimelineScreen.NewRecordButton));
@@ -273,20 +271,20 @@ describe("TimelineScreen test suite", () => {
     const algaeRecords = setupDownloadSuccess();
 
     const { getByTestId } = render(
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <AlgaeRecordsContext.Provider value={algaeRecords}>
           <TimelineScreen navigation={navigation} />
         </AlgaeRecordsContext.Provider>
-      </NativeBaseProviderForTesting>,
+      </ProvidersForTesting>,
     );
 
     await waitFor(() => getByTestId(downloadedRecord.id));
 
     fireEvent.press(getByTestId(downloadedRecord.id));
 
-    // TimelineRow is called with either DataResponseV2 or MinimalAlgaeRecord depending on if Downloaded or Pending
+    // TimelineRow is called with either DataResponseV3 or MinimalAlgaeRecord depending on if Downloaded or Pending
     // for Pending, expected type is MinimalAlgaeRecord type
-    const expected: DataResponseV2 = {
+    const expected: DataResponseV3 = {
       ...downloadedRecord,
       photos: {},
     };
@@ -308,11 +306,11 @@ describe("TimelineScreen test suite", () => {
       ];
 
       const { getByTestId, getByText } = render(
-        <NativeBaseProviderForTesting>
+        <ProvidersForTesting>
           <AlgaeRecordsContext.Provider value={algaeRecordsInner}>
             <TimelineScreen navigation={navigation} />
           </AlgaeRecordsContext.Provider>
-        </NativeBaseProviderForTesting>,
+        </ProvidersForTesting>,
       );
 
       // visible
@@ -325,11 +323,11 @@ describe("TimelineScreen test suite", () => {
     const algaeRecords = makeAlgaeRecordsMock();
     const customRender = () => {
       const renderResult = render(
-        <NativeBaseProviderForTesting>
+        <ProvidersForTesting>
           <AlgaeRecordsContext.Provider value={algaeRecords}>
             <TimelineScreen navigation={navigation} />
           </AlgaeRecordsContext.Provider>
-        </NativeBaseProviderForTesting>,
+        </ProvidersForTesting>,
       );
 
       return renderResult;
@@ -353,16 +351,20 @@ describe("TimelineScreen test suite", () => {
 
     test("cancel delete record", () => {
       setIsConnected(false);
+      (algaeRecords.delete as jest.Mock).mockClear();
 
-      const { getByTestId, getByText } = customRender();
+      const { getByTestId, getByText, queryByTestId } = customRender();
 
       expect(getByText(Labels.TimelineScreen.PendingRecords)).toBeTruthy();
 
+      expect(queryByTestId(TestIds.RecordList.DeleteRecordAction)).toBeNull();
       fireEvent.press(getByTestId(TestIds.RecordList.MenuTrigger));
       fireEvent.press(getByTestId(TestIds.RecordList.DeleteRecordAction));
 
       expect(getByText("Confirm Delete")).toBeTruthy();
       fireEvent.press(getByTestId(TestIds.Modal.NoButton));
+
+      expect(algaeRecords.delete).not.toBeCalled();
     });
 
     test("edit record", () => {

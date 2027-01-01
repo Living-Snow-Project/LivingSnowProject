@@ -75,8 +75,7 @@ function RootNavigator() {
     <Stack.Navigator
       screenOptions={{ headerShown: true, headerTitleAlign: "center" }}
     >
-      {/* TODO: remove this before shipping! */}
-      {true && (
+      {showFirstRun && (
         <Stack.Screen
           name="Welcome"
           component={FirstRunScreen}

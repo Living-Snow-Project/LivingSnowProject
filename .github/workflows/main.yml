@@ -22,7 +22,7 @@ jobs:
       # Sets up node
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
       # Expo CLI
       - uses: expo/expo-github-action@v8
         with:
@@ -30,7 +30,7 @@ jobs:
           expo-cache: true
       - run: yarn install
       - run: yarn build
-      - run: yarn prettier
+      - run: yarn pretty
       - run: yarn lint
       - run: yarn test
       # upload coverage to codecov

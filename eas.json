@@ -7,15 +7,15 @@
     "development": {
       "developmentClient": true,
       "distribution": "internal",
-      "node": "20.19.4"
+      "node": "22.24.0"
     },
     "preview": {
       "distribution": "internal",
-      "node": "20.19.4"
+      "node": "22.24.0"
     },
     "production": {
       "autoIncrement": true,
-      "node": "20.19.4"
+      "node": "22.24.0"
     }
   },
   "submit": {

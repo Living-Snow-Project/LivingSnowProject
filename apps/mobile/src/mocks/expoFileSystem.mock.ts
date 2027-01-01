@@ -29,6 +29,26 @@ export function createExpoFileSystemMock() {
       return files.has(this.uri);
     }
 
+    get size() {
+      return contents.get(this.uri)?.length ?? 0;
+    }
+
+    info() {
+      return { exists: this.exists, uri: this.uri };
+    }
+
+    base64Sync() {
+      if (!files.has(this.uri)) {
+        throw new Error(`no file at ${this.uri}`);
+      }
+      return btoa(contents.get(this.uri) ?? "");
+    }
+
+    static async downloadFileAsync(_url: string, destination: File) {
+      files.add(destination.uri);
+      return destination;
+    }
+
     create() {
       if (files.has(this.uri)) {
         throw new Error(`a file already exists at ${this.uri}`);
@@ -36,16 +56,40 @@ export function createExpoFileSystemMock() {
       files.add(this.uri);
     }
 
-    write(content: string) {
+    async write(content: string) {
+      await Promise.resolve();
+      this.writeSync(content);
+    }
+
+    writeSync(content: string) {
       files.add(this.uri);
       contents.set(this.uri, content);
     }
 
-    copy(destination: File) {
+    // The real copy(), move() and write() finish later, so a caller that forgets to await them must see
+    // the files unchanged here too.
+    async copy(destination: File) {
+      await Promise.resolve();
+      this.copySync(destination);
+    }
+
+    async move(destination: File) {
+      await Promise.resolve();
+      this.moveSync(destination);
+    }
+
+    copySync(destination: File) {
       if (!files.has(this.uri)) {
         throw new Error(`no file at ${this.uri}`);
       }
       files.add(destination.uri);
+    }
+
+    moveSync(destination: File) {
+      this.copySync(destination);
+      contents.set(destination.uri, contents.get(this.uri) ?? "");
+      this.delete();
+      this.uri = destination.uri;
     }
 
     delete() {
@@ -62,6 +106,12 @@ export function createExpoFileSystemMock() {
     }
 
     create() {}
+
+    list() {
+      return [...files]
+        .filter((uri) => uri.startsWith(this.uri))
+        .map((uri) => new File(uri));
+    }
   }
 
   return {

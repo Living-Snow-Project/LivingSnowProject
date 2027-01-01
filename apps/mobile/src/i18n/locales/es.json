@@ -79,6 +79,11 @@
       "exampleRecords": "Registro de Ejemplo",
       "pendingRecords": "Pendientes"
     },
+    "recordList": {
+      "actions": "Acciones del registro",
+      "edit": "Editar",
+      "delete": "Eliminar"
+    },
     "settingsScreen": {
       "darkMode": "Modo Oscuro",
       "manualCoordinates": "Advertencia de Coordenadas Manuales",
@@ -90,6 +95,10 @@
     "modal": {
       "cancel": "Cancelar",
       "confirm": "Confirmar",
+      "deletePendingRecord": {
+        "header": "Confirmar Eliminación",
+        "body": "¿Estás seguro de querer eliminar este registro pendiente?"
+      },
       "diskUsage": {
         "header": "Confirmar Eliminación",
         "body": "¿Estás seguro de querer eliminar las fotos guardadas?"

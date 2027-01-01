@@ -251,6 +251,23 @@ describe("uploadV3", () => {
     );
   });
 
+  test("offline: the record's file is complete before its upload starts", async () => {
+    let contentsAtStart: string | undefined;
+    uploader.startRecordUpload.mockImplementationOnce(
+      (options: { fileUri: string }) => {
+        contentsAtStart = mockContents.get(options.fileUri);
+        return Promise.resolve({ uploadId: "upload-1", photoUploadIds: [] });
+      },
+    );
+
+    await submitOffline();
+
+    expect(JSON.parse(contentsAtStart ?? "null")).toMatchObject({
+      type: "Sighting",
+      name: "test name",
+    });
+  });
+
   test("offline: leaves out photos whose file is gone", async () => {
     const [a, b] = await selectPhotos("local-1", ["a.jpg", "b.jpg"]);
     mockFiles.delete(b.uri);

@@ -1,19 +1,13 @@
 import React, { useMemo, useState } from "react";
 import { useNavigation } from "@react-navigation/native";
-import { Ionicons } from "@expo/vector-icons";
-import { Pressable } from "react-native";
 import { TimelineScreenNavigationProp } from "../../navigation/Routes";
-import { Modal } from "../feedback";
+import { ActionsMenu, Modal } from "../feedback";
 import { Divider } from "../layout";
 import { TimelineRow } from "./TimelineRow";
 import { Labels, TestIds } from "../../constants";
 import { useAlgaeRecordsContext } from "../../hooks/useAlgaeRecords";
 import { productionExampleRecord } from "../../record/Record";
 import { IAlgaeRecords, LocalAlgaeRecordV3 } from "../../../types/AlgaeRecords";
-
-function ThreeDotsIcon() {
-  return <Ionicons name="ellipsis-horizontal-outline" size={22} />;
-}
 
 function ExampleRecordList() {
   const { record, photos } = productionExampleRecord();
@@ -83,7 +77,6 @@ function PendingTimelineRow({
   const [isOpen, setIsOpen] = useState(false);
   const navigation = useNavigation<TimelineScreenNavigationProp>();
 
-  const onPressDelete = () => setIsOpen(true);
   const onConfirmDelete = () => algaeRecords.delete(localRecord.record.id);
 
   const onEdit = () =>
@@ -92,36 +85,34 @@ function PendingTimelineRow({
       requestId: localRecord.requestId,
     });
 
-  const menuTrigger = (props: any) => (
-    <Pressable {...props} testID={TestIds.RecordList.MenuTrigger}>
-      <ThreeDotsIcon />
-    </Pressable>
-  );
-
   const actionsMenu = (
     <>
       <Modal
-        body="Are you sure you want to delete this pending record?"
-        header="Confirm Delete"
+        body={Labels.Modal.DeletePendingRecord.body}
+        header={Labels.Modal.DeletePendingRecord.header}
         isOpen={isOpen}
         testId={TestIds.Modal.DeletePendingRecord}
         setIsOpen={setIsOpen}
         onConfirm={onConfirmDelete}
       />
-      {/* TODO: tamagui v2 has a Menu component but v1 does not <Menu trigger={menuTrigger}>
-        <Menu.Item
-          onPress={onEdit}
-          testID={TestIds.RecordList.EditRecordAction}
-        >
-          Edit
-        </Menu.Item>
-        <Menu.Item
-          onPress={onPressDelete}
-          testID={TestIds.RecordList.DeleteRecordAction}
-        >
-          Delete
-        </Menu.Item>
-      </Menu> */}
+      <ActionsMenu
+        label={Labels.RecordList.Actions}
+        testId={TestIds.RecordList.MenuTrigger}
+        actions={[
+          {
+            label: Labels.RecordList.Edit,
+            iconName: "create-outline",
+            testId: TestIds.RecordList.EditRecordAction,
+            onPress: onEdit,
+          },
+          {
+            label: Labels.RecordList.Delete,
+            iconName: "trash-outline",
+            testId: TestIds.RecordList.DeleteRecordAction,
+            onPress: () => setIsOpen(true),
+          },
+        ]}
+      />
     </>
   );
 

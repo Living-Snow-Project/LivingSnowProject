@@ -1,759 +1,153 @@
 // Jest Snapshot v1, https://goo.gl/fbAQLP
 
 exports[`GpsCoordinatesInput tests renders 1`] = `
-<RNCSafeAreaProvider
-  onInsetsChange={[Function]}
-  style={
-    [
-      {
-        "flex": 1,
-      },
-      undefined,
-    ]
+<View
+  accessibilityState={
+    {
+      "busy": undefined,
+      "checked": undefined,
+      "disabled": undefined,
+      "expanded": undefined,
+      "selected": undefined,
+    }
   }
+  accessibilityValue={
+    {
+      "max": undefined,
+      "min": undefined,
+      "now": undefined,
+      "text": undefined,
+    }
+  }
+  accessible={true}
+  collapsable={false}
+  focusable={true}
+  onBlur={[Function]}
+  onClick={[Function]}
+  onFocus={[Function]}
+  onResponderGrant={[Function]}
+  onResponderMove={[Function]}
+  onResponderRelease={[Function]}
+  onResponderTerminate={[Function]}
+  onResponderTerminationRequest={[Function]}
+  onStartShouldSetResponder={[Function]}
+  testID="gps-manual-pressable"
 >
   <View
-    accessibilityState={
-      {
-        "busy": undefined,
-        "checked": undefined,
-        "disabled": undefined,
-        "expanded": undefined,
-        "selected": undefined,
-      }
-    }
-    accessibilityValue={
-      {
-        "max": undefined,
-        "min": undefined,
-        "now": undefined,
-        "text": undefined,
-      }
-    }
-    accessible={true}
-    collapsable={false}
-    dataSet={{}}
-    focusable={true}
-    onBlur={[Function]}
-    onClick={[Function]}
-    onFocus={[Function]}
-    onResponderGrant={[Function]}
-    onResponderMove={[Function]}
-    onResponderRelease={[Function]}
-    onResponderTerminate={[Function]}
-    onResponderTerminationRequest={[Function]}
-    onStartShouldSetResponder={[Function]}
-    style={{}}
-    testID="gps-manual-pressable"
+    pointerEvents="none"
+    style={[]}
   >
     <View
-      dataSet={{}}
-      pointerEvents="none"
-      style={{}}
-    >
-      <View
-        dataSet={{}}
-        isInvalid={false}
-        isReadOnly={false}
-        isRequired={true}
-        style={
-          {
-            "width": "100%",
-          }
-        }
-      >
-        <View
-          dataSet={{}}
-          feedbackId="field-4-feedback"
-          hasFeedbackText={true}
-          hasHelpText={false}
-          helpTextId="field-4-helptext"
-          isDisabled={false}
-          isInvalid={false}
-          isReadOnly={false}
-          isRequired={true}
-          labelId="field-4-label"
-          nativeID="field-4-label"
-          setHasFeedbackText={[Function]}
-          setHasHelpText={[Function]}
-          style={
-            {
-              "flexDirection": "row",
-              "justifyContent": "flex-start",
-              "marginBottom": 4,
-              "marginTop": 4,
-            }
-          }
-        >
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#737373",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "500",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            GPS Coordinates (latitude, longitude)
-          </Text>
-          <Text
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": undefined,
-                "color": "#dc2626",
-                "fontFamily": undefined,
-                "fontSize": 14,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "letterSpacing": 0,
-                "lineHeight": 21,
-                "textDecorationLine": undefined,
-              }
-            }
-          >
-            *
-          </Text>
-        </View>
-        <View
-          dataSet={{}}
-          isFocused={false}
-          style={
-            {
-              "alignItems": "center",
-              "borderColor": "#d4d4d4",
-              "borderRadius": 4,
-              "borderWidth": 1,
-              "flexDirection": "row",
-              "overflow": "hidden",
-            }
-          }
-        >
-          <TextInput
-            accessibilityDescribedBy="field-4-feedback"
-            accessibilityRequired={true}
-            accessible={true}
-            blurOnSubmit={false}
-            dataSet={{}}
-            disabled={false}
-            editable={true}
-            isRequired={true}
-            maxLength={30}
-            nativeID="field-4-input"
-            onBlur={[Function]}
-            onChangeText={[Function]}
-            onFocus={[Function]}
-            onKeyPress={[Function]}
-            onSubmitEditing={[MockFunction]}
-            placeholder="Looking for GPS signal"
-            placeholderTextColor="#a3a3a3"
-            readOnly={false}
-            required={true}
-            returnKeyType="done"
-            secureTextEntry={false}
-            style={
-              {
-                "backgroundColor": "transparent",
-                "color": "#171717",
-                "flex": 1,
-                "fontFamily": undefined,
-                "fontSize": 16,
-                "fontStyle": "normal",
-                "fontWeight": "400",
-                "height": "100%",
-                "paddingBottom": 8,
-                "paddingLeft": 12,
-                "paddingRight": 12,
-                "paddingTop": 8,
-                "width": "100%",
-              }
-            }
-            value="123.456, -98.765"
-          />
-        </View>
-      </View>
-    </View>
-  </View>
-  <View
-    collapsable={false}
-    pointerEvents="box-none"
-    style={
-      [
-        {
-          "bottom": 0,
-          "left": 0,
-          "position": "absolute",
-          "right": 0,
-          "top": 0,
-        },
-        {
-          "display": "none",
-        },
-      ]
-    }
-  >
-    <View
-      collapsable={false}
-      pointerEvents="none"
       style={
-        {
-          "bottom": 0,
-          "left": 0,
-          "opacity": 0,
-          "position": "absolute",
-          "right": 0,
-          "top": 0,
-          "transform": [
-            {
-              "translateY": 0,
-            },
-            {
-              "translateX": 0,
-            },
-            {
-              "scale": 1,
-            },
-            {
-              "scaleX": 1,
-            },
-            {
-              "scaleY": 1,
-            },
-            {
-              "rotate": "0deg",
-            },
-          ],
-        }
+        [
+          {
+            "flexDirection": "column",
+            "gap": 2,
+          },
+          {
+            "opacity": 1,
+          },
+        ]
       }
     >
       <View
-        accessibilityState={
-          {
-            "busy": undefined,
-            "checked": undefined,
-            "disabled": undefined,
-            "expanded": undefined,
-            "selected": undefined,
-          }
-        }
-        accessibilityValue={
-          {
-            "max": undefined,
-            "min": undefined,
-            "now": undefined,
-            "text": undefined,
-          }
-        }
-        accessible={false}
-        collapsable={false}
-        dataSet={{}}
-        focusable={true}
-        importantForAccessibility="no"
-        onBlur={[Function]}
-        onClick={[Function]}
-        onFocus={[Function]}
-        onResponderGrant={[Function]}
-        onResponderMove={[Function]}
-        onResponderRelease={[Function]}
-        onResponderTerminate={[Function]}
-        onResponderTerminationRequest={[Function]}
-        onStartShouldSetResponder={[Function]}
-        style={
-          {
-            "backgroundColor": "rgb(0, 0, 0)",
-            "bottom": 0,
-            "left": 0,
-            "opacity": 0.3,
-            "position": "absolute",
-            "right": 0,
-            "top": 0,
-          }
-        }
-      />
-    </View>
-    <View
-      collapsable={false}
-      pointerEvents="none"
-      style={
-        {
-          "bottom": 0,
-          "left": 0,
-          "opacity": 0,
-          "position": "absolute",
-          "right": 0,
-          "top": 0,
-          "transform": [
-            {
-              "translateY": 0,
-            },
-            {
-              "translateX": 0,
-            },
-            {
-              "scale": 1,
-            },
-            {
-              "scaleX": 1,
-            },
-            {
-              "scaleY": 1,
-            },
-            {
-              "rotate": "0deg",
-            },
-          ],
-        }
-      }
-    >
-      <View
-        closeOnOverlayClick={true}
-        dataSet={{}}
-        pointerEvents="box-none"
         style={
           {
             "alignItems": "center",
-            "height": "100%",
-            "justifyContent": "center",
-            "width": "100%",
+            "flexDirection": "row",
+            "gap": 2,
           }
         }
-        testID="gps-enable-manual-coordinates-modal"
       >
-        <View
-          accessibilityViewIsModal={true}
-          aria-modal="true"
-          dataSet={{}}
-          onAccessibilityEscape={[Function]}
+        <Text
+          id="_r_7_"
+          onBlur={[Function]}
+          onFocus={[Function]}
+          onResponderGrant={[Function]}
+          onResponderMove={[Function]}
+          onResponderRelease={[Function]}
+          onResponderTerminate={[Function]}
+          onResponderTerminationRequest={[Function]}
+          onStartShouldSetResponder={[Function]}
           style={
             {
-              "backgroundColor": "#fafafa",
-              "borderRadius": 8,
-              "elevation": 2,
-              "maxHeight": 1184,
-              "maxWidth": 320,
-              "overflow": "hidden",
-              "shadowColor": "#000000",
-              "shadowOffset": {
-                "height": 1,
-                "width": 0,
-              },
-              "shadowOpacity": 0.2,
-              "shadowRadius": 1.41,
-              "width": "65%",
+              "alignItems": "center",
+              "backgroundColor": "transparent",
+              "color": "hsla(0, 0%, 2%, 1)",
+              "cursor": "default",
+              "display": "flex",
+              "fontFamily": "Inter_500",
+              "lineHeight": 44,
             }
           }
+          suppressHighlighting={true}
         >
-          <View
-            accessibilityRole="button"
-            accessibilityState={
+          GPS Coordinates (latitude, longitude)
+        </Text>
+        <Text
+          style={
+            [
               {
-                "busy": undefined,
-                "checked": undefined,
-                "disabled": undefined,
-                "expanded": undefined,
-                "selected": undefined,
-              }
-            }
-            accessibilityValue={
+                "fontSize": 16,
+              },
               {
-                "max": undefined,
-                "min": undefined,
-                "now": undefined,
-                "text": undefined,
-              }
-            }
-            accessible={true}
-            collapsable={false}
-            colorScheme="coolGray"
-            dataSet={{}}
-            focusable={true}
-            onBlur={[Function]}
-            onClick={[Function]}
-            onFocus={[Function]}
-            onResponderGrant={[Function]}
-            onResponderMove={[Function]}
-            onResponderRelease={[Function]}
-            onResponderTerminate={[Function]}
-            onResponderTerminationRequest={[Function]}
-            onStartShouldSetResponder={[Function]}
-            style={
-              {
-                "backgroundColor": "transparent",
-                "borderRadius": 4,
-                "paddingBottom": 8,
-                "paddingLeft": 8,
-                "paddingRight": 8,
-                "paddingTop": 8,
-                "position": "absolute",
-                "right": 12,
-                "top": 12,
-                "zIndex": 1,
-              }
-            }
-          >
-            <RNSVGSvgView
-              accessibilityRole="image"
-              align="xMidYMid"
-              bbHeight={16}
-              bbWidth={16}
-              dataSet={{}}
-              focusable={false}
-              meetOrSlice={0}
-              minX={0}
-              minY={0}
-              stroke=""
-              style={
-                [
-                  {
-                    "backgroundColor": "transparent",
-                    "borderWidth": 0,
-                  },
-                  {
-                    "color": "#737373",
-                    "height": 16,
-                    "width": 16,
-                  },
-                  {
-                    "flex": 0,
-                    "height": 16,
-                    "width": 16,
-                  },
-                ]
-              }
-              tintColor="#737373"
-              vbHeight={24}
-              vbWidth={24}
-            >
-              <RNSVGGroup
-                fill={
-                  {
-                    "payload": 4278190080,
-                    "type": 0,
-                  }
-                }
-                propList={
-                  [
-                    "stroke",
-                  ]
-                }
-                stroke={null}
-              >
-                <RNSVGGroup
-                  fill={
-                    {
-                      "payload": 4278190080,
-                      "type": 0,
-                    }
-                  }
-                >
-                  <RNSVGPath
-                    d="M12 9.77778L4.22222 2L2 4.22222L9.77778 12L2 19.7778L4.22222 22L12 14.2222L19.7778 22L22 19.7778L14.2222 12L22 4.22222L19.7778 2L12 9.77778Z"
-                    fill={
-                      {
-                        "type": 2,
-                      }
-                    }
-                    propList={
-                      [
-                        "fill",
-                        "stroke",
-                      ]
-                    }
-                    stroke={null}
-                  />
-                </RNSVGGroup>
-              </RNSVGGroup>
-            </RNSVGSvgView>
-          </View>
-          <View
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": "#fafafa",
-                "borderBottomWidth": 1,
-                "borderColor": "#d4d4d4",
-                "paddingBottom": 16,
-                "paddingLeft": 16,
-                "paddingRight": 16,
-                "paddingTop": 16,
-              }
-            }
-          >
-            <Text
-              dataSet={{}}
-              style={
-                {
-                  "backgroundColor": undefined,
-                  "color": "#171717",
-                  "fontFamily": undefined,
-                  "fontSize": 16,
-                  "fontStyle": "normal",
-                  "fontWeight": "600",
-                  "letterSpacing": 0,
-                  "lineHeight": 20,
-                  "textDecorationLine": undefined,
-                }
-              }
-            >
-              Enter coordinates manually?
-            </Text>
-          </View>
-          <RCTScrollView
-            contentContainerStyle={
-              [
-                {},
-                {
-                  "dataSet": {},
-                },
-                {},
-              ]
-            }
-            dataSet={{}}
-            style={{}}
-          >
-            <View>
-              <View
-                dataSet={{}}
-                style={
-                  {
-                    "paddingBottom": 16,
-                    "paddingLeft": 16,
-                    "paddingRight": 16,
-                    "paddingTop": 16,
-                  }
-                }
-              >
-                <Text
-                  dataSet={{}}
-                  style={
-                    {
-                      "backgroundColor": undefined,
-                      "color": "#171717",
-                      "fontFamily": undefined,
-                      "fontSize": 14,
-                      "fontStyle": "normal",
-                      "fontWeight": "400",
-                      "letterSpacing": 0,
-                      "lineHeight": 21,
-                      "textDecorationLine": undefined,
-                    }
-                  }
-                >
-                  Some users enter coordinates manually if they cannot acquire GPS signal or when they return home. This message can be disabled in Settings.
-                </Text>
-              </View>
-            </View>
-          </RCTScrollView>
-          <View
-            dataSet={{}}
-            style={
-              {
-                "backgroundColor": "#fafafa",
-                "borderColor": "#d4d4d4",
-                "borderTopWidth": 1,
-                "flexDirection": "row",
-                "flexWrap": "wrap",
-                "justifyContent": "flex-end",
-                "paddingBottom": 16,
-                "paddingLeft": 16,
-                "paddingRight": 16,
-                "paddingTop": 16,
-              }
-            }
-          >
-            <View
-              dataSet={{}}
-              style={
-                {
-                  "flexDirection": "row",
-                }
-              }
-            >
-              <View
-                accessibilityRole="button"
-                accessibilityState={
-                  {
-                    "busy": undefined,
-                    "checked": undefined,
-                    "disabled": undefined,
-                    "expanded": undefined,
-                    "selected": undefined,
-                  }
-                }
-                accessibilityValue={
-                  {
-                    "max": undefined,
-                    "min": undefined,
-                    "now": undefined,
-                    "text": undefined,
-                  }
-                }
-                accessible={true}
-                collapsable={false}
-                colorScheme="blueGray"
-                dataSet={{}}
-                focusable={true}
-                onBlur={[Function]}
-                onClick={[Function]}
-                onFocus={[Function]}
-                onResponderGrant={[Function]}
-                onResponderMove={[Function]}
-                onResponderRelease={[Function]}
-                onResponderTerminate={[Function]}
-                onResponderTerminationRequest={[Function]}
-                onStartShouldSetResponder={[Function]}
-                style={
-                  {
-                    "alignItems": "center",
-                    "borderRadius": 4,
-                    "flexDirection": "row",
-                    "justifyContent": "center",
-                    "paddingBottom": 10,
-                    "paddingLeft": 12,
-                    "paddingRight": 12,
-                    "paddingTop": 10,
-                  }
-                }
-                testID="modal-no-button"
-              >
-                <View
-                  dataSet={{}}
-                  style={
-                    {
-                      "alignItems": "center",
-                      "flexDirection": "row",
-                    }
-                  }
-                  test={true}
-                >
-                  <View
-                    dataSet={{}}
-                    style={{}}
-                  >
-                    <Text
-                      dataSet={{}}
-                      style={
-                        {
-                          "backgroundColor": undefined,
-                          "color": "#475569",
-                          "fontFamily": undefined,
-                          "fontSize": 14,
-                          "fontStyle": "normal",
-                          "fontWeight": "400",
-                          "letterSpacing": 0,
-                          "lineHeight": 21,
-                          "textDecorationLine": undefined,
-                        }
-                      }
-                    >
-                      Cancel
-                    </Text>
-                  </View>
-                </View>
-              </View>
-              <View
-                dataSet={{}}
-                style={
-                  {
-                    "width": 8,
-                  }
-                }
-              />
-              <View
-                accessibilityRole="button"
-                accessibilityState={
-                  {
-                    "busy": undefined,
-                    "checked": undefined,
-                    "disabled": undefined,
-                    "expanded": undefined,
-                    "selected": undefined,
-                  }
-                }
-                accessibilityValue={
-                  {
-                    "max": undefined,
-                    "min": undefined,
-                    "now": undefined,
-                    "text": undefined,
-                  }
-                }
-                accessible={true}
-                collapsable={false}
-                colorScheme="primary"
-                dataSet={{}}
-                focusable={true}
-                onBlur={[Function]}
-                onClick={[Function]}
-                onFocus={[Function]}
-                onResponderGrant={[Function]}
-                onResponderMove={[Function]}
-                onResponderRelease={[Function]}
-                onResponderTerminate={[Function]}
-                onResponderTerminationRequest={[Function]}
-                onStartShouldSetResponder={[Function]}
-                style={
-                  {
-                    "alignItems": "center",
-                    "backgroundColor": "#0891b2",
-                    "borderRadius": 4,
-                    "flexDirection": "row",
-                    "justifyContent": "center",
-                    "paddingBottom": 10,
-                    "paddingLeft": 12,
-                    "paddingRight": 12,
-                    "paddingTop": 10,
-                  }
-                }
-                testID="modal-confirm-button"
-              >
-                <View
-                  dataSet={{}}
-                  style={
-                    {
-                      "alignItems": "center",
-                      "flexDirection": "row",
-                    }
-                  }
-                  test={true}
-                >
-                  <View
-                    dataSet={{}}
-                    style={{}}
-                  >
-                    <Text
-                      dataSet={{}}
-                      style={
-                        {
-                          "backgroundColor": undefined,
-                          "color": "#fafafa",
-                          "fontFamily": undefined,
-                          "fontSize": 14,
-                          "fontStyle": "normal",
-                          "fontWeight": "400",
-                          "letterSpacing": 0,
-                          "lineHeight": 21,
-                          "textDecorationLine": undefined,
-                        }
-                      }
-                    >
-                      Confirm
-                    </Text>
-                  </View>
-                </View>
-              </View>
-            </View>
-          </View>
-        </View>
+                "color": "#dc3e42",
+              },
+            ]
+          }
+        >
+          *
+        </Text>
       </View>
+      <TextInput
+        editable={true}
+        focusVisibleStyle={
+          {
+            "outlineColor": "hsla(0, 0%, 70%, 0.6)",
+            "outlineStyle": "solid",
+            "outlineWidth": 2,
+          }
+        }
+        focusable={true}
+        keyboardType="default"
+        maxLength={30}
+        onBlur={[Function]}
+        onChangeText={[Function]}
+        onFocus={[Function]}
+        onSubmitEditing={[Function]}
+        placeholder="Looking for GPS signal"
+        returnKeyType="done"
+        secureTextEntry={false}
+        style={
+          {
+            "backgroundColor": "hsla(0, 0%, 93%, 1)",
+            "borderBottomColor": "hsla(0, 0%, 80%, 1)",
+            "borderBottomLeftRadius": 9,
+            "borderBottomRightRadius": 9,
+            "borderBottomWidth": 1,
+            "borderLeftColor": "hsla(0, 0%, 80%, 1)",
+            "borderLeftWidth": 1,
+            "borderRightColor": "hsla(0, 0%, 80%, 1)",
+            "borderRightWidth": 1,
+            "borderStyle": "solid",
+            "borderTopColor": "hsla(0, 0%, 80%, 1)",
+            "borderTopLeftRadius": 9,
+            "borderTopRightRadius": 9,
+            "borderTopWidth": 1,
+            "color": "hsla(0, 0%, 14%, 1)",
+            "fontFamily": "InterBold",
+            "fontSize": 18,
+            "height": 44,
+            "minWidth": 0,
+            "outlineWidth": 0,
+            "paddingLeft": 16,
+            "paddingRight": 16,
+          }
+        }
+        submitBehavior="submit"
+        value="123.456, -98.765"
+      />
     </View>
   </View>
-</RNCSafeAreaProvider>
+</View>
 `;

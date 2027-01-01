@@ -1,6 +1,6 @@
 import React from "react";
 import { render } from "@testing-library/react-native";
-import { NativeBaseProviderForTesting } from "../../../jesttest.setup";
+import { ProvidersForTesting } from "../../mocks/ProvidersForTesting";
 import { Navigation } from "../MainTabNavigator";
 import { setAppSettings } from "../../../AppSettings";
 import { Labels } from "../../constants/Strings";
@@ -13,9 +13,9 @@ jest.useFakeTimers();
 describe("Navigation test suite", () => {
   test("renders first run screen", () => {
     const { toJSON } = render(
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <Navigation />
-      </NativeBaseProviderForTesting>,
+      </ProvidersForTesting>,
     );
 
     expect(toJSON()).toMatchSnapshot();
@@ -28,11 +28,11 @@ describe("Navigation test suite", () => {
     });
 
     const { findByText, toJSON } = render(
-      <NativeBaseProviderForTesting>
+      <ProvidersForTesting>
         <AlgaeRecordsContext.Provider value={algaeRecords}>
           <Navigation />
         </AlgaeRecordsContext.Provider>
-      </NativeBaseProviderForTesting>,
+      </ProvidersForTesting>,
     );
 
     await findByText(Labels.TimelineScreen.ExampleRecords);
