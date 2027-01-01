@@ -32,8 +32,8 @@
   },
   "dependencies": {
     "@livingsnow/network": "1.0.0",
-    "react": "19.2.3",
-    "react-native": "0.86.3",
+    "react": "19.3.0",
+    "react-native": "0.88.2",
     "tamagui": "2.0.0-rc.37"
   }
 }

@@ -56,12 +56,17 @@ export function createExpoFileSystemMock() {
       files.add(this.uri);
     }
 
-    write(content: string) {
+    async write(content: string) {
+      await Promise.resolve();
+      this.writeSync(content);
+    }
+
+    writeSync(content: string) {
       files.add(this.uri);
       contents.set(this.uri, content);
     }
 
-    // The real copy() and move() finish later, so a caller that forgets to await them must see
+    // The real copy(), move() and write() finish later, so a caller that forgets to await them must see
     // the files unchanged here too.
     async copy(destination: File) {
       await Promise.resolve();

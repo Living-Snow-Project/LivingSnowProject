@@ -33,6 +33,7 @@ exports[`Navigation test suite renders first run screen 1`] = `
         }
       }
       hasLargeHeader={false}
+      iosOrientationInheritanceFixEnabled={true}
       nativeBackButtonDismissalEnabled={false}
       onAppear={[Function]}
       onDisappear={[Function]}
@@ -49,6 +50,7 @@ exports[`Navigation test suite renders first run screen 1`] = `
           1,
         ]
       }
+      sheetBackgroundEffect="automatic"
       sheetCornerRadius={-1}
       sheetDefaultResizeAnimationEnabled={true}
       sheetElevation={24}
@@ -467,6 +469,13 @@ exports[`Navigation test suite renders first run screen 1`] = `
         hideBackButton={false}
         largeTitleHideShadow={false}
         legacyTopInsetBehavior={false}
+        letterSpacing={
+          {
+            "backTitle": undefined,
+            "largeTitle": undefined,
+            "title": undefined,
+          }
+        }
         pointerEvents="box-none"
         style={
           {
@@ -521,6 +530,7 @@ exports[`Navigation test suite renders timeline screen 1`] = `
         }
       }
       hasLargeHeader={false}
+      iosOrientationInheritanceFixEnabled={true}
       nativeBackButtonDismissalEnabled={false}
       onAppear={[Function]}
       onDisappear={[Function]}
@@ -537,6 +547,7 @@ exports[`Navigation test suite renders timeline screen 1`] = `
           1,
         ]
       }
+      sheetBackgroundEffect="automatic"
       sheetCornerRadius={-1}
       sheetDefaultResizeAnimationEnabled={true}
       sheetElevation={24}
@@ -915,6 +926,13 @@ exports[`Navigation test suite renders timeline screen 1`] = `
         hideBackButton={false}
         largeTitleHideShadow={false}
         legacyTopInsetBehavior={false}
+        letterSpacing={
+          {
+            "backTitle": undefined,
+            "largeTitle": undefined,
+            "title": undefined,
+          }
+        }
         pointerEvents="box-none"
         style={
           {

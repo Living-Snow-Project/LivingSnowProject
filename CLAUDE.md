@@ -17,12 +17,12 @@ This is a monorepo using Classic Yarn (v1.22.22) workspaces
 
 ### Mobile App Architecture
 
-- **Framework**: React Native with Expo managed workflow
+- **Framework**: React Native 0.88 with Expo SDK 58 (managed workflow, Node >= 22.13)
 - **Navigation**: React Navigation v6 with stack navigators
-- **UI Library**: NativeBase for consistent components
+- **UI Library**: Tamagui for consistent components
 - **State Management**: React hooks with context providers
 - **Data Storage**: AsyncStorage for local persistence
-- **Background Tasks**: Expo TaskManager for background sync
+- **Background Uploads**: local native module `modules/background-uploader` (URLSession / WorkManager)
 - **Testing**: Jest with React Native Testing Library
 
 Key mobile app components:
@@ -59,6 +59,8 @@ The app centers around `AlgaeRecord` entities with these key fields:
 - Run `yarn test` from mobile directory for single test runs
 - Coverage reports generated in `coverage/` directory
 - Snapshot testing used for UI components
+- Render components inside `ProvidersForTesting` (`src/mocks`)
+- `expo-file-system`: `copy()`, `move()` and `write()` are asynchronous; await them or use the `*Sync` versions
 
 ### Code Quality
 

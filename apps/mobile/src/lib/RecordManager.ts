@@ -59,7 +59,7 @@ function writeRecordUploadFile(record: PendingAlgaeRecordV3): string {
     file.create();
   }
 
-  file.write(RecordsApiV3.postBody(toAlgaeRecord(record)));
+  file.writeSync(RecordsApiV3.postBody(toAlgaeRecord(record)));
 
   return file.uri;
 }

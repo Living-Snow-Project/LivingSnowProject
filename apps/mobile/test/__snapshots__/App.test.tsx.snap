@@ -33,6 +33,7 @@ exports[`App test suite renders 1`] = `
         }
       }
       hasLargeHeader={false}
+      iosOrientationInheritanceFixEnabled={true}
       nativeBackButtonDismissalEnabled={false}
       onAppear={[Function]}
       onDisappear={[Function]}
@@ -49,6 +50,7 @@ exports[`App test suite renders 1`] = `
           1,
         ]
       }
+      sheetBackgroundEffect="automatic"
       sheetCornerRadius={-1}
       sheetDefaultResizeAnimationEnabled={true}
       sheetElevation={24}
@@ -551,6 +553,13 @@ exports[`App test suite renders 1`] = `
         hideBackButton={false}
         largeTitleHideShadow={false}
         legacyTopInsetBehavior={false}
+        letterSpacing={
+          {
+            "backTitle": undefined,
+            "largeTitle": undefined,
+            "title": undefined,
+          }
+        }
         pointerEvents="box-none"
         style={
           {
@@ -605,6 +614,7 @@ exports[`App test suite renders if SplashScreen has a failure 1`] = `
         }
       }
       hasLargeHeader={false}
+      iosOrientationInheritanceFixEnabled={true}
       nativeBackButtonDismissalEnabled={false}
       onAppear={[Function]}
       onDisappear={[Function]}
@@ -621,6 +631,7 @@ exports[`App test suite renders if SplashScreen has a failure 1`] = `
           1,
         ]
       }
+      sheetBackgroundEffect="automatic"
       sheetCornerRadius={-1}
       sheetDefaultResizeAnimationEnabled={true}
       sheetElevation={24}
@@ -1123,6 +1134,13 @@ exports[`App test suite renders if SplashScreen has a failure 1`] = `
         hideBackButton={false}
         largeTitleHideShadow={false}
         legacyTopInsetBehavior={false}
+        letterSpacing={
+          {
+            "backTitle": undefined,
+            "largeTitle": undefined,
+            "title": undefined,
+          }
+        }
         pointerEvents="box-none"
         style={
           {
